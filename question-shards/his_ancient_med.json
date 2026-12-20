@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "hsam-001",
+    "category": "history",
+    "question": "Which daughter of Sargon of Akkad served as high priestess of the moon god Nanna at Ur and is widely considered the earliest known named author in human history?",
+    "answer": "Enheduanna",
+    "detail": "Appointed by her father around 2285 BCE to unite Sumerian and Akkadian religious traditions, she composed Sumerian hymns including 'The Exaltation of Inanna' that bear her personal signature.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-002",
+    "category": "history",
+    "question": "Which Hittite king fought Pharaoh Ramesses II to a bloody stalemate at the Battle of Kadesh around 1274 BCE?",
+    "answer": "Muwatalli II",
+    "detail": "Muwatalli II ambushed the Egyptian Re division with a massive chariot force near the Orontes River; the celebrated Egyptian-Hittite peace treaty was concluded later by his brother Hattusili III.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-003",
+    "category": "history",
+    "question": "Which last independent Neo-Babylonian king spent roughly a decade residing at the oasis of Tayma in Arabia while leaving his son Belshazzar as regent in Babylon?",
+    "answer": "Nabonidus",
+    "detail": "Nabonidus alienated the Babylonian priesthood by elevating the moon god Sin over Marduk, a rift Cyrus the Great exploited in the Cyrus Cylinder after conquering Babylon in 539 BCE.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-004",
+    "category": "history",
+    "question": "Predating the Code of Hammurabi by roughly three centuries, the oldest surviving law code in human history is named after which founder of the Third Dynasty of Ur?",
+    "answer": "Ur-Nammu",
+    "detail": "Composed in Sumerian around 2100–2050 BCE, the Code of Ur-Nammu generally prescribed monetary compensation in silver shekels for bodily injuries rather than the later retaliatory 'eye for an eye' principle.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-005",
+    "category": "history",
+    "question": "Which Neo-Assyrian king founded the lavish capital city of Dur-Sharrukin—modern Khorsabad—only to die in battle in 705 BCE, prompting his son Sennacherib to abandon it?",
+    "answer": "Sargon II",
+    "detail": "Because Sargon II's body was never recovered from the battlefield in Tabal, Assyrians regarded his new capital as ill-omened, and Sennacherib moved the imperial seat to Nineveh.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-006",
+    "category": "history",
+    "question": "In 612 BCE, the Babylonian king Nabopolassar allied with which Median king to sack and destroy the Neo-Assyrian capital of Nineveh?",
+    "answer": "Cyaxares",
+    "detail": "Cyaxares forged the coalition that shattered the Neo-Assyrian Empire and later fought Alyattes of Lydia at the Battle of the Eclipse in 585 BCE.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-007",
+    "category": "history",
+    "question": "Excavated beginning in the mid-1990s by German archaeologist Klaus Schmidt in southeastern Anatolia, which Pre-Pottery Neolithic site features T-shaped limestone pillars carved with animals dating to roughly 9600 BCE?",
+    "answer": "Göbekli Tepe",
+    "detail": "Located near Şanlıurfa in modern Turkey, Göbekli Tepe overturned the longstanding consensus that monumental ritual architecture could emerge only after settled agricultural societies developed.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "hsam-008",
+    "category": "history",
+    "question": "What name is given to the trilingual Achaemenid cliff relief in western Iran—commissioned by Darius I in Old Persian, Elamite, and Babylonian—that proved crucial to deciphering cuneiform?",
+    "answer": "Behistun Inscription",
+    "detail": "Carved high above a major caravan road around 520 BCE to legitimize Darius's seizure of the Persian throne, it was transcribed at great personal risk by Henry Rawlinson in the 1830s and 1840s.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-009",
+    "category": "history",
+    "question": "Which Bronze Age coastal city-state in modern Syria yielded an archive written in an early cuneiform alphabet and preserving the Canaanite Baal Cycle?",
+    "answer": "Ugarit",
+    "detail": "Located at modern Ras Shamra, Ugarit was a cosmopolitan trading hub between the Hittite and Egyptian spheres until it was destroyed around 1185 BCE during the Late Bronze Age collapse.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-010",
+    "category": "history",
+    "question": "Which ancient Elamite capital in southwestern Iran later served as an Achaemenid royal residence and was the archaeological findspot of the stele bearing the Code of Hammurabi?",
+    "answer": "Susa",
+    "detail": "Inhabited from around 4200 BCE, Susa held Hammurabi's basalt stele because the Elamite king Shutruk-Nakhunte I had carried it off from Babylonia as war booty in the 12th century BCE.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-011",
+    "category": "history",
+    "question": "Which Fourth Dynasty pharaoh constructed the Meidum Pyramid, the Bent Pyramid, and the Red Pyramid at Dahshur, making him the most prolific pyramid builder in Egyptian history?",
+    "answer": "Sneferu",
+    "detail": "Father of Khufu, Sneferu oversaw the architectural transition from step pyramids to smooth-sided true pyramids, altering the Bent Pyramid's slope mid-construction to prevent structural collapse.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-012",
+    "category": "history",
+    "question": "Which founder of Egypt's Eighteenth Dynasty expelled the Hyksos from the Nile Delta around 1550 BCE, inaugurating the New Kingdom?",
+    "answer": "Ahmose I",
+    "detail": "Completing the war begun by his father Seqenenre Tao and brother Kamose, Ahmose I captured the Hyksos capital of Avaris and besieged their remnant forces at Sharuhen in southern Canaan.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-013",
+    "category": "history",
+    "question": "Which Nubian king of Kush marched north from Napata in the 8th century BCE to conquer Egypt, founding the Twenty-Fifth Dynasty and erecting a celebrated victory stele at Gebel Barkal?",
+    "answer": "Piye",
+    "detail": "Formerly rendered as Piankhi, Piye subdued a Delta coalition led by Tefnakht around 728 BCE and is famously portrayed on his stele chastising defeated rulers for neglecting their horses during the siege of Hermopolis.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-014",
+    "category": "history",
+    "question": "What was the ancient Egyptian name of the purpose-built desert capital founded by Akhenaten in Middle Egypt, known today as Amarna?",
+    "answer": "Akhetaten",
+    "detail": "Meaning 'Horizon of the Aten,' the city was built rapidly on unoccupied land around 1346 BCE and abandoned shortly after Akhenaten's death when Tutankhamun restored traditional worship at Thebes and Memphis.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-015",
+    "category": "history",
+    "question": "Widely regarded as the finest surviving work of Middle Egyptian literature, what narrative recounts an official who flees to Canaan after the assassination of Amenemhat I before eventually being pardoned by Senusret I?",
+    "answer": "Story of Sinuhe",
+    "detail": "Preserved on multiple papyri and ostraca used as scribal exercises for centuries, the tale depicts Sinuhe's decades in exile in Retjenu, his single combat with a Syrian champion, and his longing for a proper Egyptian burial.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-016",
+    "category": "history",
+    "question": "Which Eighteenth Dynasty warrior pharaoh marched single-file through the narrow Aruna Pass to defeat a Canaanite coalition at the Battle of Megiddo around 1457 BCE?",
+    "answer": "Thutmose III",
+    "detail": "Inscribed on the Hall of Annals at Karnak, Megiddo is the earliest battle recorded with reliable tactical detail and launched seventeen campaigns that extended Egypt's empire to the Euphrates.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-017",
+    "category": "history",
+    "question": "What name is given to the ceremonial dark siltstone slab excavated at Hierakonpolis that depicts an Early Dynastic ruler wearing both the White Crown of Upper Egypt and the Red Crown of Lower Egypt?",
+    "answer": "Narmer Palette",
+    "detail": "Dating to roughly 3100 BCE, this oversized cosmetic palette is traditionally interpreted as a monument commemorating the political unification of Upper and Lower Egypt.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-018",
+    "category": "history",
+    "question": "The earliest surviving depiction of a naval battle—showing Ramesses III's victory over the Sea Peoples at the Battle of the Delta around 1175 BCE—is carved on the walls of which Theban mortuary temple?",
+    "answer": "Medinet Habu",
+    "detail": "Located on the Nile's west bank opposite Luxor, the reliefs at Medinet Habu show Egyptian archers and grappling hooks trapping vessels of Sea Peoples groups including the Peleset and Tjeker.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-019",
+    "category": "history",
+    "question": "Which Theban general shattered Spartan military hegemony at the Battle of Leuctra in 371 BCE by deploying an unusually deep oblique phalanx on his left wing?",
+    "answer": "Epaminondas",
+    "detail": "Stacking his left wing fifty ranks deep alongside the Sacred Band, Epaminondas crushed Sparta's elite right flank, killed King Cleombrotus I, and subsequently liberated Messenia from centuries of Spartan rule.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-020",
+    "category": "history",
+    "question": "In 483 BCE, Themistocles persuaded the Athenian Assembly to use a sudden silver windfall from which mines in southern Attica to build the fleet that later fought at Salamis?",
+    "answer": "Laurion",
+    "detail": "Worked largely by enslaved miners, the rich new vein struck at Laurion (or Laureion) enabled Athens to construct up to 200 triremes instead of distributing the surplus directly to citizens.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-021",
+    "category": "history",
+    "question": "After which 406 BCE Peloponnesian War naval victory did the Athenian Assembly illegally try and execute six of its own victorious generals for failing to rescue shipwrecked crews in a storm?",
+    "answer": "Battle of Arginusae",
+    "detail": "Socrates, who happened to be serving as presiding officer of the prytaneis that day, famously refused to put the unconstitutional en bloc motion to a vote, though he was overruled.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-022",
+    "category": "history",
+    "question": "Which Spartan admiral decisively ended the Peloponnesian War in 405 BCE by capturing almost the entire Athenian fleet while it was beached at Aegospotami?",
+    "answer": "Lysander",
+    "detail": "Financed by the Persian prince Cyrus the Younger, Lysander starved Athens into capitulation in 404 BCE, dismantled the Long Walls, and installed the oligarchy of the Thirty Tyrants.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-023",
+    "category": "history",
+    "question": "Which Spartan regent commanded the allied Greek infantry to victory over the Persian general Mardonius at the Battle of Plataea in 479 BCE?",
+    "answer": "Pausanias",
+    "detail": "Serving as regent for Leonidas's young son Pleistarchus, Pausanias was later accused of treasonous dealings with Persia and starved to the brink of death after taking sanctuary inside a Spartan temple of Athena.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-024",
+    "category": "history",
+    "question": "Which Athenian statesman abolished debt slavery through the reform known as the seisachtheia ('shaking off of burdens') around 594 BCE and divided citizens into four wealth-based classes?",
+    "answer": "Solon",
+    "detail": "Repealing almost all of Draco's harsh statutes except those governing homicide, Solon departed Athens for ten years afterward so citizens could not pressure him into amending his laws.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-025",
+    "category": "history",
+    "question": "In 425 BCE during the Peloponnesian War, Athens shocked the Greek world by forcing 120 elite Spartiate hoplites to surrender alive on which small island off the coast of Pylos?",
+    "answer": "Sphacteria",
+    "detail": "Led by Demosthenes and the demagogue Cleon, Athenian light skirmishers wore down the isolated Spartans with constant missile fire, shattering the reputation of Spartiates as warriors who never surrendered.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-026",
+    "category": "history",
+    "question": "What was the title of the five annually elected Spartan magistrates who shared executive power with the dual kings and even possessed the authority to arrest or try a reigning monarch?",
+    "answer": "Ephors",
+    "detail": "Elected by the assembly from among all full Spartan citizens for a non-renewable one-year term, the ephors supervised the agoge, oversaw foreign policy, and declared an annual ritual war on the helots.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-027",
+    "category": "history",
+    "question": "Which tyrant of Syracuse defeated Hamilcar's Carthaginian invasion of Sicily at the Battle of Himera in 480 BCE—an engagement Herodotus claimed occurred on the same day as Salamis?",
+    "answer": "Gelon",
+    "detail": "Allied with Theron of Acragas, Gelon destroyed the Carthaginian camp in northern Sicily, securing Greek dominance over eastern Sicily for seventy years and financing sumptuous dedications at Delphi.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-028",
+    "category": "history",
+    "question": "At which 301 BCE 'Battle of the Kings' in Phrygia was the eighty-one-year-old Antigonus I Monophthalmus defeated and killed by Lysimachus and Seleucus I Nicator, ending hopes of reuniting Alexander's empire?",
+    "answer": "Battle of Ipsus",
+    "detail": "Seleucus's deployment of several hundred Indian war elephants—obtained via treaty from Chandragupta Maurya—blocked Demetrius Poliorcetes' cavalry from returning to save his father Antigonus.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-029",
+    "category": "history",
+    "question": "Which Greek-born former royal secretary of Alexander the Great commanded the elite Silver Shields during the Wars of the Diadochi until his own men betrayed him to Antigonus after the Battle of Gabiene in 316 BCE?",
+    "answer": "Eumenes",
+    "detail": "Hailing from Cardia rather than Macedon, Eumenes repeatedly outmaneuvered rival Macedonian generals, only to be handed over by the Silver Shields in exchange for their captured families and baggage train.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-030",
+    "category": "history",
+    "question": "Which 2nd-century BCE Indo-Greek king ruling from Sagala is immortalized as King Milinda debating the Buddhist sage Nagasena in the Pali text Milinda Panha?",
+    "answer": "Menander I",
+    "detail": "Ruling vast territories across northwestern India and Pakistan around 155–130 BCE, Menander I became one of the most celebrated Hellenistic patrons of Buddhism, with Plutarch noting that cities competed to house his ashes.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-031",
+    "category": "history",
+    "question": "Which satrap of Bactria murdered the fleeing Achaemenid king Darius III in 330 BCE and assumed the royal name Artaxerxes before being captured and executed by Alexander the Great?",
+    "answer": "Bessus",
+    "detail": "After arresting Darius III during his retreat eastward following Gaugamela, Bessus fled north across the Oxus into Sogdiana, where his own subordinates led by Spitamenes surrendered him to Alexander.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-032",
+    "category": "history",
+    "question": "At which 338 BCE battle in Boeotia did Philip II of Macedon and his eighteen-year-old son Alexander crush the allied armies of Athens and Thebes, annihilating the Theban Sacred Band?",
+    "answer": "Battle of Chaeronea",
+    "detail": "Philip drew the Athenian wing forward with a feigned withdrawal on his right, opening a gap that Alexander's Companion cavalry exploited to shatter the Greek center and secure Macedonian supremacy over mainland Greece.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-033",
+    "category": "history",
+    "question": "Which raja of the Paurava kingdom in Punjab fought Alexander the Great at the Battle of the Hydaspes in 326 BCE, impressing Alexander so greatly that he was reinstated as satrap over his own domain?",
+    "answer": "Porus",
+    "detail": "Crossing the swollen Jhelum River during a monsoon storm, Alexander narrowly overcame Porus's war elephants; asked after his capture how he wished to be treated, Porus famously answered, 'Like a king.'",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-034",
+    "category": "history",
+    "question": "In 321 BCE during the Second Samnite War, an entire Roman army was trapped without a battle in a narrow Apennine pass and forced to march unarmed 'under the yoke' at what famously humiliating site?",
+    "answer": "Caudine Forks",
+    "detail": "Outmaneuvered by the Samnite general Gaius Pontius, the trapped consuls signed a peace treaty that the Roman Senate later repudiated, delivering the disgraced officers back to the Samnites in chains.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-035",
+    "category": "history",
+    "question": "Which seven-time Roman consul defeated the Cimbri and Teutones, opened legionary recruitment to landless citizens, and plunged Rome into civil war against Sulla?",
+    "answer": "Gaius Marius",
+    "detail": "By enrolling the propertyless capite censi and standardizing the silver eagle as the sole legionary standard, Marius created a professional standing army whose loyalty shifted from the Republic to individual generals.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-036",
+    "category": "history",
+    "question": "Which rebel Roman general led an independent anti-Sullan regime in Hispania for nearly a decade until his assassination in 72 BCE, famously accompanied by a tame white fawn?",
+    "answer": "Quintus Sertorius",
+    "detail": "A brilliant guerrilla commander who repeatedly frustrated Metellus Pius and Pompey, Sertorius claimed the white fawn was a gift from Diana to inspire loyalty among his Lusitanian and Celtiberian allies.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-037",
+    "category": "history",
+    "question": "Which Roman emperor—celebrated as Restitutor Orbis ('Restorer of the World')—reunited the fractured empire between 270 and 275 CE by defeating both Queen Zenobia of Palmyra and the Gallic Empire?",
+    "answer": "Aurelian",
+    "detail": "Rising from humble Illyrian military origins during the Crisis of the Third Century, Aurelian also initiated the vast defensive wall circuit around Rome that bears his name before his own officers assassinated him.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-038",
+    "category": "history",
+    "question": "What name is given to the sweeping 301 CE decree issued by Emperor Diocletian that attempted to halt Roman inflation by imposing legal price ceilings on over a thousand commodities and wages?",
+    "answer": "Edict on Maximum Prices",
+    "detail": "Backed by the death penalty for violators, the edict—known largely from stone inscriptions in the Greek East—drove goods onto the black market and triggered shortages before being quietly abandoned.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-039",
+    "category": "history",
+    "question": "At which 378 CE battle in Thrace did Fritigern's Gothic army annihilate the Eastern Roman field force and kill Emperor Valens?",
+    "answer": "Battle of Adrianople",
+    "detail": "Eager to claim victory before his nephew Gratian arrived with Western reinforcements, Valens marched his parched legions directly into the Gothic wagon circle, losing roughly two-thirds of his army.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-040",
+    "category": "history",
+    "question": "Which half-Vandal magister militum effectively governed the Western Roman Empire for Emperor Honorius and checked Alaric at Pollentia before being executed on Honorius's orders in 408 CE?",
+    "answer": "Stilicho",
+    "detail": "Stilicho's execution sparked a massacre of the families of barbarian foederati across Italy, driving tens of thousands of soldiers to join Alaric and paving the way for the 410 CE Sack of Rome.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-041",
+    "category": "history",
+    "question": "By what Latin name is the 212 CE imperial edict issued by Emperor Caracalla known, which extended Roman citizenship to virtually all free inhabitants of the empire?",
+    "answer": "Constitutio Antoniniana",
+    "detail": "Although often viewed as a milestone in universal legal inclusion, the contemporary historian Cassius Dio cynically observed that Caracalla's main motive was widening the base for inheritance taxes paid only by citizens.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-042",
+    "category": "history",
+    "question": "Which last non-Christian Roman emperor attempted to revive paganism across the empire before being mortally wounded during his 363 CE Persian campaign at the Battle of Samarra?",
+    "answer": "Julian",
+    "detail": "Known to Christian chroniclers as Julian the Apostate, the Neoplatonist philosopher-emperor reopened pagan temples and sought to rebuild the Jewish Temple in Jerusalem during his brief twenty-month sole reign.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-043",
+    "category": "history",
+    "question": "Which Praetorian Prefect effectively controlled Rome during Emperor Tiberius's retirement to Capri until a sudden imperial letter read before the Senate ordered his arrest and execution in 31 CE?",
+    "answer": "Sejanus",
+    "detail": "Lucius Aelius Sejanus had concentrated the Praetorian Guard into a single fortified camp in Rome and purged rival members of the imperial family before Tiberius secretly appointed Macro to replace and topple him.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-044",
+    "category": "history",
+    "question": "At which 53 BCE battle in northern Mesopotamia did the Parthian general Surena destroy Marcus Licinius Crassus's legions using horse archers and cataphracts, capturing seven Roman eagles?",
+    "answer": "Battle of Carrhae",
+    "detail": "Crassus's death dissolved the First Triumvirate, and the humiliation of the lost legionary standards lingered for over three decades until Augustus secured their return through diplomacy with Phraates IV in 20 BCE.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-045",
+    "category": "history",
+    "question": "What was the title of the two annually elected chief magistrates of the Carthaginian Republic, roughly comparable to Rome's consuls?",
+    "answer": "Suffetes",
+    "detail": "Derived from the Phoenician root meaning 'judge' (cognate with Hebrew shofet), the suffetes presided over Carthaginian legislative assemblies and courts, though military command was usually delegated to separate generals.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-046",
+    "category": "history",
+    "question": "Which Spartan mercenary general reformed the Carthaginian army during the First Punic War and captured the Roman consul Marcus Atilius Regulus at the Battle of Tunis in 255 BCE?",
+    "answer": "Xanthippus",
+    "detail": "Recognizing that Carthaginian commanders had squandered their cavalry and war elephants on hilly terrain, Xanthippus lured the Romans onto flat ground near the Bagradas River and annihilated Regulus's army.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-047",
+    "category": "history",
+    "question": "What Latin name was given to the hinged boarding bridge fitted with an iron spike that Rome introduced in the First Punic War to turn sea fights into hand-to-hand infantry battles?",
+    "answer": "Corvus",
+    "detail": "Meaning 'raven' or 'crow,' the corvus enabled inexperienced Roman fleets to defeat Carthage at Mylae (260 BCE) and Cape Ecnomus (256 BCE), though its heavy superstructure likely worsened storm sinkings.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-048",
+    "category": "history",
+    "question": "At which 207 BCE battle in northern Italy did Roman consuls Gaius Claudius Nero and Marcus Livius Salinator intercept and destroy the reinforcement army led by Hannibal's brother Hasdrubal Barca?",
+    "answer": "Battle of the Metaurus",
+    "detail": "Nero executed a secret forced march north from southern Italy to unite with Livius; Hasdrubal fell in the defeat, and the Romans reportedly hurled his severed head into Hannibal's camp.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-049",
+    "category": "history",
+    "question": "Which Numidian king defected from Carthage to Rome during the Second Punic War and supplied the decisive cavalry that helped Scipio Africanus defeat Hannibal at Zama in 202 BCE?",
+    "answer": "Masinissa",
+    "detail": "Rewarded with a unified Kingdom of Numidia, Masinissa spent the next half-century nibbling away at Carthaginian territory, provoking the border war that gave Rome its pretext for the Third Punic War.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-050",
+    "category": "history",
+    "question": "Which Byzantine emperor crushed the First Bulgarian Empire at the Battle of Kleidion in 1014 and earned his fearsome epithet for allegedly blinding thousands of Bulgarian prisoners?",
+    "answer": "Basil II",
+    "detail": "Known as Bulgaroktonos ('the Bulgar-Slayer'), Basil II allegedly left one prisoner in every hundred with a single eye to lead his blinded comrades home, causing Tsar Samuil to suffer a fatal collapse upon seeing them.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-051",
+    "category": "history",
+    "question": "Which devastating 532 CE Constantinople uprising—ignited by the rival Blue and Green chariot-racing factions in the Hippodrome—nearly deposed Justinian I before Belisarius crushed it?",
+    "answer": "Nika riots",
+    "detail": "Named after the crowd's chant of 'Nika!' ('Conquer!'), the riots burned much of central Constantinople including the older Hagia Sophia, clearing the way for Justinian's domed basilica after Empress Theodora urged him not to flee.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-052",
+    "category": "history",
+    "question": "At which 1071 battle in eastern Anatolia did Seljuk Sultan Alp Arslan defeat and capture Byzantine Emperor Romanos IV Diogenes, opening the Anatolian plateau to Turkic settlement?",
+    "answer": "Battle of Manzikert",
+    "detail": "Betrayed mid-battle by the reserve commander Andronikos Doukas, Romanos IV became the first Byzantine emperor ever captured by a Muslim ruler; civil wars after his release proved even more ruinous than the defeat itself.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-053",
+    "category": "history",
+    "question": "Which Byzantine emperor overthrew Phocas in 610, replaced Latin with Greek as the empire's official administrative language, and defeated the Sasanian Empire at Nineveh in 627?",
+    "answer": "Heraclius",
+    "detail": "Heraclius triumphantly restored the True Cross to Jerusalem in 630, only to witness his war-exhausted empire lose Syria, Palestine, and Egypt to the nascent Arab Caliphate before his death in 641.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-054",
+    "category": "history",
+    "question": "Which 12th-century Byzantine princess and daughter of Emperor Alexios I wrote the Alexiad, a classic historical chronicle of her father's reign and the First Crusade?",
+    "answer": "Anna Komnene",
+    "detail": "Writing in learned Attic Greek after being confined to a monastery following a failed bid to seize the throne from her brother John II, she left one of the earliest major histories authored by a European woman.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-055",
+    "category": "history",
+    "question": "Which Armenian-born eunuch general of Justinian I replaced Belisarius in Italy and destroyed the Ostrogothic Kingdom by defeating King Totila at Taginae in 552?",
+    "answer": "Narses",
+    "detail": "Already in his seventies when entrusted with supreme command, Narses defeated both Totila and his successor Teia at Mons Lactarius before governing reconquered Italy as imperial prefect until 568.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-056",
+    "category": "history",
+    "question": "What name is given to the Byzantine military-administrative system—established in the 7th century—in which provinces headed by a strategos supported locally settled peasant-soldiers through hereditary land grants?",
+    "answer": "Theme system",
+    "detail": "By combining civil and military command within each thema, Byzantium created a cost-effective territorial defense force capable of withstanding relentless Arab and Bulgar incursions for centuries.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-057",
+    "category": "history",
+    "question": "Which Nicaean emperor recaptured Constantinople from the Latin Empire in 1261, restoring Byzantine rule and founding the empire's final ruling dynasty?",
+    "answer": "Michael VIII Palaiologos",
+    "detail": "After his general Alexios Strategopoulos slipped into the lightly guarded city while the Latin garrison was away raiding, Michael VIII consolidated power by blinding the rightful boy-emperor John IV Laskaris.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-058",
+    "category": "history",
+    "question": "Which catastrophic 755–763 CE rebellion led by a Sogdian-Göktürk frontier general shattered the golden age of the Tang Dynasty and forced Emperor Xuanzong to flee Chang'an?",
+    "answer": "An Lushan Rebellion",
+    "detail": "During the imperial flight to Sichuan, mutinous guards compelled Xuanzong to order the strangulation of his favorite consort Yang Guifei; although Tang armies eventually prevailed with Uyghur aid, central imperial power never recovered.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-059",
+    "category": "history",
+    "question": "Which Northern Song Dynasty polymath authored the Dream Pool Essays (1088), containing the earliest written descriptions of the magnetic needle compass for navigation and the concept of true north?",
+    "answer": "Shen Kuo",
+    "detail": "A statesman, astronomer, and military commander, Shen Kuo also preserved the earliest account of Bi Sheng's ceramic movable-type printing and inferred ancient climate shifts from petrified bamboo fossils.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-060",
+    "category": "history",
+    "question": "What name is given to the 1127 catastrophe in which Jurchen Jin armies sacked the Northern Song capital of Kaifeng and abducted Emperors Qinzong and Huizong, forcing the Song court to relocate south?",
+    "answer": "Jingkang Incident",
+    "detail": "Named after Qinzong's short-lived era name, the humiliation ended the Northern Song Dynasty; Prince Zhao Gou escaped capture to re-establish the Southern Song court at Hangzhou as Emperor Gaozong.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-061",
+    "category": "history",
+    "question": "Which celebrated Southern Song general fought tirelessly to reclaim northern China from the Jurchen Jin Dynasty before being recalled and executed in 1142 on fabricated treason charges orchestrated by Chancellor Qin Hui?",
+    "answer": "Yue Fei",
+    "detail": "Revered in Chinese tradition as the ultimate exemplar of loyalty, Yue Fei was posthumously rehabilitated, and cast-iron statues depicting a kneeling Qin Hui were installed outside his Hangzhou tomb.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-062",
+    "category": "history",
+    "question": "Which Tang-era ruler—the only woman in Chinese history to reign in her own right as emperor—interrupted the Tang line from 690 to 705 by proclaiming her own Zhou Dynasty?",
+    "answer": "Wu Zetian",
+    "detail": "Rising from a junior concubine of Taizong to empress consort of Gaozong, Wu Zetian expanded the civil service examinations to curb aristocratic power and generously patronized Buddhist sculpture at Longmen.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-063",
+    "category": "history",
+    "question": "At which 751 CE battle in Central Asia did Abbasid Caliphate forces and Karluk allies defeat a Tang Dynasty army commanded by Gao Xianzhi, checking Tang westward expansion?",
+    "answer": "Battle of Talas",
+    "detail": "Later Arabic and Chinese traditions credited Chinese prisoners taken at Talas with introducing papermaking to Samarkand and the Islamic world, though paper had already begun circulating along Silk Road routes earlier.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-064",
+    "category": "history",
+    "question": "What was the Chinese name of the world's first government-issued paper currency, nationalized in Sichuan during the Northern Song Dynasty around 1024 CE?",
+    "answer": "Jiaozi",
+    "detail": "Evolving from private merchant deposit notes devised to avoid hauling heavy iron coins across Sichuan, jiaozi became a state monopoly under Emperor Renzong centuries before banknotes appeared in Europe.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-065",
+    "category": "history",
+    "question": "At which 1279 naval battle off Guangdong did Yuan Dynasty forces under Zhang Hongfan destroy the final Southern Song fleet, ending the Song Dynasty as Prime Minister Lu Xiufu leaped into the sea with the young boy emperor?",
+    "answer": "Battle of Yamen",
+    "detail": "Though heavily outnumbered in vessels, Zhang Hongfan blockaded the Song fleet's access to fresh water and attacked with the shifting tide, completing Kublai Khan's conquest of China.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-066",
+    "category": "history",
+    "question": "Which second Abbasid caliph founded the circular city of Baghdad in 762 CE as the empire's new capital, formally naming it Madinat al-Salam ('City of Peace')?",
+    "answer": "Al-Mansur",
+    "detail": "Choosing a strategic Tigris site near the ruins of Sasanian Ctesiphon, Al-Mansur laid out the Round City with four equidistant gates converging on his central palace and great mosque.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-067",
+    "category": "history",
+    "question": "Which Umayyad prince survived the 750 CE Abbasid purge of his family, fled across North Africa, and founded the independent Emirate of Córdoba in Al-Andalus in 756?",
+    "answer": "Abd al-Rahman I",
+    "detail": "Admiringly dubbed 'the Falcon of Quraysh' by his Abbasid rival Al-Mansur, he began construction of the Great Mosque of Córdoba and established an Umayyad realm in Iberia that endured nearly three centuries.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-068",
+    "category": "history",
+    "question": "Which Basra-born polymath composed the seven-volume Book of Optics (Kitab al-Manazir) while under house arrest in Fatimid Cairo, pioneering controlled experimental physics?",
+    "answer": "Ibn al-Haytham",
+    "detail": "Known in Latin Europe as Alhazen, he overturned classical extramission theories by proving that vision occurs when light rays enter the eye, using the camera obscura to demonstrate rectilinear light propagation.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-069",
+    "category": "history",
+    "question": "Which Shi'a Ismaili dynasty conquered Egypt in 969 CE, founding both Cairo and Al-Azhar University as a rival to the Sunni Abbasid Caliphate?",
+    "answer": "Fatimid Caliphate",
+    "detail": "Claiming descent from the Prophet Muhammad's daughter Fatima, the Fatimids built a maritime trading empire centered on Egypt until Saladin abolished their caliphate in 1171.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-070",
+    "category": "history",
+    "question": "Which Persian scholar working at Baghdad's House of Wisdom under Caliph al-Ma'mun authored the mathematical treatise whose Arabic title al-jabr gave English the word 'algebra'?",
+    "answer": "Al-Khwarizmi",
+    "detail": "The Latinized form of his name, Algoritmi, yielded the term 'algorithm,' while his treatise on Hindu-Arabic numerals helped transmit decimal positional notation across the Mediterranean world.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-071",
+    "category": "history",
+    "question": "Which towering 11th-century Persian vizier administered the Great Seljuk Empire under Alp Arslan and Malik-Shah I, founded the Nizamiyya madrasas, and was assassinated by the Hashashin in 1092?",
+    "answer": "Nizam al-Mulk",
+    "detail": "Author of the celebrated treatise on statecraft Siyasatnama ('Book of Government'), he became the first major political figure killed by Hassan-i Sabbah's Nizari Ismailis based at Alamut.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-072",
+    "category": "history",
+    "question": "Which 14th-century Tunisian historian and jurist wrote the Muqaddimah (1377), pioneering historical sociology through his analysis of asabiyyah, or social cohesion?",
+    "answer": "Ibn Khaldun",
+    "detail": "Written as the prolegomenon to his universal history Kitab al-Ibar, the Muqaddimah examined the cyclical rise and decay of dynasties; late in life its author was lowered by rope from besieged Damascus to debate Timur.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-073",
+    "category": "history",
+    "question": "Which 12th-century Cordoban polymath, known in medieval Europe as Averroes, wrote towering commentaries on Aristotle that reshaped Christian and Jewish scholasticism?",
+    "answer": "Ibn Rushd",
+    "detail": "Serving as chief judge of Córdoba and court physician to the Almohad caliphs, Ibn Rushd defended Aristotelian philosophy against al-Ghazali's attacks in his rebuttal 'The Incoherence of the Incoherence.'",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-074",
+    "category": "history",
+    "question": "At which September 1260 battle in the Jezreel Valley did the Egyptian Mamluks under Qutuz and Baibars inflict a decisive defeat on Kitbuqa's Mongol army, permanently halting Mongol expansion toward Egypt?",
+    "answer": "Battle of Ain Jalut",
+    "detail": "Capitalizing on Hulagu Khan's departure eastward following Möngke Khan's death, the Mamluks lured the reduced Mongol force into a classic feigned-retreat ambush near the Spring of Goliath.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-075",
+    "category": "history",
+    "question": "Which foremost Mongol strategist—born the son of an Uriankhai blacksmith—masterminded the invasions of both Jin China and Eastern Europe, winning decisive victories at the Kalka River and Mohi?",
+    "answer": "Subutai",
+    "detail": "One of Genghis Khan's 'Four Hounds,' Subutai coordinated multi-pronged offensives across thousands of miles of Eurasia and reportedly directed more than twenty major campaigns without a decisive defeat.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-076",
+    "category": "history",
+    "question": "What was the name of the Mongol Empire's transcontinental horse-relay postal and intelligence network, stocked with fresh mounts and provisions at regular stations across Eurasia?",
+    "answer": "Yam",
+    "detail": "Systematized under Ögedei Khan, the yam (or örtöö) allowed imperial messengers carrying official metal paiza passports to cover up to 200 miles in a single day.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-077",
+    "category": "history",
+    "question": "Which Mongol khanate, carved out across Persia and Mesopotamia by Genghis Khan's grandson Hulagu after the 1258 Sack of Baghdad, officially adopted Islam under Ghazan Khan in 1295?",
+    "answer": "Ilkhanate",
+    "detail": "Meaning 'subordinate khanate' in nominal deference to the Great Khan in East Asia, the Ilkhanate became a vibrant patron of Persian art and scholarship—including Rashid al-Din's world history—before disintegrating after 1335.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-078",
+    "category": "history",
+    "question": "At which April 1241 battle near the Sajó River did Batu Khan and Subutai crush King Béla IV's army, devastating the Kingdom of Hungary?",
+    "answer": "Battle of Mohi",
+    "detail": "Fought just two days after another Mongol wing routed a Polish-German host at Legnica, Mohi saw Mongol catapults clear the river bridge while Subutai outflanked the Hungarian wagon fort overnight.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-079",
+    "category": "history",
+    "question": "What name was given to the formal council of Mongol princes and military commanders convened to elect a new Great Khan or authorize major imperial campaigns?",
+    "answer": "Kurultai",
+    "detail": "Because senior Chinggisid princes were expected to return to Mongolia in person to attend a kurultai, the death of Ögedei Khan in December 1241 helped trigger the Mongol withdrawal from Central Europe.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-080",
+    "category": "history",
+    "question": "At which Good Friday battle near Dublin in 1014 did Ireland's High King Brian Boru defeat a Leinster and Norse coalition, only to be slain in his tent during the rout?",
+    "answer": "Battle of Clontarf",
+    "detail": "Although later romanticized as the expulsion of Vikings from Ireland, Norse mercenaries fought on both sides, and the Hiberno-Norse kingdom of Dublin endured under Sigtrygg Silkbeard.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-081",
+    "category": "history",
+    "question": "Which King of Norway—who had previously commanded troops in the Byzantine Empire's Varangian Guard—was killed invading England at the Battle of Stamford Bridge in September 1066?",
+    "answer": "Harald Hardrada",
+    "detail": "Allied with Harold Godwinson's estranged brother Tostig, Hardrada was surprised without armor at Stamford Bridge; his defeat and death are conventionally taken to mark the close of the Viking Age.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-082",
+    "category": "history",
+    "question": "Which West Frankish king concluded the 911 Treaty of Saint-Clair-sur-Epte, ceding lands around Rouen to the Viking leader Rollo that became the Duchy of Normandy?",
+    "answer": "Charles the Simple",
+    "detail": "In exchange for territories along the lower Seine, Rollo accepted Christian baptism and swore to defend the river against other Norse raiders, founding the dynasty of William the Conqueror.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-083",
+    "category": "history",
+    "question": "Which 10th-century Danish king erected the larger of the Jelling Stones, boasting that he had won all Denmark and Norway and 'made the Danes Christian'?",
+    "answer": "Harald Bluetooth",
+    "detail": "Builder of circular Viking ring fortresses like Trelleborg, Harald Bluetooth inspired the name of the Bluetooth wireless protocol a millennium later, whose logo combines the Nordic runes for his initials H and B.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-084",
+    "category": "history",
+    "question": "At which May 878 battle in Wiltshire did King Alfred the Great defeat the Viking king Guthrum, leading to Guthrum's baptism at Wedmore and the eventual formation of the Danelaw?",
+    "answer": "Battle of Edington",
+    "detail": "Emerging from his winter stronghold in the Somerset marshes at Athelney, Alfred broke the Viking shield wall and besieged Guthrum at Chippenham until the Norse leader accepted peace and Christian baptism.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-085",
+    "category": "history",
+    "question": "Excavated in the 1960s by Helge and Anne Stine Ingstad, which archaeological site at the northern tip of Newfoundland remains the only universally accepted Norse settlement in North America outside Greenland?",
+    "answer": "L'Anse aux Meadows",
+    "detail": "Radiocarbon analysis published in 2021, anchored to an abrupt 993 CE cosmic-ray spike in tree rings, pinpointed Norse woodcutting at L'Anse aux Meadows to the exact year 1021 CE.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-086",
+    "category": "history",
+    "question": "Who founded the Mali Empire around 1235 CE after defeating the Sosso ruler Soumaoro Kanté at the Battle of Kirina?",
+    "answer": "Sundiata Keita",
+    "detail": "Celebrated in the oral Epic of Sundiata preserved by Mandinka griots, he established his imperial center at Niani and promulgated the Kouroukan Fouga, a foundational oral charter of Mali.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-087",
+    "category": "history",
+    "question": "Which Granadan poet and architect accompanied Mansa Musa back from Mecca in 1325 and is traditionally credited with designing Timbuktu's Djinguereber Mosque?",
+    "answer": "Abu Ishaq al-Sahili",
+    "detail": "Commissioned by Mansa Musa during his celebrated hajj, al-Sahili also built an audience hall at the Malian capital and is associated with introducing burnt-brick construction at Gao.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-088",
+    "category": "history",
+    "question": "Which celebrated 1375 Majorcan world map, attributed to Abraham Cresques, depicts Mansa Musa enthroned in West Africa holding a golden orb and scepter?",
+    "answer": "Catalan Atlas",
+    "detail": "Commissioned by King Peter IV of Aragon as a gift for Charles V of France, its inscription hails Mansa Musa as the richest and noblest sovereign of those lands owing to the abundance of gold found in his realm.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-089",
+    "category": "history",
+    "question": "Which medieval Swahili island city-state off modern Tanzania controlled the Indian Ocean gold trade emanating from Great Zimbabwe and drew high praise from Ibn Battuta in 1331?",
+    "answer": "Kilwa Kisiwani",
+    "detail": "Ruled by the Shirazi and Mahdali dynasties, Kilwa minted its own copper coinage and erected the sprawling Husuni Kubwa palace before Portuguese bombardment shattered its independence in 1505.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-090",
+    "category": "history",
+    "question": "Which Shona state, founded around 1430 by Nyatsimba Mutota in the Zambezi valley, succeeded Great Zimbabwe as the dominant power in southern Africa's gold-producing interior?",
+    "answer": "Kingdom of Mutapa",
+    "detail": "Also called Munhumutapa or Monomotapa by later European chroniclers, Mutapa rose just as Great Zimbabwe's urban core declined around 1450, channeling gold exports toward coastal Swahili ports such as Sofala.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-091",
+    "category": "history",
+    "question": "Which 4th-century ruler of the Kingdom of Aksum in modern Ethiopia and Eritrea converted to Christianity under Frumentius, making Aksum one of the world's earliest Christian states?",
+    "answer": "Ezana",
+    "detail": "Ezana's conversion around 330–340 CE is vividly attested by Aksumite coins on which the pagan crescent-and-disc emblem gave way to the Christian cross, alongside his trilingual stone stelae.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-092",
+    "category": "history",
+    "question": "At which July 1187 battle in Galilee did Saladin destroy the Crusader army of King Guy of Lusignan, capturing the relic of the True Cross and precipitating the fall of Jerusalem?",
+    "answer": "Battle of Hattin",
+    "detail": "Saladin lured the water-starved Crusaders onto the arid plateau beneath the volcanic Horns of Hattin, set dry grass alight upwind, and personally executed the truce-breaking baron Raynald of Châtillon after the surrender.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-093",
+    "category": "history",
+    "question": "Which blind, octogenarian Doge of Venice diverted the Fourth Crusade to seize Zara in 1202 and sack Christian Constantinople in 1204?",
+    "answer": "Enrico Dandolo",
+    "detail": "Leveraging the Crusaders' inability to pay Venice's contracted shipbuilding debt, Dandolo steered the expedition against Venice's rivals; he died in Constantinople in 1205 and was buried inside the Hagia Sophia.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-094",
+    "category": "history",
+    "question": "At which November 1177 battle did the sixteen-year-old, leprosy-stricken King Baldwin IV of Jerusalem rout a vastly larger Ayyubid invasion force led by Saladin?",
+    "answer": "Battle of Montgisard",
+    "detail": "Supported by Raynald of Châtillon and a small contingent of Knights Templar, Baldwin struck Saladin's dispersed troops and baggage train near Ramla, forcing Saladin to flee back toward Egypt on a racing camel.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-095",
+    "category": "history",
+    "question": "Proclaimed by Pope Innocent III in 1209 and spearheaded militarily by Simon de Montfort the Elder, which twenty-year crusade targeted the Cathar religious movement in southern France?",
+    "answer": "Albigensian Crusade",
+    "detail": "Named after the Languedoc town of Albi, the brutal campaign began with the massacre of Béziers and ended by extinguishing the autonomy of the Counts of Toulouse and uniting Occitania with the French crown.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-096",
+    "category": "history",
+    "question": "Which excommunicated Holy Roman Emperor regained Jerusalem, Bethlehem, and Nazareth for Christian rule in 1229 purely through negotiation with the Ayyubid sultan al-Kamil?",
+    "answer": "Frederick II",
+    "detail": "Known as Stupor Mundi ('Wonder of the World'), the Arabic-speaking Hohenstaufen monarch concluded the Treaty of Jaffa during the Sixth Crusade, crowning himself King of Jerusalem without fighting a single pitched battle.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-097",
+    "category": "history",
+    "question": "At which September 1396 battle on the Danube did Ottoman Sultan Bayezid I annihilate a multinational Franco-Hungarian crusading army led by King Sigismund of Hungary?",
+    "answer": "Battle of Nicopolis",
+    "detail": "Widely regarded as the last great crusade of the Middle Ages, Nicopolis collapsed after French knights under John the Fearless rashly charged ahead of Sigismund's infantry into Ottoman defensive stakes and Janissaries.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-098",
+    "category": "history",
+    "question": "Which 1164 set of sixteen legislative articles issued by King Henry II sought to curtail clerical immunity and appeals to Rome, provoking his fatal rift with Archbishop Thomas Becket?",
+    "answer": "Constitutions of Clarendon",
+    "detail": "Claiming to restore the ancestral customs of Henry I, Henry II demanded that 'criminous clerks' found guilty in ecclesiastical courts be surrendered to royal justices for secular punishment.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-099",
+    "category": "history",
+    "question": "At which August 1265 battle in Worcestershire did the future Edward I defeat and kill the rebel baronial leader Simon de Montfort, restoring King Henry III to power?",
+    "answer": "Battle of Evesham",
+    "detail": "Cornered in a bend of the River Avon after Edward had shattered his son's relieving force at Kenilworth, Montfort was cut down by a hand-picked royalist squad and his body was brutally mutilated.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-100",
+    "category": "history",
+    "question": "Which Gascon favorite of King Edward II was seized by rebellious barons led by Thomas of Lancaster and beheaded at Blacklow Hill in 1312?",
+    "answer": "Piers Gaveston",
+    "detail": "Elevated to Earl of Cornwall by Edward II, Gaveston alienated the English baronage through his abrasive wit and lavish patronage; Edward later avenged his execution by defeating and beheading Lancaster in 1322.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-101",
+    "category": "history",
+    "question": "By what grim nickname is the 1388 English parliamentary session known, during which the Lords Appellant purged King Richard II's court and executed favorites including Chief Justice Robert Tresilian?",
+    "answer": "Merciless Parliament",
+    "detail": "Spearheaded by five magnates including Thomas of Woodstock and Henry Bolingbroke, the Merciless Parliament humiliated Richard II and sparked the bitter vendetta that culminated in his deposition in 1399.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-102",
+    "category": "history",
+    "question": "Which last sovereign native Prince of Wales was killed in a skirmish near Builth Wells in December 1282 during King Edward I's conquest of Wales?",
+    "answer": "Llywelyn ap Gruffudd",
+    "detail": "Remembered as Llywelyn ein Llyw Olaf ('Llywelyn our Last Leader'), his death ended native Welsh independence, after which Edward I secured the principality with his 'Iron Ring' of castles and the Statute of Rhuddlan.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-103",
+    "category": "history",
+    "question": "Which 1120 shipwreck off Barfleur in Normandy drowned William Adelin, the only legitimate son of Henry I, triggering the succession crisis that ultimately brought the Plantagenets to the English throne?",
+    "answer": "White Ship disaster",
+    "detail": "William Adelin's death plunged England into the civil war known as the Anarchy between Empress Matilda and Stephen of Blois, settled in 1153 by the Treaty of Wallingford naming Matilda's son Henry Plantagenet as heir.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-104",
+    "category": "history",
+    "question": "Which Archbishop of Canterbury mediated between King John and the rebellious barons at Runnymede in June 1215, playing a central role in shaping Magna Carta?",
+    "answer": "Stephen Langton",
+    "detail": "Appointed by Pope Innocent III over John's furious opposition—sparking a six-year papal interdict on England—Langton had earlier produced Henry I's 1100 Charter of Liberties to anchor the barons' demands.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-105",
+    "category": "history",
+    "question": "Issued in 1217 alongside a reissued Great Charter under the regency of William Marshal, which companion charter restored free men's economic rights in royal woodlands and prompted Magna Carta to be called 'Great'?",
+    "answer": "Charter of the Forest",
+    "detail": "Because this companion document was physically smaller, the larger 1215/1217 charter became known as Magna Carta to distinguish them; it restored commoners' rights to pasture livestock, gather firewood, and forage in disafforested royal lands.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-106",
+    "category": "history",
+    "question": "Which 1258 constitutional settlement forced King Henry III to govern alongside a baronial council of fifteen and summon parliaments three times a year?",
+    "answer": "Provisions of Oxford",
+    "detail": "Drafted by reformers including Simon de Montfort after Henry's costly Sicilian misadventure, the Provisions are often viewed as England's first written constitutional framework and triggered the Second Barons' War when Henry repudiated them.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-107",
+    "category": "history",
+    "question": "Which 1360 treaty—negotiated after the capture of King John II of France at Poitiers—saw Edward III renounce his claim to the French throne in exchange for full sovereignty over Aquitaine and a ransom of three million gold crowns?",
+    "answer": "Treaty of Brétigny",
+    "detail": "Ratified at Calais later that year, Brétigny marked the high-water mark of English territorial gains in the first phase of the Hundred Years' War, though formal renunciations were never exchanged and war resumed in 1369.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-108",
+    "category": "history",
+    "question": "Which Breton soldier and Constable of France reversed English conquests in the 1370s through Fabian attrition warfare, avoiding pitched battles while steadily retaking fortresses for Charles V?",
+    "answer": "Bertrand du Guesclin",
+    "detail": "Harrying English chevauchées through ambushes and scorched-earth tactics, du Guesclin recovered almost all the lands lost at Brétigny before dying of illness during a siege in 1380.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-109",
+    "category": "history",
+    "question": "Which 1420 treaty—forged by the Anglo-Burgundian alliance after Agincourt—disinherited the French Dauphin Charles and recognized King Henry V of England as heir and regent of France?",
+    "answer": "Treaty of Troyes",
+    "detail": "Sealed by Henry V's marriage to Catherine of Valois, the settlement faltered when Henry V died of dysentery in August 1422—just two months before King Charles VI—leaving the dual claim to his infant son Henry VI.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "hsam-110",
+    "category": "history",
+    "question": "At which June 1429 battle—fought weeks after the relief of Orléans—did the French vanguard under La Hire, advancing ahead of Joan of Arc's main army, annihilate an unprepared English force under John Talbot?",
+    "answer": "Battle of Patay",
+    "detail": "Alerted to the English ambush when a startled stag flushed out hidden bowmen, French cavalry charged before the longbowmen could plant their stakes, capturing Talbot and opening the road to Charles VII's coronation at Reims.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  }
+]

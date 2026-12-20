@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "arva-001",
+    "category": "arts",
+    "question": "In 1401, Filippo Brunelleschi lost the famed competition to design the bronze north doors of the Florence Baptistery to which sculptor, prompting Brunelleschi to pivot toward architecture?",
+    "answer": "Lorenzo Ghiberti",
+    "detail": "Both artists submitted bronze quatrefoil reliefs of the Sacrifice of Isaac, which survive side by side in Florence's Bargello museum; Ghiberti later also created the East Doors dubbed the 'Gates of Paradise' by Michelangelo.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-002",
+    "category": "arts",
+    "question": "Which Italian Mannerist created the 1524 'Self-Portrait in a Convex Mirror', painting directly onto a specially turned wooden hemisphere to replicate the distortion of a barber's mirror?",
+    "answer": "Parmigianino",
+    "detail": "Born Girolamo Francesco Maria Mazzola, the 21-year-old artist brought the virtuosic panel to Rome to impress Pope Clement VII; it later inspired John Ashbery's Pulitzer Prize-winning 1975 poem of the same name.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-003",
+    "category": "arts",
+    "question": "What 16-cell mathematical object appears in the upper right corner of Albrecht Dürer's 1514 engraving 'Melencolia I', with its bottom row embedding the year 1514?",
+    "answer": "A magic square",
+    "detail": "Every row, column, main diagonal, and 2x2 quadrant of Dürer's 4x4 magic square sums to 34, while the middle two cells of the bottom row display 15 and 14 to record the print's date.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-004",
+    "category": "arts",
+    "question": "In Raphael's Vatican fresco 'The School of Athens', Michelangelo is portrayed in stonecutter's boots leaning on a marble block in the guise of which pre-Socratic 'weeping philosopher'?",
+    "answer": "Heraclitus",
+    "detail": "Raphael added the brooding Heraclitus as a late afterthought in the lower center of the composition, reportedly after seeing Michelangelo's newly unveiled Sistine Chapel ceiling.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-005",
+    "category": "arts",
+    "question": "What name is given to Benvenuto Cellini's 1543 gold, enamel, and ebony salt cellar crafted for King Francis I of France, stolen from Vienna's Kunsthistorisches Museum in 2003?",
+    "answer": "Saliera",
+    "detail": "Depicting Neptune and Tellus reclining opposite each other to symbolize sea and earth, the Saliera is Cellini's only surviving work in precious metal; thief Robert Mang buried it in a forest before turning himself in three years later.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-006",
+    "category": "arts",
+    "question": "Which 1432 Early Netherlandish polyptych by Hubert and Jan van Eyck for St. Bavo's Cathedral is widely regarded as the most frequently stolen artwork in history?",
+    "answer": "The Ghent Altarpiece",
+    "detail": "Also titled 'The Adoration of the Mystic Lamb', panels of the altarpiece have been seized or targeted over a dozen times—including by Napoleon, the Nazis, and a 1934 thief who stole 'The Just Judges' panel, still missing today.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-007",
+    "category": "arts",
+    "question": "Which 15th-century Italian master revolutionized foreshortening in his 'Lamentation of Christ' (c. 1480), depicting the dead Jesus feet-first on a marble slab from an audaciously low viewpoint?",
+    "answer": "Andrea Mantegna",
+    "detail": "To keep the composition visually natural rather than grotesque, Mantegna subtly cheated strict mathematical perspective by shrinking Christ's feet while enlarging the torso and head.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-008",
+    "category": "arts",
+    "question": "Which female Italian Renaissance portraitist from Cremona was praised by Michelangelo, served as court painter to King Philip II of Spain, and lived into her nineties?",
+    "answer": "Sofonisba Anguissola",
+    "detail": "One of the first women artists to win international fame, Anguissola met a young Anthony van Dyck in Palermo in 1624; he sketched her portrait and recorded her advice on lighting portraits.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-009",
+    "category": "arts",
+    "question": "Which Mediterranean island was the birthplace of Mannerist painter Doménikos Theotokópoulos, known as El Greco, where he trained as a Byzantine icon painter before moving to Venice and Toledo?",
+    "answer": "Crete",
+    "detail": "Born in Candia (modern Heraklion) when Crete was a Venetian colony, El Greco signed his paintings in Greek characters throughout his career, fusing post-Byzantine iconography with Venetian color.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-010",
+    "category": "arts",
+    "question": "Which Venetian Renaissance master painted 'The Tempest' (c. 1508)—often cited as the first true landscape painting in Western art—whose enigmatic soldier and nursing woman still defy scholarly consensus?",
+    "answer": "Giorgione",
+    "detail": "X-rays revealed that Giorgione originally painted a nude female bather where the standing soldier now appears; he died of the plague in 1510 around age 32, leaving several works completed by Titian.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-011",
+    "category": "arts",
+    "question": "Which Italian Baroque painter—the first woman admitted to Florence's Accademia delle Arti del Disegno in 1616—depicted 'Judith Slaying Holofernes' with visceral Caravaggesque brutality?",
+    "answer": "Artemisia Gentileschi",
+    "detail": "Trained by her painter father Orazio, Gentileschi painted two renowned versions of the biblical beheading—now in Naples and Florence's Uffizi—often read through the trauma of her 1612 rape trial against Agostino Tassi.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-012",
+    "category": "arts",
+    "question": "In Diego Velázquez's 1656 masterpiece 'Las Meninas', which Spanish royal couple appear only as a dim reflection in the mirror on the far back wall?",
+    "answer": "Philip IV and Mariana",
+    "detail": "The mirror implies that King Philip IV and Queen Mariana of Austria are standing in the exact spot occupied by the viewer, turning the court portrait into a celebrated riddle of perspective and gaze.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-013",
+    "category": "arts",
+    "question": "Which Dutch Golden Age painter—Rembrandt's most gifted pupil and creator of the 1654 masterpiece 'The Goldfinch'—was killed at age 32 in the Delft gunpowder explosion?",
+    "answer": "Carel Fabritius",
+    "detail": "The October 1654 'Delft Thunderclap' obliterated Fabritius's studio and most of his output, leaving barely a dozen surviving paintings; 'The Goldfinch' later inspired Donna Tartt's 2013 Pulitzer-winning novel.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-014",
+    "category": "arts",
+    "question": "Which Baroque sculptor carved 'The Ecstasy of Saint Teresa' (1647–1652) for Rome's Cornaro Chapel, framing the marble vision like a theatrical stage watched by sculpted patrons from side boxes?",
+    "answer": "Gian Lorenzo Bernini",
+    "detail": "Hidden behind the altar pediment, a concealed yellow-glass window bathes Bernini's gilded bronze rays in natural daylight, unifying sculpture, architecture, and painting into what he called a 'bel composto'.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-015",
+    "category": "arts",
+    "question": "What Dutch Golden Age still-life genre, named from the Latin word for 'emptiness', arranges skulls, hourglasses, snuffed candles, and overripe fruit to remind viewers of life's transience?",
+    "answer": "Vanitas",
+    "detail": "Rooted in the opening line of Ecclesiastes ('Vanitas vanitatum omnia vanitas'), the genre flourished in 17th-century Leiden among masters such as Harmen Steenwijck and David Bailly.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-016",
+    "category": "arts",
+    "question": "Which Dutch Golden Age master of Haarlem's Guild of St. Luke had works like 'The Proposition' misattributed to Frans Hals until her distinctive 'JL' and star monogram was rediscovered in 1893?",
+    "answer": "Judith Leyster",
+    "detail": "Leyster chose a star ('ster' in Dutch) for her monogram as a visual pun on her surname, meaning 'lodestar'; art historian Cornelis Hofstede de Groot restored her oeuvre after spotting the hidden signature.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-017",
+    "category": "arts",
+    "question": "Which French Rococo painter created 'The Swing' (1767), showing a young woman kicking off her pink slipper toward a hidden admirer while a statue of Cupid holds a finger to his lips?",
+    "answer": "Jean-Honoré Fragonard",
+    "detail": "Commissioned by Baron de Saint-Julien after Gabriel-François Doyen declined the risqué brief, the painting hangs in London's Wallace Collection and includes Étienne Maurice Falconet's sculpture 'Menacing Cupid'.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-018",
+    "category": "arts",
+    "question": "What darkened optical box with a lens or pinhole is widely argued by art historians to have aided Johannes Vermeer's hyper-precise perspective and soft-focus specular highlights?",
+    "answer": "Camera obscura",
+    "detail": "Vermeer's tiny beaded dots of bright paint—known as pointillé highlights—in works like 'The Milkmaid' and 'View of Delft' closely mirror the 'circles of confusion' projected by a 17th-century lens.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-019",
+    "category": "arts",
+    "question": "Which Italian Baroque architectural rival of Bernini designed the undulating façade of Rome's San Carlo alle Quattro Fontane and the spiraling lantern of Sant'Ivo alla Sapienza?",
+    "answer": "Francesco Borromini",
+    "detail": "Unlike the courtly Bernini, the melancholic stonemason Borromini built radical geometric spaces from intersecting triangles and ovals; plagued by depression, he died by suicide in 1667.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-020",
+    "category": "arts",
+    "question": "Which French Baroque classicist painted 'Et in Arcadia ego' (1637–1638), depicting shepherds puzzling over a tomb inscription in an idealized pastoral landscape?",
+    "answer": "Nicolas Poussin",
+    "detail": "Spending almost his entire career in Rome, Poussin championed intellect and crisp draughtsmanship over color, sparking the French Academy's famous dispute between 'Poussinistes' and 'Rubénistes'.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-021",
+    "category": "arts",
+    "question": "Which Spanish master painted his 14 brooding 'Black Paintings'—including 'Saturn Devouring His Son'—directly onto the plaster walls of his Madrid farmhouse, the Quinta del Sordo?",
+    "answer": "Francisco Goya",
+    "detail": "Created between 1819 and 1823 while Goya was deaf and isolated, the murals were never intended for public viewing; they were painstakingly transferred onto canvas in 1874 and donated to the Prado.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-022",
+    "category": "arts",
+    "question": "Which French Romantic painter interviewed survivors, studied severed limbs in morgues, and commissioned a scale model before unveiling 'The Raft of the Medusa' at the 1819 Paris Salon?",
+    "answer": "Théodore Géricault",
+    "detail": "Only 27 when he completed the 16-by-23-foot canvas, Géricault scandalized the Bourbon Restoration by dramatizing the 1816 shipwreck caused by an incompetent aristocratic naval captain.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-023",
+    "category": "arts",
+    "question": "Which German Romantic painter's 1818 'Wanderer above the Sea of Fog' popularized the Rückenfigur motif—a figure viewed from behind inviting spectators into the sublime landscape?",
+    "answer": "Caspar David Friedrich",
+    "detail": "Painted in Dresden and housed in the Hamburger Kunsthalle, the oil canvas portrays a dark-coated traveler surveying mist-shrouded peaks in the Elbe Sandstone Mountains.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-024",
+    "category": "arts",
+    "question": "Which 1793 Neoclassical painting by Jacques-Louis David depicts a murdered French Revolutionary journalist slumped in a medicinal bathtub clutching Charlotte Corday's petition?",
+    "answer": "The Death of Marat",
+    "detail": "David echoed the limp arm of Michelangelo's 'Pietà' and Caravaggio's 'Entombment', transforming the radical Jacobin Jean-Paul Marat into a secular martyr of the Revolution.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-025",
+    "category": "arts",
+    "question": "Which 1851–1852 Pre-Raphaelite painting by John Everett Millais required model Elizabeth Siddal to float for hours in a bathtub warmed by oil lamps, leaving her severely ill?",
+    "answer": "Ophelia",
+    "detail": "Millais spent five months painting the riverbank flora en plein air beside Surrey's Hogsmill River before adding Siddal in his London studio; when the lamps went out mid-winter, her father threatened legal action over her medical bills.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-026",
+    "category": "arts",
+    "question": "Which French Realist painter's monumental 1849–1850 canvas 'A Burial at Ornans' shocked the Paris Salon by giving a provincial funeral the massive scale reserved for history painting?",
+    "answer": "Gustave Courbet",
+    "detail": "Using real villagers from his hometown of Ornans as models, Courbet championed unidealized everyday life and famously quipped, 'Show me an angel and I will paint one.'",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-027",
+    "category": "arts",
+    "question": "Which colossal bronze portal, commissioned in 1880 for a never-built Paris museum, served as the original sculptural matrix for Auguste Rodin's 'The Thinker' and 'The Kiss'?",
+    "answer": "The Gates of Hell",
+    "detail": "Inspired by Dante's 'Inferno' and Ghiberti's Florence Baptistery doors, Rodin worked on the 20-foot portal for 37 years until his death; 'The Thinker' was originally conceived as Dante brooding on the tympanum.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-028",
+    "category": "arts",
+    "question": "Which Italian Neoclassical sculptor carved 'Psyche Revived by Cupid's Kiss' (1787–1793) and the reclining nude portrait 'Venus Victrix' modeled on Napoleon's sister Pauline Bonaparte?",
+    "answer": "Antonio Canova",
+    "detail": "Celebrated across Europe as the 'new Phidias', Canova finished his Carrara marble surfaces with pumice and tinted wax to impart the luminous softness of living flesh.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-029",
+    "category": "arts",
+    "question": "Which American expatriate painter sued critic John Ruskin for libel in 1878 after Ruskin accused him of 'flinging a pot of paint in the public's face' over 'Nocturne in Black and Gold'?",
+    "answer": "James McNeill Whistler",
+    "detail": "Whistler won the courtroom battle—famously defending his 200-guinea fee as the price for 'the knowledge of a lifetime'—but was awarded only a single farthing in damages, pushing him into bankruptcy.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-030",
+    "category": "arts",
+    "question": "Which 1872 Claude Monet harbor painting of Le Havre inspired critic Louis Leroy's mocking review in 'Le Charivari', inadvertently giving Impressionism its name?",
+    "answer": "Impression, Sunrise",
+    "detail": "Shown at the 1874 First Impressionist Exhibition in photographer Nadar's former Paris studio, the misty oil canvas was stolen from the Musée Marmottan in 1985 and recovered in Corsica in 1990.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-031",
+    "category": "arts",
+    "question": "Which Post-Impressionist painter's 1884–1886 canvas 'A Sunday Afternoon on the Island of La Grande Jatte' pioneered chromoluminarism, popularly known as Pointillism?",
+    "answer": "Georges Seurat",
+    "detail": "Drawing on Michel Eugène Chevreul's optical color theories, Seurat executed over 60 preliminary oil sketches and drawings to juxtapose unmixed pigment dots before his sudden death at age 31 in 1891.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-032",
+    "category": "arts",
+    "question": "Which Provençal limestone mountain near Aix-en-Provence did Paul Cézanne paint more than 60 times in oils and watercolors, fracturing its form into planes that foreshadowed Cubism?",
+    "answer": "Mont Sainte-Victoire",
+    "detail": "Cézanne's obsessive late views replaced linear perspective with constructive blocks of color, prompting Pablo Picasso to hail him as 'the father of us all.'",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-033",
+    "category": "arts",
+    "question": "Which Pennsylvania-born Impressionist, mentored by Edgar Degas and barred from Paris's École des Beaux-Arts due to her gender, excelled in intimate portraits of mothers and children?",
+    "answer": "Mary Cassatt",
+    "detail": "Cassatt exhibited in four of the eight Paris Impressionist shows and advised American collectors such as Louisine Havemeyer, helping seed major Impressionist holdings in U.S. museums.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-034",
+    "category": "arts",
+    "question": "Which homeopathic physician in Auvers-sur-Oise treated Vincent van Gogh during his final two months and sat for a 1890 portrait that sold for a then-record $82.5 million in 1990?",
+    "answer": "Dr. Paul Gachet",
+    "detail": "Van Gogh painted two versions of the melancholic doctor resting beside a foxglove plant; Japanese paper magnate Ryoei Saito bought the first version at Christie's, setting an auction record that stood for 14 years.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-035",
+    "category": "arts",
+    "question": "Which self-taught French painter—nicknamed 'Le Douanier' after his job as a Paris toll collector—created lush jungle scenes like 'The Sleeping Gypsy' (1897) without ever leaving France?",
+    "answer": "Henri Rousseau",
+    "detail": "Rousseau assembled his exotic flora and lions from visits to Paris's Jardin des Plantes, illustrated magazines, and taxidermy displays; Picasso hosted a legendary 1908 Bateau-Lavoir banquet in his honor.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-036",
+    "category": "arts",
+    "question": "Which Vienna Secessionist painter's 1907 gold-leaf portrait of Adele Bloch-Bauer was the centerpiece of Maria Altmann's landmark 2006 Nazi-looted art restitution victory?",
+    "answer": "Gustav Klimt",
+    "detail": "Retitled 'The Lady in Gold' by the Nazis to erase its Jewish subject's identity, 'Portrait of Adele Bloch-Bauer I' was bought by Ronald Lauder for $135 million for New York's Neue Galerie after Austria returned it.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-037",
+    "category": "arts",
+    "question": "What art movement, literally meaning 'wild beasts', was christened by critic Louis Vauxcelles in 1905 after seeing riotously colored paintings by Henri Matisse and André Derain beside a classical torso?",
+    "answer": "Fauvism",
+    "detail": "Spotting an academic sculpture by Albert Marque amid the blazing canvases at the Salon d'Automne, Vauxcelles famously exclaimed 'Donatello chez les fauves!'—'Donatello among the wild beasts.'",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-038",
+    "category": "arts",
+    "question": "Which German Expressionist collective, founded in Munich in 1911 by Wassily Kandinsky and Franz Marc, took its name from a 1903 Kandinsky painting and Marc's love of horses?",
+    "answer": "Der Blaue Reiter",
+    "detail": "Translating to 'The Blue Rider', the almanac and exhibition group championed spiritual abstraction and chromatic symbolism before World War I dispersed its artists and killed Marc at Verdun in 1916.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-039",
+    "category": "arts",
+    "question": "Which French painter co-founded Cubism alongside Pablo Picasso between 1907 and 1914, prompting Picasso to remark that they worked 'like two mountaineers roped together'?",
+    "answer": "Georges Braque",
+    "detail": "Braque's 1908 landscapes of L'Estaque moved critic Louis Vauxcelles to mention 'bizarreries cubiques', coining Cubism's name; Braque also invented the papier collé collage technique in 1912.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-040",
+    "category": "arts",
+    "question": "Which radical 1907 Pablo Picasso oil painting—initially known as 'Le Bordel d'Avignon' after a Barcelona street of brothels—shattered single-point perspective with mask-like faces?",
+    "answer": "Les Demoiselles d'Avignon",
+    "detail": "Kept out of public view in Picasso's studio for nearly a decade after baffling friends like Matisse and Braque, the MoMA masterpiece is widely viewed as the launchpad of modern art.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-041",
+    "category": "arts",
+    "question": "What pseudonym did Marcel Duchamp paint in black on the 1917 porcelain urinal titled 'Fountain' submitted to New York's Society of Independent Artists exhibition?",
+    "answer": "R. Mutt",
+    "detail": "Duchamp explained the signature fused the J. L. Mott Iron Works plumbing manufacturer with the comic strip 'Mutt and Jeff'; though barred from display, Alfred Stieglitz's photograph immortalized the readymade.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-042",
+    "category": "arts",
+    "question": "What two-word psychological technique did Salvador Dalí coin in the 1930s for deliberately inducing hallucinatory double images, as seen in 'Swans Reflecting Elephants'?",
+    "answer": "Paranoiac-critical method",
+    "detail": "Dalí defined it as a 'spontaneous method of irrational knowledge' allowing clouds, rocks, or birds to morph visually into faces and creatures without sacrificing photorealistic precision.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-043",
+    "category": "arts",
+    "question": "Which German-born Dada and Surrealist pioneer invented both frottage (rubbing graphite over textured wood) and grattage (scraping wet oil paint across objects placed under the canvas)?",
+    "answer": "Max Ernst",
+    "detail": "Ernst hit upon frottage in 1925 while staring at worn floorboards in a Breton seaside inn, publishing the resulting hallucinatory portfolio of rubbings under the title 'Histoire Naturelle'.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-044",
+    "category": "arts",
+    "question": "Which Russian Suprematist shocked Petrograd's 1915 '0,10' exhibition by hanging his 'Black Square' diagonally across the upper corner traditionally reserved for a sacred Orthodox icon?",
+    "answer": "Kazimir Malevich",
+    "detail": "Hailing the monochrome square as 'the zero of form', Malevich sought pure non-objective art; modern X-rays revealed two colorful proto-Cubist compositions and a handwritten inscription hidden beneath the black paint.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-045",
+    "category": "arts",
+    "question": "Which Dutch modernist movement, founded in Leiden in 1917 by Theo van Doesburg and Piet Mondrian, restricted painting and architecture to primary colors, non-colors, and right-angled grids?",
+    "answer": "De Stijl",
+    "detail": "Meaning 'The Style' and synonymous with Neoplasticism, its geometric principles extended from Mondrian's canvases to Gerrit Rietveld's Red and Blue Chair and the Schröder House in Utrecht.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-046",
+    "category": "arts",
+    "question": "Which Italian Futurist sculpted the 1913 aerodynamic striding figure 'Unique Forms of Continuity in Space', now featured on the reverse of Italy's 20-euro-cent coin?",
+    "answer": "Umberto Boccioni",
+    "detail": "Existing only in plaster before Boccioni's death in a 1916 cavalry training accident, the statue was cast in bronze posthumously to immortalize the Futurist obsession with speed and motion.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-047",
+    "category": "arts",
+    "question": "Which Romanian modernist sculptor's sleek brass work 'Bird in Space' triggered a landmark 1927–1928 U.S. Customs Court trial after officials tried to tax it as manufactured metal rather than art?",
+    "answer": "Constantin Brâncuși",
+    "detail": "Judge Byron Waite ruled in Brâncuși's favor, legally expanding the American definition of sculpture beyond representational likeness and setting a major precedent for abstract art.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-048",
+    "category": "arts",
+    "question": "Which Swiss modernist sculptor—famed for his skeletal, elongated bronzes like 'Walking Man I'—spent years whittling plaster human figures so tiny they fit inside matchboxes?",
+    "answer": "Alberto Giacometti",
+    "detail": "Working from a cramped Montparnasse studio in Paris, Giacometti sculpted from memory rather than physical measurement to capture the psychological distance at which we perceive other people.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-049",
+    "category": "arts",
+    "question": "Which Yorkshire-born modernist sculptor pioneered piercing carved stone and wood with central holes in 1931—predating Henry Moore—and later led the St Ives art colony in Cornwall?",
+    "answer": "Barbara Hepworth",
+    "detail": "Hepworth's carved voids drew light into the core of monolithic forms; her 21-foot bronze 'Single Form' (1964) stands outside the United Nations headquarters in New York as a memorial to Dag Hammarskjöld.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-050",
+    "category": "arts",
+    "question": "Which German-born Bauhaus textile pioneer became the first weaver to receive a solo exhibition at New York's Museum of Modern Art in 1949, later teaching alongside her husband Josef at Black Mountain College?",
+    "answer": "Anni Albers",
+    "detail": "Steered into the Bauhaus weaving workshop because women were discouraged from architecture and metalwork, Albers revolutionized modern textiles with sound-absorbing, light-reflecting architectural wall hangings.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-051",
+    "category": "arts",
+    "question": "Which American art critic coined the term 'action painting' in a landmark December 1952 ARTnews essay, declaring that the canvas had become 'an arena in which to act'?",
+    "answer": "Harold Rosenberg",
+    "detail": "Rosenberg's existentialist view of Abstract Expressionism clashed fiercely with rival critic Clement Greenberg's formalism, which emphasized optical flatness and medium specificity.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-052",
+    "category": "arts",
+    "question": "Which Abstract Expressionist pioneered the 'soak-stain' technique in 1952's 'Mountains and Sea', pouring thinned oil paint directly onto raw unprimed canvas and bridging action painting to Color Field?",
+    "answer": "Helen Frankenthaler",
+    "detail": "Inspired by visiting Jackson Pollock's Long Island studio, the 23-year-old Frankenthaler diluted paint with turpentine so color fused into the weave, deeply influencing Morris Louis and Kenneth Noland.",
+    "source": "J! Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-053",
+    "category": "arts",
+    "question": "Which octagonal Houston sanctuary, opened in 1971, houses 14 towering maroon, plum, and black canvases completed shortly before their Color Field creator's suicide?",
+    "answer": "The Rothko Chapel",
+    "detail": "Commissioned by collectors John and Dominique de Menil as an interfaith space for contemplation and human rights, Mark Rothko never saw the finished building, having died in February 1970.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-054",
+    "category": "arts",
+    "question": "Which British Pop Art pioneer assembled the 1956 collage 'Just what is it that makes today's homes so different, so appealing?', featuring a bodybuilder holding a giant lollipop labeled 'POP'?",
+    "answer": "Richard Hamilton",
+    "detail": "Created for the 'This Is Tomorrow' exhibition at London's Whitechapel Art Gallery, the 10-by-9-inch collage of magazine clippings is widely considered the founding visual manifesto of Pop Art.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-055",
+    "category": "arts",
+    "question": "Which American artist bridged Abstract Expressionism and Pop Art with his 1950s 'Combines'—hybrid works like 'Monogram', which thrusts a stuffed Angora goat through a rubber tire?",
+    "answer": "Robert Rauschenberg",
+    "detail": "Vowing to operate in 'the gap between art and life', Rauschenberg also created a conceptual milestone in 1953 by spending weeks erasing a drawing gifted to him by Willem de Kooning.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-056",
+    "category": "arts",
+    "question": "Which American Land Artist moved over 6,500 tons of black basalt rock and earth into Utah's Great Salt Lake in 1970 to construct the 1,500-foot-long 'Spiral Jetty'?",
+    "answer": "Robert Smithson",
+    "detail": "Submerged for decades before droughts exposed it encrusted in white salt crystals, the earthwork became Smithson's signature piece; he died three years later in a plane crash while surveying 'Amarillo Ramp' in Texas.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-057",
+    "category": "arts",
+    "question": "Which French Nouveau Réaliste registered a luminous ultramarine pigment under his own initials in 1960 and orchestrated 'Anthropométries' using nude models as 'living paintbrushes'?",
+    "answer": "Yves Klein",
+    "detail": "International Klein Blue (IKB) suspended pure synthetic ultramarine pigment in a matte synthetic resin binder so the dried paint kept the velvety brilliance of raw powder.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-058",
+    "category": "arts",
+    "question": "Which American Minimalist sculptor—author of the 1965 essay 'Specific Objects'—transformed a former U.S. Army fort in Marfa, Texas, into the Chinati Foundation?",
+    "answer": "Donald Judd",
+    "detail": "Disillusioned with cramped commercial galleries, Judd moved to remote West Texas in the 1970s to create permanent site-specific installations, including 100 milled aluminum cubes inside two artillery sheds.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-059",
+    "category": "arts",
+    "question": "Which British figurative painter—famed for screaming popes and raw triptychs—worked in a notoriously chaotic South Kensington studio that was relocated intact to Dublin after his death?",
+    "answer": "Francis Bacon",
+    "detail": "Born in Dublin in 1909, Bacon left his 7 Reece Mews studio floor buried waist-deep in torn photographs and paint tubes; archaeologists catalogued over 7,000 items when moving it to the Hugh Lane Gallery.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-060",
+    "category": "arts",
+    "question": "At which Los Angeles gallery did Andy Warhol debut his 32 'Campbell's Soup Cans' in July 1962—his first solo Pop Art exhibition—where dealer Irving Blum bought the entire set for $1,000?",
+    "answer": "Ferus Gallery",
+    "detail": "Originally priced at $100 per canvas, Blum realized all 32 flavors belonged together as a single work and paid Warhol in ten $100 monthly installments; MoMA acquired the set in 1996.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-061",
+    "category": "arts",
+    "question": "Which American minimalist sculptor's 120-foot-long Cor-Ten steel wall 'Tilted Arc' was dismantled overnight from Manhattan's Federal Plaza in 1989 after a bitter public controversy?",
+    "answer": "Richard Serra",
+    "detail": "Serra argued unsuccessfully in court that relocating a site-specific work destroyed it; he later designed monumental walk-in torqued steel ellipses for Guggenheim Bilbao and Dia Beacon.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-062",
+    "category": "arts",
+    "question": "Which 1988 student-curated exhibition in a derelict London Docklands warehouse—organized by Damien Hirst while still at Goldsmiths—launched the Young British Artists movement?",
+    "answer": "Freeze",
+    "detail": "Visited by collector Charles Saatchi and Tate curator Nicholas Serota, the three-part show showcased 16 Goldsmiths students including Sarah Lucas, Gary Hume, and Mat Collishaw.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-063",
+    "category": "arts",
+    "question": "Which Young British Artist exhibited 'My Bed'—her unmade mattress surrounded by vodka bottles, cigarette butts, and slippers—as a 1999 Turner Prize finalist?",
+    "answer": "Tracey Emin",
+    "detail": "Though Steve McQueen won the 1999 prize, 'My Bed' became the era's most debated British artwork, fetching £2.54 million at Christie's in 2014 before going on long-term loan to Tate Britain.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-064",
+    "category": "arts",
+    "question": "After Banksy's 'Girl with Balloon' famously self-shredded through a hidden blade in its frame moments after selling at Sotheby's in October 2018, what new title was given to the half-shredded work?",
+    "answer": "Love is in the Bin",
+    "detail": "Certified by Banksy's authentication body Pest Control as a newly created artwork, the half-shredded canvas returned to Sotheby's in October 2021 and resold for £18.6 million—nearly 18 times its 2018 price.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-065",
+    "category": "arts",
+    "question": "Which Japanese contemporary artist—celebrated for polka-dotted pumpkins and mirrored 'Infinity Mirror Rooms'—has lived voluntarily in a Tokyo psychiatric hospital since 1977 while working daily in her nearby studio?",
+    "answer": "Yayoi Kusama",
+    "detail": "First winning acclaim in 1960s New York with her obsessive 'Infinity Nets' paintings and anti-war happenings, Kusama channels lifelong visual and auditory hallucinations into immersive repetition.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-066",
+    "category": "arts",
+    "question": "For which 2010 Museum of Modern Art retrospective did Serbian performance artist Marina Abramović sit motionless for 736 hours over three months as visitors queued to lock eyes with her?",
+    "answer": "The Artist Is Present",
+    "detail": "More than 1,500 visitors sat opposite Abramović, including a tearful surprise reunion with her former partner Ulay, with whom she had parted in 1988 after walking the Great Wall of China from opposite ends.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-067",
+    "category": "arts",
+    "question": "Which Chinese contemporary artist and dissident carpeted Tate Modern's Turbine Hall in 2010 with 100 million hand-painted porcelain sunflower seeds crafted by 1,600 artisans in Jingdezhen?",
+    "answer": "Ai Weiwei",
+    "detail": "Health officials closed the 150-ton porcelain bed to foot traffic over silica dust; the installation meditated on mass production, individuality, and Cultural Revolution propaganda portraying Mao as the sun.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-068",
+    "category": "arts",
+    "question": "Which French-American sculptor created 'Maman' (1999), a 30-foot-tall bronze and steel spider cradling marble eggs, as a tribute to her tapestry-restorer mother?",
+    "answer": "Louise Bourgeois",
+    "detail": "Unveiled as the inaugural Unilever Series commission at Tate Modern in 2000, permanent bronze casts of 'Maman' stand outside museums from Guggenheim Bilbao to the National Gallery of Canada.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-069",
+    "category": "arts",
+    "question": "Which Italian conceptual provocateur taped a fresh banana to a wall at Art Basel Miami Beach in 2019 as 'Comedian', and earlier sculpted a functional 18-karat gold toilet titled 'America'?",
+    "answer": "Maurizio Cattelan",
+    "detail": "'America' was stolen in a 2019 burglary at Blenheim Palace, while an edition of 'Comedian' sold for $6.24 million at Sotheby's in November 2024 to crypto entrepreneur Justin Sun, who promptly ate the fruit.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-070",
+    "category": "arts",
+    "question": "Which Danish-Icelandic installation artist filled Tate Modern's Turbine Hall in 2003 with a glowing artificial sun of mono-frequency lamps and a mirrored ceiling in 'The Weather Project'?",
+    "answer": "Olafur Eliasson",
+    "detail": "Attracting over two million visitors who sprawled across the floor gazing at their misty silhouettes, Eliasson left the scaffolding exposed from behind to reveal how perception and spectacle are engineered.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-071",
+    "category": "arts",
+    "question": "Which American artist famed for panoramic black cut-paper silhouettes confronting antebellum slavery sculpted the 35-foot sugar-coated sphinx 'A Subtlety' inside Brooklyn's Domino Sugar Refinery in 2014?",
+    "answer": "Kara Walker",
+    "detail": "Named a MacArthur Fellow at age 27 in 1997, Walker later unveiled 'Fons Americanus' (2019), a monumental critique of British imperial monuments inside Tate Modern's Turbine Hall.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-072",
+    "category": "arts",
+    "question": "Which German painter who fled East Germany months before the Berlin Wall rose in 1961 is equally acclaimed for blurred 'photo paintings', Cologne Cathedral's pixelated stained glass, and giant squeegee abstracts?",
+    "answer": "Gerhard Richter",
+    "detail": "Refusing a single stylistic trademark, Richter pivots freely between monochrome gray panels, photorealist portraits, and layered abstract paintings scraped horizontally across vast canvases with custom wooden blades.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-073",
+    "category": "arts",
+    "question": "Which British-Indian sculptor designed Chicago's stainless-steel 'Cloud Gate' and ignited an art-world feud in 2016 by securing exclusive artistic rights to the ultra-black pigment Vantablack?",
+    "answer": "Anish Kapoor",
+    "detail": "In retaliation for Kapoor's exclusivity deal with Surrey NanoSystems, artist Stuart Semple released 'Pinkest Pink' and 'Black 3.0' with terms of sale legally barring Kapoor from purchasing them.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-074",
+    "category": "arts",
+    "question": "What four-letter graffiti tag—an acronym for 'Same Old Shit'—did Jean-Michel Basquiat and Al Diaz spray-paint across Lower Manhattan in the late 1970s before Basquiat's meteoric gallery rise?",
+    "answer": "SAMO",
+    "detail": "Usually accompanied by a copyright symbol as SAMO©, the cryptic aphorisms turned Basquiat into a downtown cult figure; his 1982 skull painting 'Untitled' sold for $110.5 million in 2017.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-075",
+    "category": "arts",
+    "question": "What French-derived art term denotes a monochrome painting executed entirely in shades of gray, often used as an underpainting or to mimic carved stone relief?",
+    "answer": "Grisaille",
+    "detail": "From 'gris' (gray), Early Netherlandish painters like Jan van Eyck painted the closed outer shutters of altarpieces in grisaille so opening them unleashed an overwhelming burst of interior color.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-076",
+    "category": "arts",
+    "question": "What Italian word meaning 'repentance' refers to an artist's earlier compositional idea re-emerging as overlying oil paint turns translucent over the centuries?",
+    "answer": "Pentimento",
+    "detail": "Famous examples include extra ghostly horse legs in Velázquez's royal portraits and a seated woman uncovered beneath Pablo Picasso's 'The Old Guitarist' through infrared reflectography.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-077",
+    "category": "arts",
+    "question": "What Italian Renaissance technique—derived from the word for 'smoke'—was perfected by Leonardo da Vinci to blend tones and shadows seamlessly without crisp outlines?",
+    "answer": "Sfumato",
+    "detail": "X-ray fluorescence analysis of the 'Mona Lisa' revealed that Leonardo layered up to 30 translucent glazes—totaling less than 40 micrometers thick—to achieve the smoky modeling around her eyes and mouth.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-078",
+    "category": "arts",
+    "question": "What intensified form of chiaroscuro—named after the Italian word for 'darkness'—plunges most of a canvas into pitch-black gloom with harsh, spotlight-like illumination as in Caravaggio and Georges de La Tour?",
+    "answer": "Tenebrism",
+    "detail": "Whereas standard chiaroscuro gently models three-dimensional volume, tenebrism eliminates ambient background light so illuminated figures leap dramatically out of shadow.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-079",
+    "category": "arts",
+    "question": "What ancient painting medium suspends colored pigments in hot molten beeswax and resin, prized for the vivid survival of Egypt's Fayum mummy portraits and Jasper Johns's 'Flag'?",
+    "answer": "Encaustic",
+    "detail": "From the Greek 'enkaustikos' (to burn in), encaustic paint must be applied warm and fused to its wooden or linen panel with a heated iron or torch, locking pigments against moisture and yellowing.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-080",
+    "category": "arts",
+    "question": "What Italian sculptural term describes a standing human figure resting its weight on one leg so the hips and shoulders tilt along opposing axes, pioneered in the Greek 'Kritios Boy'?",
+    "answer": "Contrapposto",
+    "detail": "Literally 'counterpoise', this natural S-curved stance replaced the stiff frontal symmetry of Archaic Greek kouroi and reached its Renaissance zenith in Michelangelo's 'David'.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-081",
+    "category": "arts",
+    "question": "What French term names the fine web of microscopic cracks that develops across aging oil paintings and ceramic glazes as layers dry, shrink, and flex over time?",
+    "answer": "Craquelure",
+    "detail": "Because genuine age cracks depend on pigment chemistry and seasonal expansion of wood or canvas supports, conservators study craquelure patterns under raking light to detect modern forgeries.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-082",
+    "category": "arts",
+    "question": "What Italian term for 'thickly laid paste' describes applying paint so heavily with brush or palette knife that the physical ridges catch light and cast real shadows?",
+    "answer": "Impasto",
+    "detail": "Championed by Rembrandt, Van Gogh, and Frank Auerbach for sculptural texture and brilliance, heavy oil impasto can take years to cure completely beneath its surface skin.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-083",
+    "category": "arts",
+    "question": "What Italian fresco term denotes the specific patch of fresh, wet lime plaster that a muralist lays down and must finish painting within a single working day before it dries?",
+    "answer": "Giornata",
+    "detail": "Literally 'a day's work', the faint plaster seams between giornate remain visible under raking light on the Sistine Chapel ceiling, allowing art historians to map Michelangelo's daily speed.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-084",
+    "category": "arts",
+    "question": "What Italian term—derived from the word for 'dust'—names the Renaissance method of transferring a drawing onto plaster or wood by dabbing charcoal powder through tiny pinpricks in a paper cartoon?",
+    "answer": "Spolvero",
+    "detail": "Infrared reflectography frequently uncovers neat rows of black spolvero dots beneath finished works by Raphael, Leonardo, and Perugino, exposing how Renaissance workshops replicated compositions.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-085",
+    "category": "arts",
+    "question": "In March 1990, thieves disguised as police officers stole 13 works worth over $500 million—including Vermeer's 'The Concert' and Rembrandt's only seascape—from which Boston museum?",
+    "answer": "Isabella Stewart Gardner Museum",
+    "detail": "Honoring its founder's will that galleries never be altered, the museum still displays the empty frames where the stolen canvases hung and maintains a $10 million reward for their return.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-086",
+    "category": "arts",
+    "question": "Which Italian handyman and former Louvre worker stole the 'Mona Lisa' in August 1911 by hiding overnight in a closet and walking out with the panel under his white smock?",
+    "answer": "Vincenzo Peruggia",
+    "detail": "Claiming he wanted to return Leonardo's masterpiece to Italy, Peruggia hid the poplar panel in a false-bottom trunk in his Paris apartment for two years before being caught trying to sell it in Florence.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-087",
+    "category": "arts",
+    "question": "Which Dutch art forger escaped execution for treason after World War II by proving in court—via a live painting session—that the 'Vermeer' he sold to Hermann Göring was his own fake?",
+    "answer": "Han van Meegeren",
+    "detail": "Using Bakelite resin and oven baking to fake 17th-century craquelure, van Meegeren had duped top scholars with 'Christ at Emmaus' before painting 'Jesus Among the Doctors' under police guard to downgrade his charge to fraud.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-088",
+    "category": "arts",
+    "question": "Over €113 million in 18th-century Saxon crown jewels—including the 49-carat Dresden White Diamond—were stolen in a 2019 smash-and-grab raid on which historic German treasury museum?",
+    "answer": "The Green Vault",
+    "detail": "Known as the Grünes Gewölbe inside Dresden Castle, most of the stolen jewels—some stripped or damaged—were recovered in late 2022 following a plea deal with members of Berlin's Remmo clan.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-089",
+    "category": "arts",
+    "question": "Which German art forger was convicted in 2011 of orchestrating a decades-long fraud that duped museums and auction houses with invented 'lost' works by Max Ernst, Heinrich Campendonk, and Fernand Léger?",
+    "answer": "Wolfgang Beltracchi",
+    "detail": "Rather than copying known paintings, Beltracchi painted plausible missing works using period pigments—until forensic testing caught a trace of modern titanium white in a forged Campendonk canvas.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "arva-090",
+    "category": "arts",
+    "question": "In October 2012, Romanian burglars raided the Kunsthal museum in which Dutch port city in under three minutes, making off with seven works by Picasso, Monet, Matisse, Gauguin, and Lucian Freud?",
+    "answer": "Rotterdam",
+    "detail": "The ringleader's mother, Olga Dogaru, claimed she incinerated the paintings in her stove to destroy evidence—forensic tests detected canvas ash and pigment traces, though she later retracted her confession.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-091",
+    "category": "arts",
+    "question": "Which 165-year-old Manhattan art gallery—once New York's oldest—abruptly shuttered in 2011 after selling $80 million in forged Abstract Expressionist paintings secretly painted in Queens by Pei-Shen Qian?",
+    "answer": "Knoedler Gallery",
+    "detail": "Dealing fake Rothkos, Pollocks, and Motherwells supplied by Long Island art dealer Glafira Rosales, the gallery's downfall sparked a torrent of federal lawsuits and the 2020 documentary 'Made You Look'.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "arva-092",
+    "category": "arts",
+    "question": "Which prolific French art thief stole over 230 antiques and Old Master paintings from European museums between 1995 and 2001—not to sell, but to display in his bedroom at his mother's house?",
+    "answer": "Stéphane Breitwieser",
+    "detail": "Following his 2001 arrest in Lucerne, Breitwieser's panicked mother shredded dozens of priceless canvases—including works by Lucas Cranach and Pieter Brueghel the Younger—and dumped treasures into a canal.",
+    "source": "BBC Mastermind",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "arva-093",
+    "category": "arts",
+    "question": "Which undulating Barcelona apartment block built by Antoni Gaudí between 1906 and 1912 is officially named Casa Milà, yet popularly known by a Catalan nickname meaning 'the stone quarry'?",
+    "answer": "La Pedrera",
+    "detail": "Initially mocked for its rippling limestone façade and warrior-like rooftop chimneys, the self-supporting curtain-wall structure was the last private residence Gaudí designed before focusing wholly on the Sagrada Família.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-094",
+    "category": "arts",
+    "question": "Which Canadian-American architect clad the sweeping curves of the 1997 Guggenheim Museum Bilbao in 33,000 wafer-thin titanium panels, sparking an urban-renewal phenomenon named after the city?",
+    "answer": "Frank Gehry",
+    "detail": "Using Dassault's CATIA aerospace modeling software to engineer the complex surfaces, Gehry revitalized the post-industrial Basque port and popularized the economic term 'the Bilbao Effect'.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-095",
+    "category": "arts",
+    "question": "Which Iraqi-British 'Queen of the Curve' became the first woman to win the Pritzker Architecture Prize in 2004, later designing Baku's flowing Heydar Aliyev Center and the London Aquatics Centre?",
+    "answer": "Zaha Hadid",
+    "detail": "Before realizing landmarks such as Germany's Vitra Fire Station and Rome's MAXXI museum, Hadid spent years dismissed as a 'paper architect' whose bold Suprematist geometries were thought unbuildable.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-096",
+    "category": "arts",
+    "question": "Ending with the Latin word 'circumspice' ('look around'), which four-word epitaph in St. Paul's Cathedral translates to 'If you seek his monument, look around you' for architect Sir Christopher Wren?",
+    "answer": "Si monumentum requiris, circumspice",
+    "detail": "Composed by Wren's son Christopher Jr., the motto appears both on Wren's austere tomb in the crypt and inscribed in stone beneath the cathedral's towering central dome.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-097",
+    "category": "arts",
+    "question": "Which 16th-century Venetian architect designed Villa Capra 'La Rotonda' near Vicenza and published 'I quattro libri dell'architettura', profoundly shaping Thomas Jefferson's Monticello?",
+    "answer": "Andrea Palladio",
+    "detail": "Trained as a stonemason, Palladio distilled Roman temple porticos and mathematical proportions into Palladianism, the classical idiom that dominated British country houses and American civic architecture.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-098",
+    "category": "arts",
+    "question": "To construct the 1436 octagonal dome of Florence Cathedral without wooden scaffolding, Filippo Brunelleschi pioneered a self-supporting double brick shell laid in what interlocking pattern?",
+    "answer": "Herringbone",
+    "detail": "Known in Italian as 'spina di pesce', alternating vertical and horizontal bricks locked each rising ring in place before the mortar cured, creating the largest masonry dome ever built.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-099",
+    "category": "arts",
+    "question": "Which Swiss-French modernist architect articulated the 'Five Points of Architecture' in the 1920s, built the Villa Savoye near Paris, and master-planned the Indian city of Chandigarh?",
+    "answer": "Le Corbusier",
+    "detail": "Born Charles-Édouard Jeanneret, he defined a house as 'a machine for living in' and championed piloti stilts, ribbon windows, roof gardens, and raw poured concrete (béton brut).",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-100",
+    "category": "arts",
+    "question": "Which German-American architect—the final director of the Bauhaus and popularizer of 'less is more'—designed the 1929 Barcelona Pavilion and co-designed New York's bronze Seagram Building?",
+    "answer": "Ludwig Mies van der Rohe",
+    "detail": "Emigrating to Chicago in 1938 to lead what became the Illinois Institute of Technology, Mies pioneered glass-and-steel International Style curtain-wall skyscrapers and minimalist 'skin-and-bones' architecture.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-101",
+    "category": "arts",
+    "question": "Which 1939 Pennsylvania house designed by Frank Lloyd Wright for the Kaufmann family cantilevers reinforced-concrete terraces directly over a Bear Run waterfall?",
+    "answer": "Fallingwater",
+    "detail": "Wright famously drew the full plans in a single morning hours before Edgar Kaufmann Sr. visited Taliesin; structural engineers later had to post-tension the main living-room cantilever in 2002 to halt sagging.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-102",
+    "category": "arts",
+    "question": "Which Brazilian modernist architect—who lived to age 104—designed the soaring reinforced-concrete civic landmarks of Brasília, including its crown-of-thorns Cathedral?",
+    "answer": "Oscar Niemeyer",
+    "detail": "Partnering with urban planner Lúcio Costa on the airplane-shaped capital inaugurated in 1960, Niemeyer rejected rigid right angles in favor of sensual curves inspired by Brazil's mountains and rivers.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-103",
+    "category": "arts",
+    "question": "Which Chinese-American Pritzker Prize laureate overcame fierce French controversy in 1989 to unveil the 71-foot glass-and-steel pyramid in the central courtyard of the Louvre?",
+    "answer": "I. M. Pei",
+    "detail": "Born Ieoh Ming Pei in Guangzhou, he also designed the razor-edged East Building of Washington's National Gallery of Art, Hong Kong's triangular Bank of China Tower, and Doha's Museum of Islamic Art.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "arva-104",
+    "category": "arts",
+    "question": "Which chief Ottoman royal architect served Sultans Suleiman the Magnificent, Selim II, and Murad III, crowning his career with Istanbul's Süleymaniye Mosque and Edirne's Selimiye Mosque?",
+    "answer": "Mimar Sinan",
+    "detail": "Credited with over 300 buildings across the Ottoman Empire, the former Janissary military engineer considered the soaring eight-pier dome of the Selimiye Mosque (1575) his supreme masterpiece.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-105",
+    "category": "arts",
+    "question": "What curved triangular architectural vaults—first mastered at monumental scale in Constantinople's 537 CE Hagia Sophia—transfer the weight of a circular dome onto four square-set piers?",
+    "answer": "Pendentives",
+    "detail": "Mathematicians Anthemius of Tralles and Isidore of Miletus used four giant pendentives to perch Hagia Sophia's 102-foot-wide dome atop a halo of 40 windows, making it seem suspended from heaven.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "arva-106",
+    "category": "arts",
+    "question": "Which Danish architect resigned in 1966 amid political and cost disputes over his design for the Sydney Opera House, never returning to Australia to see the finished landmark before dying in 2008?",
+    "answer": "Jørn Utzon",
+    "detail": "Utzon cracked the engineering puzzle of the sail-like roof vaults by slicing every shell from the geometry of a single imaginary sphere; he received the Pritzker Architecture Prize in 2003.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-107",
+    "category": "arts",
+    "question": "Opened in Paris in 1977, which 'inside-out' High-Tech museum by Renzo Piano and Richard Rogers color-codes its exposed exterior conduits—blue for air, green for water, yellow for electricity, and red for circulation?",
+    "answer": "Centre Pompidou",
+    "detail": "Derided as an 'oil refinery' when it debuted in the historic Beaubourg quarter, moving elevators and ducts onto the steel exoskeleton freed up vast, column-free gallery floors inside.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-108",
+    "category": "arts",
+    "question": "Which stark post-war architectural style—exemplified by London's Barbican Estate and Boston City Hall—takes its name not from cruelty, but from the French phrase 'béton brut', meaning 'raw concrete'?",
+    "answer": "Brutalism",
+    "detail": "Popularized in 1955 by British architectural critic Reyner Banham and pioneered by Alison and Peter Smithson, the movement prized honest structural expression and monumental board-formed concrete.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-109",
+    "category": "arts",
+    "question": "Which Estonian-born American architect—subject of his son Nathaniel's 2003 documentary 'My Architect'—designed California's Salk Institute and Bangladesh's monolithic concrete National Parliament House?",
+    "answer": "Louis Kahn",
+    "detail": "Revered for poetic brick and concrete spaces shaped by daylight, Kahn died anonymously of a heart attack in a New York Penn Station restroom in 1974 after crossing out his address on his passport.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "arva-110",
+    "category": "arts",
+    "question": "Which self-taught Japanese Pritzker Prize laureate—a former professional boxer—is renowned for silky poured concrete and natural light in works like Osaka's 1989 'Church of the Light'?",
+    "answer": "Tadao Ando",
+    "detail": "In 'Church of the Light', Ando sliced a stark cruciform aperture through the concrete altar wall so daylight itself forms the cross, achieving his glass-smooth finish with oiled formwork and gridded tie holes.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  }
+]

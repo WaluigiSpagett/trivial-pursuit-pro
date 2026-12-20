@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trivial Pursuit — Modern Quiz-Pro Edition</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Masthead -->
+    <header class="masthead">
+      <div class="brand">
+        <div class="pie-emblem" aria-hidden="true">
+          <span class="wedge w-geo"></span>
+          <span class="wedge w-ent"></span>
+          <span class="wedge w-his"></span>
+          <span class="wedge w-art"></span>
+          <span class="wedge w-sci"></span>
+          <span class="wedge w-spo"></span>
+        </div>
+        <div class="brand-text">
+          <div class="brand-eyebrow">1985 Genus Board Companion · Updated 2026</div>
+          <h1>Trivial Pursuit <span class="edition-tag">Quiz-Pro Edition</span></h1>
+        </div>
+      </div>
+
+      <div class="masthead-actions">
+        <div class="mode-switch" role="group" aria-label="Play mode">
+          <button type="button" class="mode-btn active" data-mode="single" id="modeSingleBtn">
+            Single Colour
+          </button>
+          <button type="button" class="mode-btn" data-mode="fullcard" id="modeCardBtn">
+            Full 6-Category Card
+          </button>
+        </div>
+
+        <button type="button" class="ghost-btn" id="trackerToggleBtn" aria-expanded="false">
+          <span class="btn-icon" aria-hidden="true">◉</span>
+          <span>Wedges</span>
+        </button>
+
+        <button type="button" class="ghost-btn" id="resetDeckBtn" title="Reset seen questions">
+          <span class="btn-icon" aria-hidden="true">↺</span>
+          <span>Reset Deck</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Filter & Status Bar -->
+    <section class="control-strip" aria-label="Deck filters and progress">
+      <div class="filter-groups">
+        <div class="pill-group" role="group" aria-label="Era filter">
+          <span class="filter-label">Era</span>
+          <button type="button" class="filter-pill active" data-era="all">All</button>
+          <button type="button" class="filter-pill" data-era="modern">Updated (1985–2026)</button>
+          <button type="button" class="filter-pill" data-era="classic">Classic</button>
+        </div>
+
+        <div class="pill-group" role="group" aria-label="Difficulty filter">
+          <span class="filter-label">Difficulty</span>
+          <button type="button" class="filter-pill active" data-difficulty="all">All Tough</button>
+          <button type="button" class="filter-pill" data-difficulty="fiendish">Fiendish Only</button>
+        </div>
+      </div>
+
+      <div class="deck-telemetry">
+        <span id="deckStatsLabel">420 / 420 unseen</span>
+        <button type="button" class="random-btn" id="randomCategoryBtn" title="Shortcut: R">
+          🎲 Roll Random Colour
+        </button>
+      </div>
+    </section>
+
+    <!-- Collapsible Player Wedge Tracker -->
+    <section class="wedge-drawer hidden" id="wedgeDrawer" aria-label="Player wedge tracker">
+      <div class="wedge-drawer-header">
+        <div>
+          <h2>Table Wedge Tracker</h2>
+          <p>Click any coloured wedge to award or remove a pie piece.</p>
+        </div>
+        <form class="add-player-form" id="addPlayerForm">
+          <input
+            type="text"
+            id="playerNameInput"
+            placeholder="Add player or team..."
+            maxlength="24"
+            autocomplete="off"
+          />
+          <button type="submit" class="add-player-btn">+ Add</button>
+        </form>
+      </div>
+      <div class="players-grid" id="playersGrid"></div>
+    </section>
+
+    <!-- Main 6 Colour-Coded Category Picker -->
+    <section class="category-picker" id="categoryPicker" aria-label="Choose one of the 6 Trivial Pursuit categories">
+      <button type="button" class="cat-btn cat-geography" data-category="geography">
+        <span class="cat-key">1</span>
+        <span class="cat-dot" aria-hidden="true"></span>
+        <span class="cat-info">
+          <span class="cat-name">Geography</span>
+          <span class="cat-meta" data-count="geography">70 left</span>
+        </span>
+      </button>
+
+      <button type="button" class="cat-btn cat-entertainment" data-category="entertainment">
+        <span class="cat-key">2</span>
+        <span class="cat-dot" aria-hidden="true"></span>
+        <span class="cat-info">
+          <span class="cat-name">TV Shows &amp; Movies</span>
+          <span class="cat-meta" data-count="entertainment">70 left</span>
+        </span>
+      </button>
+
+      <button type="button" class="cat-btn cat-history" data-category="history">
+        <span class="cat-key">3</span>
+        <span class="cat-dot" aria-hidden="true"></span>
+        <span class="cat-info">
+          <span class="cat-name">History</span>
+          <span class="cat-meta" data-count="history">70 left</span>
+        </span>
+      </button>
+
+      <button type="button" class="cat-btn cat-arts" data-category="arts">
+        <span class="cat-key">4</span>
+        <span class="cat-dot" aria-hidden="true"></span>
+        <span class="cat-info">
+          <span class="cat-name">Art &amp; Literature</span>
+          <span class="cat-meta" data-count="arts">70 left</span>
+        </span>
+      </button>
+
+      <button type="button" class="cat-btn cat-science" data-category="science">
+        <span class="cat-key">5</span>
+        <span class="cat-dot" aria-hidden="true"></span>
+        <span class="cat-info">
+          <span class="cat-name">Science &amp; Nature</span>
+          <span class="cat-meta" data-count="science">70 left</span>
+        </span>
+      </button>
+
+      <button type="button" class="cat-btn cat-sports" data-category="sports">
+        <span class="cat-key">6</span>
+        <span class="cat-dot" aria-hidden="true"></span>
+        <span class="cat-info">
+          <span class="cat-name">Sports &amp; Leisure</span>
+          <span class="cat-meta" data-count="sports">70 left</span>
+        </span>
+      </button>
+    </section>
+
+    <!-- Single-Question Stage -->
+    <main class="stage" id="singleStage">
+      <div class="card-scene" id="singleCardScene">
+        <div class="tp-card" id="singleCard" tabindex="0" role="region" aria-live="polite" aria-label="Trivia question card">
+          <!-- FRONT FACE -->
+          <div class="card-face card-front">
+            <div class="card-top-band" id="frontBand">
+              <div class="card-cat-label">
+                <span class="band-swatch" aria-hidden="true"></span>
+                <span id="frontCategoryName">Choose a Colour Above</span>
+              </div>
+              <div class="card-badges" id="frontBadges"></div>
+            </div>
+
+            <div class="card-body">
+              <div class="empty-prompt" id="emptyPrompt">
+                <div class="empty-ornament" aria-hidden="true">✦</div>
+                <h2>Ready at the Board</h2>
+                <p>
+                  Select any of the <strong>6 colour-coded categories</strong> above to draw a
+                  verified quiz-pro question—sourced from Reddit trivia communities, UK quiz leagues,
+                  World Quizzing Championship archives, and LearnedLeague-grade rounds.
+                </p>
+                <div class="shortcut-hints">
+                  <span><kbd>1</kbd>–<kbd>6</kbd> Pick Colour</span>
+                  <span><kbd>Space</kbd> Flip Card</span>
+                  <span><kbd>N</kbd> Next Question</span>
+                  <span><kbd>R</kbd> Random Colour</span>
+                </div>
+              </div>
+
+              <div class="question-view hidden" id="questionView">
+                <div class="question-kicker">
+                  <span id="questionNumberTag">Card #001</span>
+                  <span class="source-pill" id="questionSourceTag"></span>
+                </div>
+                <p class="question-text" id="questionText"></p>
+              </div>
+            </div>
+
+            <div class="card-footer">
+              <button type="button" class="flip-btn primary-flip" id="flipToAnswerBtn" disabled>
+                <span class="flip-icon" aria-hidden="true">⟳</span>
+                <span>Flip to Reveal Answer</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- BACK FACE -->
+          <div class="card-face card-back">
+            <div class="card-top-band" id="backBand">
+              <div class="card-cat-label">
+                <span class="band-swatch" aria-hidden="true"></span>
+                <span id="backCategoryName">Answer</span>
+              </div>
+              <div class="card-badges">
+                <span class="badge-pill answer-badge">Official Answer</span>
+              </div>
+            </div>
+
+            <div class="card-body answer-body">
+              <div class="answer-eyebrow">Answer</div>
+              <p class="answer-text" id="answerText"></p>
+
+              <div class="detail-box" id="detailBox">
+                <div class="detail-label">Quizmaster's Note</div>
+                <p class="detail-text" id="detailText"></p>
+              </div>
+
+              <div class="back-question-recap">
+                <span class="recap-label">Question:</span>
+                <span id="backQuestionRecap"></span>
+              </div>
+            </div>
+
+            <div class="card-footer back-actions">
+              <button type="button" class="flip-btn secondary-flip" id="flipToQuestionBtn">
+                <span class="flip-icon" aria-hidden="true">⟲</span>
+                <span>Flip Back</span>
+              </button>
+              <button type="button" class="next-btn" id="nextSameCategoryBtn">
+                <span id="nextSameLabel">Next Question</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Full 6-Category Physical Card Mode -->
+    <main class="stage hidden" id="fullCardStage">
+      <div class="fullcard-toolbar">
+        <div class="fullcard-title">
+          <span class="fullcard-kicker" id="fullCardNumber">Physical Deck Card #1</span>
+          <span class="fullcard-sub">All 6 classic colours on one double-sided card</span>
+        </div>
+        <div class="fullcard-controls">
+          <button type="button" class="flip-btn primary-flip compact-btn" id="flipFullCardBtn">
+            <span class="flip-icon" aria-hidden="true">⟳</span>
+            <span id="flipFullCardLabel">Flip Card for Answers</span>
+          </button>
+          <button type="button" class="next-btn compact-btn" id="drawNewFullCardBtn">
+            <span>Draw Next 6-Question Card</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="fullcard-scene">
+        <div class="fullcard-inner" id="fullCardInner">
+          <div class="fullcard-face fullcard-front">
+            <div class="fullcard-list" id="fullCardFrontList"></div>
+          </div>
+          <div class="fullcard-face fullcard-back">
+            <div class="fullcard-list" id="fullCardBackList"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Toast notification -->
+    <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="questions-bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

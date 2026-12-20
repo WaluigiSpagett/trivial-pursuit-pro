@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "sccm-001",
+    "category": "science",
+    "question": "Chemically separated from erbium oxide by Swedish chemist Per Teodor Cleve in 1879, which rare-earth element takes its name from the Latin name for Stockholm?",
+    "answer": "Holmium",
+    "detail": "Swiss chemists Marc Delafontaine and Jacques-Louis Soret first spotted its absorption lines in 1878 as 'Element X', before Cleve isolated the oxide in 1879 and named it after Holmia, Latin for his hometown of Stockholm. Holmium possesses the highest magnetic permeability of any naturally occurring element.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-002",
+    "category": "science",
+    "question": "Rediscovered in Swedish iron ore in 1830 by Nils Gabriel Sefström, which transition metal was named after an alternate name of the Norse goddess Freyja because of its vividly multicolored compounds?",
+    "answer": "Vanadium",
+    "detail": "Sefström named element 23 after Vanadís, a title of Freyja, for the striking purples, greens, blues, and yellows of its oxidation states in solution. It had actually been found earlier in 1801 in Mexican lead ore by Andrés Manuel del Río, who initially called it erythronium before withdrawing his claim.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-003",
+    "category": "science",
+    "question": "Because its oxide sits immersed in strong acids without absorbing or reacting with them, Anders Gustaf Ekeberg named which corrosion-resistant transition metal in 1802 after a tormented figure from Greek mythology?",
+    "answer": "Tantalum",
+    "detail": "Ekeberg likened element 73 to King Tantalus, who stood knee-deep in water in Tartarus yet could never drink. Today tantalum's extreme chemical inertness and thin dielectric oxide layer make it indispensable in surgical implants and miniature electrolytic capacitors.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-004",
+    "category": "science",
+    "question": "First synthesized by bombarding bismuth-209 with alpha particles at Berkeley in 1940, which rarest naturally occurring element in Earth's crust derives its name from the Greek word for 'unstable'?",
+    "answer": "Astatine",
+    "detail": "Dale R. Corson, Kenneth Ross MacKenzie, and Emilio Segrè named element 85 from the Greek 'astatos'. Its longest-lived isotope, astatine-210, has a half-life of just 8.1 hours, meaning less than a gram of natural astatine exists in Earth's entire crust at any moment.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-005",
+    "category": "science",
+    "question": "Isolated in 1937 by Carlo Perrier and Emilio Segrè from a cyclotron-irradiated molybdenum strip, which lightest element with no stable isotopes takes its name from the Greek word for 'artificial'?",
+    "answer": "Technetium",
+    "detail": "Named from the Greek 'technetos', element 43 was the first element produced predominantly by artificial synthesis. Its metastable nuclear isomer technetium-99m is the workhorse radiotracer of modern nuclear medicine imaging.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-006",
+    "category": "science",
+    "question": "Identified in 1925 by Ida Tacke, Walter Noddack, and Otto Berg in platinum ores and named after a major European river, what was the last element with a stable isotope to be discovered?",
+    "answer": "Rhenium",
+    "detail": "Named after the Rhine (Latin Rhenus), element 75 has the third-highest melting point of any element (3186 °C) and is used in single-crystal nickel superalloys for jet-engine turbine blades. Curiously, its naturally more abundant isotope, rhenium-187, is very weakly radioactive, while rhenium-185 is stable.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-007",
+    "category": "science",
+    "question": "Suggested by Grace Mary Coryell in 1945 as a warning about humanity's mastery of nuclear fire, which element is the only lanthanide with no stable isotopes?",
+    "answer": "Promethium",
+    "detail": "Element 61 was produced and chemically identified at Oak Ridge National Laboratory by Jacob Marinsky, Lawrence Glendenin, and Charles Coryell from uranium fission products. Named after the Titan Prometheus who stole fire from the gods, it has been used in miniature betavoltaic nuclear batteries.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-008",
+    "category": "science",
+    "question": "Named in 1861 by Sir William Crookes from the Greek word for a green shoot after its bright emerald spectral emission line, which heavy post-transition metal later earned notoriety as 'the poisoner's poison'?",
+    "answer": "Thallium",
+    "detail": "Crookes derived the name from Greek 'thallos' after examining selenium-rich sulfuric acid sludge spectroscopically. Because thallium(I) ions mimic potassium ions in the human body, tasteless thallium sulfate was once sold as rat poison and infamously used by British serial poisoner Graham Young.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-009",
+    "category": "science",
+    "question": "Despite being color-blind himself, German chemist Ferdinand Reich recruited his assistant Hieronymous Theodor Richter in 1863 to verify the deep blue-violet spectral line that gave which soft metal its name?",
+    "answer": "Indium",
+    "detail": "Reich and Richter were actually hunting for thallium in zinc blende ores from Freiberg when Richter saw a brilliant indigo line instead of thallium's green one. Pure indium is so soft it can be chewed like wax and emits a high-pitched 'cry' when bent.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-010",
+    "category": "science",
+    "question": "Formally ratified by IUPAC in November 2016 as element 118, which superheavy synthetic element became only the second—after seaborgium—to be named in honor of a living scientist?",
+    "answer": "Oganesson",
+    "detail": "Named for Russian-Armenian nuclear physicist Yuri Oganessian of the Joint Institute for Nuclear Research in Dubna, oganesson sits at the bottom of Group 18. Due to intense relativistic effects on its electrons, calculations predict it is actually a reactive solid at room temperature rather than an inert noble gas.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-011",
+    "category": "science",
+    "question": "Synthesized by Kosuke Morita's team at Japan's RIKEN institute and officially named in 2016, which superheavy element (atomic number 113) became the first on the periodic table discovered in Asia?",
+    "answer": "Nihonium",
+    "detail": "Its name comes from 'Nihon', one of the two ways to say 'Japan' in Japanese, literally meaning 'Land of the Rising Sun'. Morita's team produced just three verified atoms of element 113 over nine years by smashing zinc-70 nuclei into a bismuth-209 target.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-012",
+    "category": "science",
+    "question": "First extracted from Transylvanian gold ore in 1782 by Franz-Joseph Müller von Reichenstein, which metalloid was named in 1798 by Martin Heinrich Klaproth after the Latin word for 'Earth'?",
+    "answer": "Tellurium",
+    "detail": "Klaproth derived the name from Latin 'tellus' to complement uranium (named for the sky/planet Uranus) and gave full credit for the discovery to Müller von Reichenstein. Human exposure to even tiny amounts of tellurium causes intensely pungent 'tellurium breath' resembling rotten garlic.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-013",
+    "category": "science",
+    "question": "Confirmed via X-ray spectroscopy in zirconium ores in 1923 by Dirk Coster and George de Hevesy, which transition metal is named after the Latin name of Copenhagen?",
+    "answer": "Hafnium",
+    "detail": "Working at Niels Bohr's institute in Copenhagen (Latin Hafnia), Coster and de Hevesy used Bohr's atomic theory to predict that element 72 would resemble zirconium rather than the lanthanides. Hafnium oxide later replaced silicon dioxide as the high-k gate dielectric in modern microchips.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-014",
+    "category": "science",
+    "question": "Making up over 99.98% of all natural hydrogen, what is the specific name of the lightest hydrogen isotope, the only stable nuclide containing zero neutrons?",
+    "answer": "Protium",
+    "detail": "Hydrogen is the only element whose isotopes carry distinct individual names—protium (¹H), deuterium (²H), and tritium (³H)—originally proposed by Harold Urey in 1934. Protium's nucleus consists solely of a single proton.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-015",
+    "category": "science",
+    "question": "Which element's sole primordial isotope (mass number 209) was long considered the heaviest stable nuclide until French physicists in 2003 detected its alpha decay with a half-life exceeding a billion times the age of the universe?",
+    "answer": "Bismuth",
+    "detail": "Researchers at the Institut d'Astrophysique Spatiale in Orsay cooled bismuth germanate crystals to 20 millikelvin and recorded bismuth-209 decaying into thallium-205 with a half-life of roughly 1.9 × 10¹⁹ years. That discovery left lead-208 as the heaviest truly stable nuclide.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-016",
+    "category": "science",
+    "question": "Stabilized by its nuclear 'magic number' of 50 protons, which chemical element possesses the greatest number of stable isotopes, with ten?",
+    "answer": "Tin",
+    "detail": "Tin's ten stable isotopes range in mass number from tin-112 to tin-124, beating xenon (nine, though xenon-124 undergoes ultra-slow double electron capture) and cadmium. Having an even, closed proton shell gives tin nuclei exceptional nuclear binding stability.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-017",
+    "category": "science",
+    "question": "Caused by the poor nuclear shielding of 4f electrons, what two-word periodic trend explains why sixth-period hafnium has almost the exact same atomic radius as fifth-period zirconium directly above it?",
+    "answer": "Lanthanide contraction",
+    "detail": "As atomic number increases from lanthanum to lutetium, each added 4f electron only weakly shields outer valence electrons from the growing nuclear charge, steadily shrinking atomic and ionic radii. Consequently, zirconium and hafnium are among the most chemically difficult pairs of elements to separate.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-018",
+    "category": "science",
+    "question": "What three-word term describes the reluctance of the outermost s-electrons in heavy p-block elements like thallium, lead, and bismuth to participate in chemical bonding, favoring oxidation states two lower than their group number?",
+    "answer": "Inert pair effect",
+    "detail": "Coined by Nevil Sidgwick in 1927, the inert pair effect stems primarily from relativistic stabilization and contraction of the 6s orbital in heavy elements. It explains why lead(II) compounds are far more stable than lead(IV) compounds, whereas carbon overwhelmingly prefers the +4 state.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-019",
+    "category": "science",
+    "question": "Which 1966 Nobel laureate proposed a 1934 electronegativity scale defining an element's electronegativity simply as the arithmetic mean of its first ionization energy and electron affinity?",
+    "answer": "Robert Mulliken",
+    "detail": "Whereas Linus Pauling derived electronegativity empirically from bond dissociation energies, Robert S. Mulliken's absolute electronegativity scale rested directly on measurable atomic properties. Mulliken later won the Nobel Prize in Chemistry for his molecular orbital theory.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-020",
+    "category": "science",
+    "question": "Killed by a sniper at Gallipoli in 1915 at age 27, which English scientist used X-ray spectroscopy in 1913 to prove that the periodic table must be ordered by atomic number rather than atomic weight?",
+    "answer": "Henry Moseley",
+    "detail": "Moseley's law showed that the square root of an element's characteristic X-ray frequency rises linearly with nuclear charge, instantly resolving anomalies like placing cobalt before nickel and predicting missing elements 43, 61, 72, and 75. His death prompted Britain to restrict prominent scientists from front-line combat.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-021",
+    "category": "science",
+    "question": "Which American nuclear chemist restructured the modern periodic table in 1944 with his 'actinide concept'—placing the heavy synthetic elements below the lanthanides—and co-discovered ten transuranium elements?",
+    "answer": "Glenn Seaborg",
+    "detail": "Defying senior colleagues who warned the hypothesis would ruin his reputation, Seaborg correctly placed actinium through lawrencium in a second f-block row, enabling the chemical isolation of americium and curium. He shared the 1951 Nobel Prize in Chemistry with Edwin McMillan.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-022",
+    "category": "science",
+    "question": "Forty years before Mendeleev's table, which German chemist grouped chemically similar elements like chlorine, bromine, and iodine in 1829 into 'triads' whose middle atomic weight approximated the average of the other two?",
+    "answer": "Johann Wolfgang Döbereiner",
+    "detail": "Döbereiner identified triads including lithium-sodium-potassium and calcium-strontium-barium, revealing the first clear mathematical hint of chemical periodicity. He also invented Döbereiner's lamp, an early platinum-catalyzed hydrogen lighter.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-023",
+    "category": "science",
+    "question": "Which English analytical chemist was mocked by the Chemical Society in 1865—with one skeptic asking if he had tried alphabetizing the elements—after proposing his 'Law of Octaves'?",
+    "answer": "John Newlands",
+    "detail": "Newlands noticed that when known elements were ordered by ascending atomic weight, similar chemical properties recurred roughly every eighth element, like musical notes. Though flawed beyond calcium because he left no gaps for undiscovered elements, the Royal Society belatedly honored him with the Davy Medal in 1887.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-024",
+    "category": "science",
+    "question": "What Sanskrit-prefixed provisional name did Dmitri Mendeleev assign in 1871 to the undiscovered element below silicon, whose predicted atomic weight and oxide density matched germanium upon Clemens Winkler's 1886 discovery?",
+    "answer": "Eka-silicon",
+    "detail": "Mendeleev borrowed the Sanskrit word 'eka' (meaning 'one', i.e., one place below) from linguist Otto von Böhtlingk, also predicting 'eka-aluminum' (gallium) and 'eka-boron' (scandium). Winkler found germanium in the silver ore argyrodite and was astonished by how closely its properties fit Mendeleev's forecast.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-025",
+    "category": "science",
+    "question": "Famously used by George de Hevesy in 1940 to dissolve and hide Max von Laue's and James Franck's gold Nobel medals from occupying Nazi soldiers, what Latin name denotes a 3:1 mixture of concentrated hydrochloric and nitric acids?",
+    "answer": "Aqua regia",
+    "detail": "Meaning 'royal water' because it dissolves the noble metals gold and platinum, aqua regia works via synergy: nitric acid oxidizes trace gold atoms into ions, while chloride ions from hydrochloric acid bind them into stable tetrachloroaurate complexes. After World War II, de Hevesy precipitated the gold back out and the Nobel Foundation recast the medals.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-026",
+    "category": "science",
+    "question": "Nicknamed after a voracious Amazonian fish for its ability to devour stubborn organic residues off laboratory glassware and silicon wafers, what name is given to a hot, violently oxidizing mixture of concentrated sulfuric acid and hydrogen peroxide?",
+    "answer": "Piranha solution",
+    "detail": "Also called piranha etch, the mixture forms peroxymonosulfuric acid (Caro's acid), which rapidly dehydrates, oxidizes, and mineralizes organic contaminants into carbon dioxide while leaving silicon surfaces highly hydrophilic. Because it reacts explosively with organic solvents like acetone, it is notoriously hazardous in chemistry labs.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-027",
+    "category": "science",
+    "question": "Historically produced when ancient Romans boiled grape must in lead kettles to make the culinary syrup sapa, what three-word archaic name refers to sweet-tasting, toxic lead(II) acetate?",
+    "answer": "Sugar of lead",
+    "detail": "Also called salt of Saturn, lead(II) acetate dissolves readily in water and imparts a sugary taste, leading unscrupulous medieval and Renaissance vintners to add it to sour wine. Chronic ingestion causes severe lead poisoning (saturnism), though historians debate how much it contributed to Rome's decline.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-028",
+    "category": "science",
+    "question": "Accidentally created in Berlin around 1704 as the first modern synthetic pigment, which deep-colored ferric ferrocyanide compound also appears on the WHO List of Essential Medicines as an antidote for thallium and radioactive cesium poisoning?",
+    "answer": "Prussian blue",
+    "detail": "Color-maker Johann Jacob Diesbach stumbled upon the pigment when potassium carbonate contaminated with animal blood reacted with iron sulfate instead of producing crimson cochineal lake. Inside the gut, its cubic crystal lattice selectively traps thallium and cesium-137 ions so they pass harmlessly out of the body.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-029",
+    "category": "science",
+    "question": "Discovered accidentally in 1951 and later earning Geoffrey Wilkinson and Ernst Otto Fischer the 1973 Nobel Prize in Chemistry, which bright-orange iron(II) complex between two parallel cyclopentadienyl rings was the first 'sandwich compound'?",
+    "answer": "Ferrocene",
+    "detail": "Its unexpected thermal stability and symmetrical structure—where iron bonds equally to all ten carbon atoms of two five-membered rings—sparked the explosive growth of modern organometallic chemistry. Robert Burns Woodward and Wilkinson proposed the sandwich model and coined the name 'ferrocene' by analogy with benzene.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-030",
+    "category": "science",
+    "question": "First synthesized in 1844 as 'Peyrone's salt' and rediscovered by Barnett Rosenberg in 1965 when platinum electrodes unexpectedly halted bacterial cell division, which square-planar coordination complex revolutionized cancer chemotherapy?",
+    "answer": "Cisplatin",
+    "detail": "Chemically cis-diamminedichloroplatinum(II), cisplatin cross-links adjacent guanine bases on DNA strands, triggering apoptosis in rapidly dividing tumor cells. Its clinical introduction dramatically lifted the cure rate of testicular cancer from under 10% to over 90%.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-031",
+    "category": "science",
+    "question": "Once prescribed extensively as a purgative—even carried on the Lewis and Clark expedition—what archaic name for mercury(I) chloride survives in modern electrochemistry as the basis of a classic saturated reference electrode?",
+    "answer": "Calomel",
+    "detail": "Chemically Hg2Cl2, calomel's name probably comes from Greek roots meaning 'beautiful black' because the white salt turns black when treated with ammonia. The saturated calomel electrode (SCE) long served as the standard electrochemical reference before mercury-free silver/silver chloride electrodes largely replaced it.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-032",
+    "category": "science",
+    "question": "Composed of alternating boron and nitrogen atoms in a flat six-membered ring with formula B3N3H6, which compound is isoelectronic and isostructural with benzene, earning it the nickname 'inorganic benzene'?",
+    "answer": "Borazine",
+    "detail": "First synthesized in 1926 by Alfred Stock and E. Pohland, borazine closely matches benzene in boiling point and liquid density. However, because nitrogen is far more electronegative than boron, its ring electrons are less evenly delocalized, making borazine much more prone to addition reactions.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-033",
+    "category": "science",
+    "question": "First synthesized in 1964 by Philip Eaton and Thomas Cole despite widespread belief it was too strained to exist, what Platonic hydrocarbon (C8H8) locks its eight carbon atoms into the vertices of a cube with 90-degree bond angles?",
+    "answer": "Cubane",
+    "detail": "Although its severe angle strain stores immense potential energy, cubane is kinetically stable because no low-energy symmetry-allowed pathway exists for it to decompose. Its dense octanitro derivative, octanitrocubane, is among the most powerful non-nuclear explosives ever made.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-034",
+    "category": "science",
+    "question": "After just a few drops permeated her latex gloves in August 1996, which volatile, intensely neurotoxic organomercury compound fatally poisoned Dartmouth chemistry professor Karen Wetterhahn, overhauling laboratory glove safety standards?",
+    "answer": "Dimethylmercury",
+    "detail": "Chemically Hg(CH3)2, dimethylmercury was being used as an NMR calibration standard when it penetrated standard disposable latex in seconds. Following Wetterhahn's death ten months later, OSHA updated safety protocols to mandate laminated Silver Shield gloves under heavy neoprene for handling the compound.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-035",
+    "category": "science",
+    "question": "Smelling faintly of newly mown hay and named from Greek roots for 'light-born' after John Davy synthesized it using sunlight in 1812, which suffocating gas (COCl2) accounted for the vast majority of World War I chemical-weapons fatalities?",
+    "answer": "Phosgene",
+    "detail": "Davy formed carbonyl dichloride by exposing carbon monoxide and chlorine to sunlight; today it remains a vital industrial intermediate for polycarbonates and polyurethane foams. During WWI it was far deadlier than chlorine or mustard gas because its delayed pulmonary edema gave soldiers little immediate warning.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-036",
+    "category": "science",
+    "question": "Codenamed 'Substance N' by Nazi Germany as an incendiary too dangerous even for wartime deployment, which ferocious interhalogen fluorinating agent (ClF3) can spontaneously ignite wet sand, concrete, and asbestos?",
+    "answer": "Chlorine trifluoride",
+    "detail": "Rocket-propellant chemist John D. Clark famously noted that a good pair of running shoes was the best defense against a spill of ClF3, which once burned cleanly through a foot of concrete and three feet of gravel beneath it. It is handled safely in passivated nickel or Monel vessels coated in a protective metal-fluoride layer.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-037",
+    "category": "science",
+    "question": "Patented in 1902 and still the cornerstone of global fertilizer and explosives production alongside the Haber–Bosch process, which industrial method oxidizes ammonia over platinum–rhodium gauze to manufacture nitric acid?",
+    "answer": "Ostwald process",
+    "detail": "Developed by Baltic-German chemist Wilhelm Ostwald—who won the 1909 Nobel Prize in Chemistry for his work on catalysis—the process freed industrial nitric acid manufacture from dependence on Chilean saltpeter deposits. It proceeds by oxidizing ammonia to nitric oxide, then nitrogen dioxide, which absorbs into water.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-038",
+    "category": "science",
+    "question": "Patented in 1861 by a Belgian industrialist who later funded the famous physics and chemistry conferences bearing his name, which process manufactures sodium carbonate (soda ash) from brine and limestone using recycled ammonia?",
+    "answer": "Solvay process",
+    "detail": "Ernest Solvay's ammonia-soda process rapidly displaced the heavily polluting Leblanc process, which had spewed hydrochloric acid gas across industrial Britain. Its main byproduct is calcium chloride, while nearly all the ammonia is recovered and looped back into the reactors.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-039",
+    "category": "science",
+    "question": "Developed at the Kaiser Wilhelm Institute for Coal Research in Germany in 1925, which catalytic process converts syngas—a mixture of carbon monoxide and hydrogen—into synthetic liquid hydrocarbons?",
+    "answer": "Fischer–Tropsch process",
+    "detail": "Using iron or cobalt catalysts, Franz Fischer and Hans Tropsch turned coal-derived syngas into diesel and synthetic fuels. It was deployed at scale by oil-starved Germany in World War II and later by South Africa's Sasol during apartheid-era oil embargoes.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-040",
+    "category": "science",
+    "question": "Winning its two German namesakes the 1950 Nobel Prize in Chemistry, which classic concerted [4+2] cycloaddition pairs a conjugated diene with a dienophile to forge a six-membered cyclohexene ring in a single step?",
+    "answer": "Diels–Alder reaction",
+    "detail": "First published by Otto Diels and his student Kurt Alder in 1928, the reaction constructs two carbon–carbon bonds and up to four stereocenters with remarkable predictability. It became one of the most celebrated tools in the total synthesis of steroids, terpenes, and pharmaceuticals.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-041",
+    "category": "science",
+    "question": "Recognized with half of the 1979 Nobel Prize in Chemistry alongside Herbert C. Brown's hydroboration, which 1954 organic reaction converts an aldehyde or ketone into a precisely positioned alkene using a phosphorus ylide?",
+    "answer": "Wittig reaction",
+    "detail": "Discovered by Georg Wittig and Ulrich Schöllkopf, the reaction reliably installs a carbon–carbon double bond exactly where the carbonyl oxygen sat, eliminating ambiguity over double-bond placement. Its thermodynamic driving force is the formation of the exceptionally strong phosphorus–oxygen double bond in triphenylphosphine oxide.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-042",
+    "category": "science",
+    "question": "Discovered in Lyon in 1900 by a chemist who shared the 1912 Nobel Prize, what class of organomagnesium halides (RMgX) is universally used in organic synthesis to form new carbon–carbon bonds by adding to carbonyl compounds?",
+    "answer": "Grignard reagent",
+    "detail": "Victor Grignard prepared the reagents by reacting alkyl or aryl halides with magnesium metal in anhydrous ether, reversing the normal polarity of the carbon atom so it acts as a potent nucleophile. Because water destroys them instantaneously, Grignard reactions must be run under strictly dry conditions.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-043",
+    "category": "science",
+    "question": "In 1828, German chemist Friedrich Wöhler dealt a historic blow to the doctrine of vitalism by accidentally synthesizing organic urea when he heated an aqueous solution of which inorganic salt?",
+    "answer": "Ammonium cyanate",
+    "detail": "Wöhler had actually been trying to prepare pure ammonium cyanate from silver cyanate and ammonium chloride, only to discover white needle crystals identical to urea isolated from kidneys. As structural isomers sharing the formula CH4N2O, the transformation also helped establish the concept of chemical isomerism.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-044",
+    "category": "science",
+    "question": "Formulated in 1869 by a Russian chemist and often summarized as 'the rich get richer', what empirical organic-chemistry rule states that when a protic acid HX adds to an unsymmetrical alkene, hydrogen bonds to the carbon already bearing more hydrogens?",
+    "answer": "Markovnikov's rule",
+    "detail": "Vladimir Markovnikov deduced the pattern purely from experimental data decades before electronic mechanisms were understood. Modern organic chemistry explains it through the greater stability of the more highly substituted carbocation intermediate formed during protonation.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-045",
+    "category": "science",
+    "question": "Formulated in 1875 by a Russian contemporary of Markovnikov at Kazan University, which empirical rule predicts that β-elimination reactions predominantly yield the more highly substituted—and generally more stable—alkene product?",
+    "answer": "Zaitsev's rule",
+    "detail": "Named after Alexander Zaitsev (sometimes transliterated Saytzeff), the rule holds whenever a small, unhindered base abstracts a proton to form a double bond. Using a bulky base such as potassium tert-butoxide reverses the outcome to favor the less substituted 'Hofmann product'.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-046",
+    "category": "science",
+    "question": "Serving as a textbook demonstration of how human olfactory receptors distinguish mirror-image stereoisomers, which chiral monoterpene smells of spearmint in its (R)-form and caraway in its (S)-form?",
+    "answer": "Carvone",
+    "detail": "Although (R)-(−)-carvone and (S)-(+)-carvone have identical boiling points, densities, and chemical formulas (C10H14O), their three-dimensional handedness triggers different chiral odor receptors in the nose. Spearmint oil contains up to 70% (R)-carvone, while caraway and dill seeds are rich in the (S)-enantiomer.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-047",
+    "category": "science",
+    "question": "Formulated in 1931 using early molecular orbital calculations, what named rule states that a planar, cyclic, fully conjugated molecule displays aromatic stability only when it possesses 4n + 2 π-electrons?",
+    "answer": "Hückel's rule",
+    "detail": "German physical chemist Erich Hückel derived the rule to explain why benzene (6 π-electrons) is unusually stable whereas cyclobutadiene (4) and cyclooctatetraene (8) lack aromaticity. It applies equally to charged ions like the cyclopentadienyl anion and tropylium cation, both of which have 6 π-electrons.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-048",
+    "category": "science",
+    "question": "Honored alongside the Heck and Negishi reactions in the 2010 Nobel Prize in Chemistry, which palladium-catalyzed cross-coupling reaction joins an organoboronic acid with an organohalide to build pharmaceuticals and OLED materials?",
+    "answer": "Suzuki coupling",
+    "detail": "Published by Akira Suzuki and Norio Miyaura in 1979, the Suzuki–Miyaura coupling became the pharmaceutical industry's favorite carbon–carbon bond-forming reaction because boronic acids are air-stable, water-tolerant, and far less toxic than tin or zinc reagents. It is used industrially to synthesize drugs like the antihypertensive losartan.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-049",
+    "category": "science",
+    "question": "Described by the Nobel committee as a dance where partners swap hands, which catalytic reaction—rearranging carbon–carbon double bonds using metal carbene catalysts—won Yves Chauvin, Robert Grubbs, and Richard Schrock the 2005 Nobel Prize in Chemistry?",
+    "answer": "Olefin metathesis",
+    "detail": "Chauvin cracked the mechanism in 1971 via a four-membered metallacyclobutane intermediate, while Schrock (molybdenum) and Grubbs (ruthenium) created practical, air-tolerant catalysts. The reaction drastically cut chemical waste in making specialty polymers, insect pheromones, and macrocyclic drugs.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-050",
+    "category": "science",
+    "question": "Initially rejected by Soviet chemistry journals in the 1950s as an apparent violation of the second law of thermodynamics, which classic oscillating chemical reaction cycles rhythmically between colors using bromate ions, malonic acid, and a metal catalyst?",
+    "answer": "Belousov–Zhabotinsky reaction",
+    "detail": "Biochemist Boris Belousov first observed the oscillations in 1951 while studying a citric-acid-cycle analog, and graduate student Anatol Zhabotinsky later refined it with ferroin indicator to produce dramatic red-and-blue spiral waves in petri dishes. It does not break thermodynamics because it operates far from equilibrium while steadily consuming its reactants.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-051",
+    "category": "science",
+    "question": "Formed by mixing hydrogen fluoride with antimony pentafluoride (HSbF6) and capable of protonating even methane, what is the strongest known superacid, with a Hammett acidity function reaching roughly −28?",
+    "answer": "Fluoroantimonic acid",
+    "detail": "Trillions of times stronger than 100% pure sulfuric acid, fluoroantimonic acid readily dissolves glass and nearly all organic materials, forcing chemists to store it in PTFE (Teflon) containers. George Olah used related superacids—including 'magic acid'—to isolate long-lived carbocations, winning the 1994 Nobel Prize in Chemistry.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-052",
+    "category": "science",
+    "question": "While investigating how acidity affected brewing enzymes at Copenhagen's Carlsberg Laboratory in 1909, which Danish chemist introduced the pH scale?",
+    "answer": "Søren Sørensen",
+    "detail": "Søren Peter Lauritz Sørensen originally wrote the notation as 'pH' with a subscript H to denote the negative base-10 logarithm of hydrogen-ion concentration (the 'p' standing for 'potenz', 'puissance', or 'power'). His standardized colorimetric and electrometric methods transformed biochemistry and food science.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-053",
+    "category": "science",
+    "question": "Nominated 41 times for the Nobel Prize in Chemistry without ever winning, which American physical chemist defined acids as electron-pair acceptors, introduced valence electron-dot structures, and coined the word 'photon'?",
+    "answer": "Gilbert N. Lewis",
+    "detail": "As dean of UC Berkeley's College of Chemistry, Lewis formulated the shared-electron-pair model of the covalent bond in 1916 and mentored multiple future Nobel laureates including Harold Urey and Melvin Calvin. His exclusion remains one of the most famous snubs in Nobel history.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-054",
+    "category": "science",
+    "question": "Formulated in 1887 by a French physical chemist in Grenoble, which law states that the partial vapor pressure of each component in an ideal liquid mixture equals the pure component's vapor pressure multiplied by its mole fraction?",
+    "answer": "Raoult's law",
+    "detail": "François-Marie Raoult's relationship underpins the colligative properties of solutions, including vapor-pressure lowering, boiling-point elevation, and freezing-point depression. Real mixtures that deviate strongly from Raoult's law can form constant-boiling azeotropes.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-055",
+    "category": "science",
+    "question": "Published in 1840 by a Swiss-born Russian chemist as an early expression of energy conservation, which thermochemical law states that a reaction's total enthalpy change depends only on its initial and final states, regardless of intermediate steps?",
+    "answer": "Hess's law",
+    "detail": "Germain Hess proved the 'law of constant heat summation' by showing that neutralizing an acid in one step releases the exact same heat as doing so in stages. It enables chemists to compute heats of reaction—such as diamond turning into graphite—that cannot easily be measured directly in a calorimeter.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-056",
+    "category": "science",
+    "question": "Named after the German physical chemist who also formulated the third law of thermodynamics, what fundamental electrochemistry equation relates a cell's actual reduction potential to its standard potential, temperature, and reaction quotient?",
+    "answer": "Nernst equation",
+    "detail": "Derived by Walther Nernst in 1889, the equation governs everything from battery discharge curves and corrosion rates to pH glass electrodes and the resting membrane potential of biological neurons. Nernst received the 1920 Nobel Prize in Chemistry for his heat theorem.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-057",
+    "category": "science",
+    "question": "Jointly named after an American physiologist and a Danish biochemist who put it into logarithmic form in 1917, which equation calculates a buffer solution's pH from its acid pKa and the ratio of conjugate base to acid?",
+    "answer": "Henderson–Hasselbalch equation",
+    "detail": "Lawrence Joseph Henderson described blood's bicarbonate buffering system in 1908, and Karl Albert Hasselbalch recast it using Sørensen's new pH notation. It remains a cornerstone of both analytical chemistry and clinical acid–base medicine.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-058",
+    "category": "science",
+    "question": "Linking optical path length, molar absorptivity, and solute concentration to the absorbance of light passing through a solution, what hyphenated law is the quantitative foundation of UV–visible spectrophotometry?",
+    "answer": "Beer–Lambert law",
+    "detail": "Combining Johann Heinrich Lambert's 1760 path-length law (itself building on Pierre Bouguer's 1729 work) with August Beer's 1852 concentration relation, the law is written A = εlc. It breaks down at very high concentrations where solute molecules begin interacting electrostatically.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-059",
+    "category": "science",
+    "question": "Exemplified by a mixture of 95.6% ethanol and 4.4% water by mass, what Greek-derived term describes a constant-boiling liquid blend whose vapor has the exact same composition as the liquid, preventing further purification by simple distillation?",
+    "answer": "Azeotrope",
+    "detail": "Coined by John Wade and Richard William Merriman in 1911 from Greek roots meaning 'boil without change', an azeotrope behaves thermally like a single pure compound at a given pressure. Producing anhydrous (100%) ethanol requires breaking the azeotrope with molecular sieves, pressure-swing distillation, or an entrainer.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-060",
+    "category": "science",
+    "question": "From Greek roots meaning 'easily melted', what term denotes the specific composition of a multi-component mixture—such as 63% tin and 37% lead solder—that melts and freezes sharply at a lower temperature than any of its pure constituents?",
+    "answer": "Eutectic point",
+    "detail": "Coined by British physicist Frederick Guthrie in 1884, a eutectic system transitions directly between liquid and solid without passing through a pasty slush zone. That sharp solidification makes eutectic solders vital for preventing cracked electronics joints.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-061",
+    "category": "science",
+    "question": "Derived from the German word for 'hybrid' or 'hermaphrodite', what chemical term describes an overall electrically neutral molecule—such as an amino acid at its isoelectric point—that simultaneously carries separate formal positive and negative charges?",
+    "answer": "Zwitterion",
+    "detail": "In neutral aqueous solution, an amino acid's carboxylic acid group donates a proton to its own amine group, forming a dipolar ion (+H3N–CHR–COO−). Because zwitterions experience strong electrostatic attraction to one another, amino acids are high-melting crystalline solids rather than volatile liquids.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-062",
+    "category": "science",
+    "question": "Named after the Indian physicist who discovered the underlying inelastic scattering of light in 1928, which vibrational spectroscopic technique complements infrared spectroscopy by detecting changes in molecular polarizability?",
+    "answer": "Raman spectroscopy",
+    "detail": "When monochromatic laser light strikes a sample, roughly one photon in ten million scatters with shifted energy matching a molecule's vibrational modes, yielding a unique chemical fingerprint. Because water scatters weakly in Raman spectra, the technique excels at probing aqueous biological and pharmaceutical samples.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-063",
+    "category": "science",
+    "question": "Containing twelve chemically equivalent protons and volatile enough to evaporate easily from recovered samples, which organosilicon compound serves as the 0 ppm internal chemical-shift standard in proton and carbon-13 NMR spectroscopy?",
+    "answer": "Tetramethylsilane",
+    "detail": "Abbreviated TMS with formula Si(CH3)4, it is chemically inert and strongly shields its methyl protons because silicon is less electronegative than carbon, placing its single sharp peak cleanly upfield of nearly all organic signals.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-064",
+    "category": "science",
+    "question": "Invented in 1935 by a German petrochemical chemist to measure moisture in sulfur dioxide, which standard analytical titration uses iodine, sulfur dioxide, and a base to quantify trace water down to parts-per-million levels?",
+    "answer": "Karl Fischer titration",
+    "detail": "Water reacts stoichiometrically with iodine and sulfur dioxide in an alcohol medium, allowing volumetric or coulometric determination of moisture across pharmaceuticals, transformer oils, and foods. Modern reagents replaced Fischer's original noxious pyridine with imidazole.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-065",
+    "category": "science",
+    "question": "Developed at the Carlsberg Laboratory in 1883 to track grain protein during beer making, which analytical procedure digests organic samples in boiling sulfuric acid to measure total nitrogen content?",
+    "answer": "Kjeldahl method",
+    "detail": "Johan Kjeldahl's process converts organic nitrogen into ammonium sulfate, which is then distilled as ammonia and titrated; multiplying nitrogen by a factor (typically 6.25) estimates food protein. Because it cannot tell protein nitrogen from non-protein nitrogen, adulterants like nitrogen-rich melamine infamously fooled Kjeldahl milk tests in 2008.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-066",
+    "category": "science",
+    "question": "Coining a name that playfully echoed the Russian translation of his own surname ('color'), which Russian-Italian botanist invented chromatography in the early 1900s by separating plant pigments on a calcium carbonate column?",
+    "answer": "Mikhail Tsvet",
+    "detail": "Using petroleum ether to wash leaf extracts down a chalk-packed glass tube, Tsvet resolved green chlorophylls and yellow carotenoids into distinct colored bands—hence 'chromatography' ('color writing'). His breakthrough was largely ignored for two decades until Richard Kuhn revived it in 1931.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-067",
+    "category": "science",
+    "question": "Earning John Fenn a share of the 2002 Nobel Prize in Chemistry, which soft ionization technique uses a high-voltage charged aerosol spray to transfer intact, multiply charged proteins into the gas phase for mass spectrometry?",
+    "answer": "Electrospray ionization",
+    "detail": "Before electrospray ionization (ESI) and Koichi Tanaka's soft laser desorption, mass spectrometry shattered fragile biological macromolecules into unrecognizable fragments. Because ESI produces multiply charged ions, even huge proteins fall within the mass-to-charge range of standard analyzers.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-068",
+    "category": "science",
+    "question": "Widely familiar as an acid–base indicator that flips from colorless to fuchsia above pH 8.2, which synthetic compound was also the active ingredient in Ex-Lax for decades and—in its reduced form—drives the forensic Kastle–Meyer test for blood?",
+    "answer": "Phenolphthalein",
+    "detail": "First synthesized by Adolf von Baeyer in 1871, phenolphthalein was phased out of over-the-counter laxatives in the late 1990s over carcinogenicity concerns. In the Kastle–Meyer presumptive blood test, hemoglobin catalyzes hydrogen peroxide to oxidize colorless phenolphthalin back into bright pink phenolphthalein.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-069",
+    "category": "science",
+    "question": "Named from the Latin word for 'sky blue' after two bright blue lines in its flame emission spectrum, which alkali metal discovered by Robert Bunsen and Gustav Kirchhoff in 1860 became the first element ever found by spectroscopy?",
+    "answer": "Cesium",
+    "detail": "Bunsen and Kirchhoff evaporated 40 tons of mineral water from Dürkheim to isolate just a few grams of cesium salts, and discovered rubidium ('deep red') by the same method the following year. Cesium-133's hyperfine transition later became the basis of the SI definition of the second.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-070",
+    "category": "science",
+    "question": "Exploiting recoilless gamma-ray emission and absorption—most famously in iron-57 nuclei—which ultra-high-resolution spectroscopic technique was carried aboard NASA's Mars rovers Spirit and Opportunity to identify iron-bearing minerals?",
+    "answer": "Mössbauer spectroscopy",
+    "detail": "Named after Rudolf Mössbauer, who discovered the recoilless nuclear resonance effect as a graduate student in 1958 and won the 1961 Physics Nobel at age 32, the method resolves tiny shifts caused by a nucleus's chemical oxidation state and bonding environment. On Mars it confirmed iron-rich hematite and jarosite formed in ancient water.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-071",
+    "category": "science",
+    "question": "Earning Czech chemist Jaroslav Heyrovský the 1959 Nobel Prize in Chemistry, which voltammetric analytical technique measures electric current against applied voltage using a constantly renewed dropping mercury electrode?",
+    "answer": "Polarography",
+    "detail": "Invented in Prague in 1922, polarography capitalized on mercury's smooth, clean, continuously refreshed droplet surface and high hydrogen overpotential to detect trace metal ions and organic species quantitatively. It laid the foundation for modern electroanalytical voltammetry.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-072",
+    "category": "science",
+    "question": "In the 1886 Hall–Héroult process that turned aluminum from a precious metal into a commodity, alumina is dissolved in a molten bath of which sodium aluminum fluoride mineral to cut its smelting temperature by over 1,000 °C?",
+    "answer": "Cryolite",
+    "detail": "Historically mined almost exclusively at Ivigtût in Greenland (and named 'ice stone' for vanishing optically in water due to a matching refractive index), natural cryolite (Na3AlF6) was depleted by 1987 and is now produced synthetically. Pure alumina melts above 2,000 °C, but dissolved in cryolite it electrolyzes below 1,000 °C.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-073",
+    "category": "science",
+    "question": "Invented in 1940 by a Luxembourgish metallurgist, which energy-intensive pyrometallurgical batch method produces nearly all commercial titanium metal by reducing titanium tetrachloride with molten magnesium?",
+    "answer": "Kroll process",
+    "detail": "William Justin Kroll's method operates under an inert argon atmosphere because hot titanium eagerly absorbs oxygen and nitrogen, turning brittle. The process yields porous 'titanium sponge' that must be vacuum-melted into ingots, explaining why titanium remains far costlier than steel despite its crustal abundance.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-074",
+    "category": "science",
+    "question": "Developed in 1890 after a corroded nickel valve unexpectedly left behind pure metal mirrors, which refining process purifies nickel above 99.9% by reacting it with carbon monoxide to form volatile, lethal nickel tetracarbonyl gas?",
+    "answer": "Mond process",
+    "detail": "German-born British chemist Ludwig Mond and Carl Langer discovered that impure nickel reacts with carbon monoxide around 50 °C to form gaseous Ni(CO)4—leaving other metals behind—and then decomposes cleanly back into ultra-pure nickel pellets at 230 °C. Nickel tetracarbonyl's extreme toxicity earned it the nickname 'liquid death'.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-075",
+    "category": "science",
+    "question": "Earning Swiss physicist Charles Édouard Guillaume the 1920 Nobel Prize in Physics—the only Physics Nobel ever awarded for metallurgy—which 36% nickel–64% iron alloy is prized for its near-zero thermal expansion?",
+    "answer": "Invar",
+    "detail": "Short for 'invariable', Invar resists expanding when heated because a magnetic volume contraction counteracts normal lattice thermal expansion near room temperature. Discovered in 1896, it revolutionized precision pendulum clocks, geodetic surveying tapes, and liquefied natural gas tanker membranes.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-076",
+    "category": "science",
+    "question": "Named from its two constituent elements plus the initials of the U.S. Naval Ordnance Laboratory where it was discovered in 1959, which superelastic nickel–titanium alloy springs back to a pre-set shape when warmed?",
+    "answer": "Nitinol",
+    "detail": "Its shape-memory behavior arises from a reversible, diffusionless solid-state phase shift between soft martensite and rigid austenite. Nitinol's biocompatibility and superelasticity made it standard in self-expanding cardiovascular stents, orthodontic archwires, and nearly unbreakable eyeglass frames.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-077",
+    "category": "science",
+    "question": "Named after a pioneering 19th-century German metallographer, what extremely hard, brittle body-centered tetragonal phase of steel forms when red-hot austenite is quenched so fast that carbon atoms are trapped inside the iron lattice?",
+    "answer": "Martensite",
+    "detail": "Adolf Martens studied polished steel cross-sections under a microscope to reveal its needle-like crystal microstructure. Because freshly quenched martensite is too brittle for most tools or blades, smiths subsequently temper it with gentle reheating to trade a sliver of hardness for toughness.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-078",
+    "category": "science",
+    "question": "Combining the Latin and English roots of its three constituent metals—gallium, indium, and tin—which nontoxic eutectic alloy stays liquid down to roughly −19 °C and has replaced mercury in clinical thermometers?",
+    "answer": "Galinstan",
+    "detail": "Developed in the 1990s as a registered trademark of Geratherm Medical, commercial galinstan is roughly 68.5% gallium, 21.5% indium, and 10% tin. Because gallium wets glass readily, thermometer tubes must be lined with a thin gallium-oxide layer so the liquid column slides cleanly.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-079",
+    "category": "science",
+    "question": "Melting at roughly 70 °C—so a spoon cast from it dissolves dramatically when stirred into hot tea—what classic fusible eutectic alloy consists of 50% bismuth, 26.7% lead, 13.3% tin, and 10% cadmium?",
+    "answer": "Wood's metal",
+    "detail": "Invented in 1860 by American dentist Barnabas Wood, the alloy was long used in automatic fire-sprinkler fusible links, boiler safety plugs, and custom radiation-therapy shields. Due to lead and cadmium toxicity, bismuth-indium alloys like Field's metal have largely superseded it in classrooms.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-080",
+    "category": "science",
+    "question": "Originally formulated in 1991 for Sweden's 10-krona coin and later adopted for 10-, 20-, and 50-cent euro coins, what misleadingly named alloy of 89% copper, 5% aluminum, 5% zinc, and 1% tin contains no gold whatsoever?",
+    "answer": "Nordic gold",
+    "detail": "Developed by Mariann Sundberg at Finnish metals firm Outokumpu, Nordic gold resists tarnishing, triggers no nickel allergies, and retains a distinctive electromagnetic signature ideal for vending machines. Its high copper content also makes it mildly antimicrobial.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-081",
+    "category": "science",
+    "question": "Accidentally discovered in 1906 by German metallurgist Alfred Wilm after a weekend delay revealed that quenched aluminum–copper alloys harden over time at room temperature, which alloy enabled the lightweight rigid frames of Zeppelin airships?",
+    "answer": "Duralumin",
+    "detail": "Wilm's discovery of precipitation hardening (age hardening) tripled aluminum's strength by letting microscopic CuAl2 precipitates impede crystal dislocations. Manufactured in Düren (hence the name), duralumin rapidly became the structural backbone of early all-metal aircraft like the Junkers F 13.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-082",
+    "category": "science",
+    "question": "Invented by William Gardner Pfann at Bell Labs in 1952 to purify germanium for transistors, what two-word process passes a narrow molten band repeatedly down a solid ingot to sweep impurities to one end?",
+    "answer": "Zone refining",
+    "detail": "Because most impurities are more soluble in a liquid melt than in the solidifying crystal lattice, each pass of the induction-heated molten zone concentrates contaminants toward the ingot's tail, which is then sliced off. The technique achieves 'nine-nines' (99.9999999%) purity essential for modern semiconductors.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-083",
+    "category": "science",
+    "question": "Unveiled at London's 1862 Great International Exhibition by Birmingham metallurgist Alexander Parkes, what nitrated-cellulose material is regarded as the world's first man-made semi-synthetic plastic?",
+    "answer": "Parkesine",
+    "detail": "Made by plasticizing nitrocellulose with vegetable oils and wood naphtha, Parkesine won a bronze medal in 1862 as an ivory and tortoiseshell substitute, though Parkes's company folded in 1868 due to high costs and cracking. John Wesley Hyatt soon improved the formula using camphor to launch commercial celluloid.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-084",
+    "category": "science",
+    "question": "Which brilliant DuPont organic chemist led the research teams that invented both neoprene synthetic rubber (1930) and nylon 6,6 (1935), before taking his own life in 1937 just days after the core nylon patent was filed?",
+    "answer": "Wallace Carothers",
+    "detail": "Recruited from Harvard in 1928 to run DuPont's fundamental research lab, Carothers placed condensation polymerization on a firm theoretical footing and created the world's first wholly synthetic textile fiber. Plagued by severe depression, he died of cyanide poisoning two years before nylon stockings debuted at the 1939 World's Fair.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-085",
+    "category": "science",
+    "question": "Refusing to discard an unusually cloudy, opalescent liquid-crystalline polymer solution in 1965, which DuPont chemist convinced a skeptical technician to spin it into the ultra-strong aramid fiber later trademarked as Kevlar?",
+    "answer": "Stephanie Kwolek",
+    "detail": "While hunting for a lightweight tire-cord replacement ahead of a looming gasoline shortage, Kwolek discovered rod-like poly-paraphenylene terephthalamide molecules that aligned in solution like uncooked spaghetti. Spun into fibers five times stronger than steel by weight, Kevlar became iconic in ballistic body armor and aerospace composites.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-086",
+    "category": "science",
+    "question": "Winning its German and Italian co-developers the 1963 Nobel Prize in Chemistry, what hyphenated family of titanium-and-organoaluminum catalysts enabled low-pressure industrial production of high-density polyethylene and crystalline polypropylene?",
+    "answer": "Ziegler–Natta catalyst",
+    "detail": "Karl Ziegler discovered in 1953 that titanium tetrachloride and triethylaluminum polymerized ethylene into linear, rigid HDPE at atmospheric pressure rather than extreme high pressures. Giulio Natta quickly extended the system to control the stereochemistry of polypropylene, launching modern engineering plastics.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-087",
+    "category": "science",
+    "question": "After an accidental thousand-fold overdose of catalyst produced a silvery film in Japan, doping which conjugated polymer with iodine vapor boosted its electrical conductivity a billion-fold and earned Shirakawa, MacDiarmid, and Heeger the 2000 Nobel Prize in Chemistry?",
+    "answer": "Polyacetylene",
+    "detail": "Hideki Shirakawa's visiting researcher accidentally added 1,000 times too much Ziegler–Natta catalyst to acetylene gas, yielding metallic-looking trans-polyacetylene sheets instead of black powder. Teaming with Alan MacDiarmid and Alan Heeger in 1977, they oxidized it with halogens to launch the entire field of conductive polymers and organic electronics.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-088",
+    "category": "science",
+    "question": "First encountered—and rejected for ruining expensive refractometer prisms—by Harry Coover at Kodak in 1942 while developing clear plastic gun sights, what class of moisture-cured acrylic monomers forms the active ingredient of Super Glue?",
+    "answer": "Cyanoacrylate",
+    "detail": "Trace hydroxyl ions from ambient moisture trigger instantaneous anionic polymerization of ethyl cyanoacrylate into rigid chains bonding nearly any non-porous surface. Octyl cyanoacrylate variants were later formulated for medical wound closure, starting with field sprays in the Vietnam War.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-089",
+    "category": "science",
+    "question": "Ridiculed throughout the 1920s by eminent chemists who insisted rubber and cellulose were merely colloidal clumps of tiny molecules, which German chemist won the 1953 Nobel Prize in Chemistry for proving the existence of covalently bonded 'macromolecules'?",
+    "answer": "Hermann Staudinger",
+    "detail": "Colleagues once advised Staudinger to abandon the notion of giant molecules as 'a zoo animal that cannot exist', yet his viscosity measurements and hydrogenation of natural rubber proved polymers were genuine giant covalently linked chains. He is widely revered as the father of polymer chemistry.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-090",
+    "category": "science",
+    "question": "Chemically trans-1,4-polyisoprene—the rigid geometric isomer of natural rubber's elastic cis form—which tree latex from Southeast Asia insulated 19th-century undersea telegraph cables and is still used by dentists to fill root canals?",
+    "answer": "Gutta-percha",
+    "detail": "Harvested from Palaquium trees in Malaysia and Indonesia, gutta-percha softens in hot water and hardens without shrinking or degrading in seawater, making the first transatlantic cables possible. Its inertness and radiopacity also made it the standard endodontic obturation material for over a century.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-091",
+    "category": "science",
+    "question": "Memorably demonstrated by Richard Feynman dipping a Space Shuttle Challenger O-ring in ice water, what three-word thermal threshold marks the reversible shift of an amorphous polymer between a hard, brittle glassy state and a flexible, rubbery state?",
+    "answer": "Glass transition temperature",
+    "detail": "Denoted Tg, the glass transition is a kinetic softening transition rather than a sharp thermodynamic melting point, occurring when polymer chain segments gain enough thermal energy to wiggle past one another. On the freezing morning of Challenger's launch, the Viton rubber O-rings fell near their Tg and lost resilience.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-092",
+    "category": "science",
+    "question": "In polymer stereochemistry, what single-word tacticity term describes a linear macromolecule—such as high-strength commercial polypropylene—in which every side-chain substituent sits on the exact same side of the carbon backbone?",
+    "answer": "Isotactic",
+    "detail": "Coined by Giulio Natta's wife, Rosita Beati, 'isotactic' contrasts with 'syndiotactic' (alternating sides) and 'atactic' (random orientation). That uniform regularity lets isotactic polypropylene pack tightly into crystalline domains with a melting point above 160 °C, whereas atactic polypropylene is a sticky grease.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-093",
+    "category": "science",
+    "question": "Born from a 1931 wager between Samuel Stephens Kistler and Charles Learned over replacing a jelly's liquid with gas without shrinking it, what ultra-low-density solid—made by supercritical drying—captured comet dust on NASA's Stardust probe?",
+    "answer": "Aerogel",
+    "detail": "By bringing the solvent past its critical point so surface tension vanishes, Kistler preserved the gel's delicate nanoporous silica scaffold, creating a solid that is up to 99.8% air. Nicknamed 'frozen smoke', silica aerogel is also one of the finest thermal insulators ever made.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-094",
+    "category": "science",
+    "question": "Discovered in a rapidly cooled aluminum–manganese alloy in 1982 by Dan Shechtman—prompting Linus Pauling to sneer that there were 'only quasi-scientists' before Shechtman won the 2011 Chemistry Nobel—what solids display ordered five-fold rotational symmetry without periodic repetition?",
+    "answer": "Quasicrystals",
+    "detail": "Classic crystallography held that five-fold or ten-fold symmetry could never tile three-dimensional space periodically, just as regular pentagons cannot tile a bathroom floor. Shechtman's electron-diffraction patterns mirrored aperiodic Penrose tilings, forcing the International Union of Crystallography to rewrite its definition of a crystal.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-095",
+    "category": "science",
+    "question": "Unveiled in 2014 by Surrey NanoSystems and later embroiled in an art-world feud with sculptor Anish Kapoor, what trademarked coating of vertically aligned carbon nanotubes absorbs up to 99.965% of visible light?",
+    "answer": "Vantablack",
+    "detail": "Its name is an acronym for Vertically Aligned NanoTube Arrays, which trap incoming photons through repeated reflections inside a microscopic forest of hollow carbon tubes until almost all light converts to heat. Originally engineered to suppress stray light in space telescopes and infrared sensors, it makes sculpted 3D objects look like flat black voids.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-096",
+    "category": "science",
+    "question": "Named after the pioneering Irish crystallographer who proved in 1929 that benzene is a flat hexagonal ring, what hexagonal allotrope of carbon—also called hexagonal diamond—forms when graphite-bearing meteorites slam into Earth?",
+    "answer": "Lonsdaleite",
+    "detail": "First identified in 1967 in fragments of the Canyon Diablo meteorite from Arizona's Barringer Crater, lonsdaleite honors Dame Kathleen Lonsdale, one of the first two women elected Fellows of the Royal Society. Pure, defect-free lonsdaleite is theoretically predicted to be even harder than conventional cubic diamond.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-097",
+    "category": "science",
+    "question": "Originally the name of a calcium titanium oxide mineral discovered in Russia's Ural Mountains in 1839, what general ABX3 crystal-structure family has powered the fastest-rising efficiency gains in experimental solar cells since 2009?",
+    "answer": "Perovskite",
+    "detail": "Named for Russian mineralogist Lev Perovski, synthetic metal-halide perovskites (such as methylammonium lead iodide) jumped from 3.8% photovoltaic efficiency in 2009 to over 26% in single-junction cells and over 33% in silicon tandems. They can be solution-printed cheaply, though long-term moisture stability remains a key engineering challenge.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-098",
+    "category": "science",
+    "question": "Discovered in 1987 by Paul Chu and Maw-Kuen Wu, the first high-temperature superconductor to cross liquid nitrogen's 77 K boiling point (YBCO) is a ceramic oxide of barium, copper, and which rare-earth element?",
+    "answer": "Yttrium",
+    "detail": "With formula YBa2Cu3O7−x and a critical temperature near 93 K, yttrium barium copper oxide shattered the previous superconductivity ceiling and sparked the famous 1987 'Woodstock of Physics'. Operating with cheap liquid nitrogen instead of scarce liquid helium opened the door to superconducting cables and compact fusion magnets.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-099",
+    "category": "science",
+    "question": "Named by Axel Fredrik Cronstedt in 1756 from Greek roots meaning 'boiling stone' because they hissed steam when heated, what microporous crystalline aluminosilicates serve as molecular sieves, detergent water softeners, and petroleum cracking catalysts?",
+    "answer": "Zeolites",
+    "detail": "Their rigid three-dimensional frameworks of SiO4 and AlO4 tetrahedra enclose uniform nanometer-scale cages and channels that selectively trap ions or shape-filter reacting hydrocarbons. Synthetic zeolites like ZSM-5 revolutionized oil refining by boosting gasoline yields and converting methanol directly into fuels.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-100",
+    "category": "science",
+    "question": "Derived from the Greek word for 'thread' after the dark filamentary defects seen under polarized light, what is the simplest liquid-crystal phase—used in classic twisted LCD screens—in which rod-like molecules align roughly parallel without forming layers?",
+    "answer": "Nematic",
+    "detail": "Coined by Georges Friedel in 1922, nematic liquid crystals possess long-range orientational order but no positional order, distinguishing them from layered smectic phases. Because weak electric fields readily twist their optical alignment, twisted-nematic cells launched the modern flat-panel display revolution.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-101",
+    "category": "science",
+    "question": "The 2025 Nobel Prize in Chemistry was awarded jointly to Susumu Kitagawa, Richard Robson, and Omar M. Yaghi for developing which ultra-porous crystalline architectures linking metal-ion cornerstones with organic molecular struts?",
+    "answer": "Metal–organic frameworks",
+    "detail": "Commonly abbreviated MOFs, these tunable 'reticular' materials pack football-field-scale internal surface areas into a single gram of powder. Their engineered cavities can capture carbon dioxide from flue gas, store hydrogen safely, and harvest drinkable water directly from arid desert air.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-102",
+    "category": "science",
+    "question": "Sharing the 2024 Nobel Prize in Chemistry with DeepMind's Demis Hassabis and John Jumper, which University of Washington biochemist won half the prize for pioneering computational de novo protein design?",
+    "answer": "David Baker",
+    "detail": "While Hassabis and Jumper were honored for AlphaFold2's protein-structure prediction, Baker's lab built the Rosetta software suite to design wholly novel proteins from scratch that never existed in nature—including custom enzymes, vaccines, and molecular nanomaterials.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-103",
+    "category": "science",
+    "question": "Earning Moungi Bawendi, Louis Brus, and Alexei Ekimov the 2023 Nobel Prize in Chemistry, what nanoscale semiconductor crystals emit sharply different colors of light solely as a function of their physical diameter?",
+    "answer": "Quantum dots",
+    "detail": "When semiconductor crystals shrink to a few nanometers, quantum confinement widens their electronic band gap so smaller dots fluoresce blue while larger dots of the exact same chemical compound glow red. They now power QLED television displays, tunable LEDs, and bright biomedical imaging tags.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-104",
+    "category": "science",
+    "question": "Sharing the 2022 Nobel Prize in Chemistry with Morten Meldal and K. Barry Sharpless, which Stanford chemist pioneered 'bioorthogonal chemistry'—copper-free click reactions that run safely inside living cells?",
+    "answer": "Carolyn Bertozzi",
+    "detail": "By harnessing ring strain in cyclooctynes to eliminate toxic copper catalysts, Bertozzi allowed scientists to tag cell-surface sugars (glycans) with fluorescent probes in living organisms without disturbing normal metabolism. The approach has opened new frontiers in targeted cancer therapeutics.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-105",
+    "category": "science",
+    "question": "Before K. Barry Sharpless matched the feat in 2022, who was the only person in history to have won the Nobel Prize in Chemistry twice?",
+    "answer": "Frederick Sanger",
+    "detail": "The quiet British biochemist won his first Chemistry Nobel solo in 1958 for determining the complete amino-acid sequence of insulin, and shared his second in 1980 for inventing the dideoxy chain-termination method of DNA sequencing. Marie Curie also won two science Nobels, but hers were split between Physics (1903) and Chemistry (1911).",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-106",
+    "category": "science",
+    "question": "Benjamin List and David MacMillan won the 2021 Nobel Prize in Chemistry for independently unveiling in 2000 which third pillar of catalysis, using small chiral organic molecules like the amino acid proline instead of heavy metals or bulky enzymes?",
+    "answer": "Asymmetric organocatalysis",
+    "detail": "List showed that a single proline molecule could catalyze enantioselective aldol reactions just like a giant aldolase enzyme, while MacMillan coined the term 'organocatalysis' using iminium catalysts for Diels–Alder reactions. The metal-free approach made pharmaceutical synthesis greener, cheaper, and far more selective.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-107",
+    "category": "science",
+    "question": "When he shared the 2019 Nobel Prize in Chemistry for developing the lithium-cobalt-oxide cathode of lithium-ion batteries, which 97-year-old solid-state chemist became the oldest Nobel laureate in history?",
+    "answer": "John B. Goodenough",
+    "detail": "Working at Oxford in 1980, Goodenough replaced M. Stanley Whittingham's titanium disulfide cathode with layered lithium cobalt oxide, doubling battery voltage to 4 volts and enabling Akira Yoshino's commercial rechargeable cells. Goodenough lived to 100, famously quipping upon winning, 'Live to 97 and you can do anything.'",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "sccm-108",
+    "category": "science",
+    "question": "In 1964, which X-ray crystallographer became the first British woman to win a Nobel Prize in science, honored for determining the three-dimensional atomic structures of penicillin and vitamin B12?",
+    "answer": "Dorothy Hodgkin",
+    "detail": "Dorothy Crowfoot Hodgkin solved penicillin's controversial beta-lactam ring in 1945, tackled the massive 93-atom cobalt corrinoid structure of vitamin B12 in 1954, and completed a 35-year quest to map insulin's structure in 1969. She also mentored a young chemistry undergraduate at Oxford named Margaret Roberts—later Margaret Thatcher.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-109",
+    "category": "science",
+    "question": "Also remembered for independently proposing the tetrahedral geometry of carbon atoms in 1874, which Dutch physical chemist won the very first Nobel Prize in Chemistry in 1901?",
+    "answer": "Jacobus van 't Hoff",
+    "detail": "Jacobus Henricus van 't Hoff received the inaugural prize for discovering the laws of chemical dynamics and osmotic pressure in dilute solutions—showing that dissolved solutes obey an equation analogous to the ideal gas law. His earlier stereochemistry paper had initially been mocked by Hermann Kolbe as 'fantasy'.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "sccm-110",
+    "category": "science",
+    "question": "Earning the nickname 'hard-luck' after publishing delays cost him priority on oxygen (which he called 'fire air') and phlogiston-era beliefs blinded him to chlorine's elemental nature, which 18th-century Swedish-German apothecary had a hand in discovering more elements than almost anyone else?",
+    "answer": "Carl Wilhelm Scheele",
+    "detail": "Working modestly in provincial pharmacies, Scheele isolated oxygen by 1772—two years before Joseph Priestley—prepared chlorine in 1774, and identified key compounds leading to barium, manganese, molybdenum, and tungsten, plus citric, tartaric, and lactic acids. His habit of taste-testing toxic chemicals like hydrocyanic acid and arsenic compounds likely hastened his death at age 43.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  }
+]

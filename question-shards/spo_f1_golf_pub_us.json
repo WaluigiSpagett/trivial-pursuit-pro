@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "spfg-001",
+    "category": "sports",
+    "question": "Which Formula 1 constructor won both the Drivers' and Constructors' World Championships in its sole season of competition in 2009?",
+    "answer": "Brawn GP",
+    "detail": "Formed after Ross Brawn's management buyout of Honda's departing F1 team for a nominal £1, the team exploited a double-diffuser design to win eight of 17 races, delivering Jenson Button's lone world title before becoming Mercedes.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-002",
+    "category": "sports",
+    "question": "Which French driver scored the only Grand Prix victory of his Formula 1 career at the rain-soaked 1996 Monaco Grand Prix, where only three cars crossed the finish line?",
+    "answer": "Olivier Panis",
+    "detail": "Starting 14th on the grid in a Ligier-Mugen-Honda, Panis survived a race of relentless attrition to beat David Coulthard and Johnny Herbert; Heinz-Harald Frentzen was classified fourth despite retiring in the pits near the end.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-003",
+    "category": "sports",
+    "question": "Who became the first British driver to win the Formula 1 World Drivers' Championship in 1958, edging out Stirling Moss by a single point despite winning just one race all season?",
+    "answer": "Mike Hawthorn",
+    "detail": "Driving for Ferrari, Hawthorn won only the French Grand Prix while Moss won four races; ironically, Moss's own sporting testimony defending Hawthorn against disqualification in Portugal proved decisive in the title race.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-004",
+    "category": "sports",
+    "question": "At the infamous 2005 United States Grand Prix at Indianapolis, how many cars actually took the standing start after all Michelin-shod teams withdrew on the formation lap?",
+    "answer": "Six",
+    "detail": "Following tyre-failure safety concerns on the banked Turn 13, only the three Bridgestone-equipped teams—Ferrari, Jordan, and Minardi—raced, with Michael Schumacher winning ahead of Rubens Barrichello and Tiago Monteiro.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-005",
+    "category": "sports",
+    "question": "Which Italian driver won the inaugural 1950 Formula 1 World Drivers' Championship driving an Alfa Romeo 158?",
+    "answer": "Giuseppe Farina",
+    "detail": "Widely known as Nino Farina, he won the first-ever championship Grand Prix at Silverstone plus the Swiss and Italian rounds, finishing three points ahead of his Alfa Romeo teammate Juan Manuel Fangio.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-006",
+    "category": "sports",
+    "question": "Who remains the only person to win world championships on both two and four wheels, capturing the 500cc Motorcycle and Formula 1 World Championships?",
+    "answer": "John Surtees",
+    "detail": "Surtees won four 500cc and three 350cc motorcycle titles with MV Agusta between 1956 and 1960 before clinching the 1964 Formula 1 World Drivers' Championship for Ferrari at the Mexican Grand Prix.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-007",
+    "category": "sports",
+    "question": "Which Finnish driver won the 1982 Formula 1 World Drivers' Championship despite claiming only a single Grand Prix victory all season, at Dijon-Prenois?",
+    "answer": "Keke Rosberg",
+    "detail": "Driving a naturally aspirated Williams-Ford in a chaotic, tragic season that saw 11 different race winners, Rosberg won the Swiss Grand Prix (staged in France) and beat Didier Pironi by five points.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-008",
+    "category": "sports",
+    "question": "Which English circuit hosted its sole Formula 1 race at the wet 1993 European Grand Prix, famous for Ayrton Senna's opening-lap surge from fifth to first?",
+    "answer": "Donington Park",
+    "detail": "Passing Michael Schumacher, Karl Wendlinger, Damon Hill, and Alain Prost on lap one in his underpowered McLaren MP4/8, Senna went on to lap every car in the field except runner-up Hill.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-009",
+    "category": "sports",
+    "question": "Who became the first—and still only—female driver to score points in a Formula 1 World Championship race, taking half a point for sixth at the shortened 1975 Spanish Grand Prix?",
+    "answer": "Lella Lombardi",
+    "detail": "Driving a March 751 at Barcelona's Montjuïc street circuit, the Italian finished sixth when the race was halted after 29 laps following Rolf Stommelen's fatal crash, resulting in half points being awarded.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-010",
+    "category": "sports",
+    "question": "Which Canadian driver won the 1995 Indianapolis 500, the 1995 CART IndyCar title, and the 1997 Formula 1 World Drivers' Championship?",
+    "answer": "Jacques Villeneuve",
+    "detail": "Son of Ferrari icon Gilles Villeneuve, he overcame a two-lap penalty to win at Indianapolis and clinched the 1997 F1 crown for Williams after Michael Schumacher collided with him in the Jerez finale.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-011",
+    "category": "sports",
+    "question": "Which British racing driver remains the only person to complete the Triple Crown of Motorsport by winning the Monaco Grand Prix, the Indianapolis 500, and the 24 Hours of Le Mans?",
+    "answer": "Graham Hill",
+    "detail": "A five-time winner at Monaco and two-time F1 World Champion, Hill won the 1966 Indy 500 as a rookie and completed the Triple Crown in 1972 at Le Mans alongside Henri Pescarolo in a Matra-Simca MS670.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-012",
+    "category": "sports",
+    "question": "At the dramatic 2008 Brazilian Grand Prix, which Toyota driver did Lewis Hamilton overtake on the final corner of the final lap to secure his first Formula 1 World Championship?",
+    "answer": "Timo Glock",
+    "detail": "Glock had gambled on staying out on dry tyres as heavy rain hit Interlagos; crawling through the final sector, he was passed by Sebastian Vettel and Hamilton, denying Felipe Massa the title by one point.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-013",
+    "category": "sports",
+    "question": "Which French driver won nine consecutive World Rally Championships between 2004 and 2012, all with co-driver Daniel Elena and manufacturer Citroën?",
+    "answer": "Sébastien Loeb",
+    "detail": "Winning titles in the Xsara, C4, and DS3 WRC, Loeb amassed 80 career World Rally Championship victories, including an unprecedented nine wins at Rallye Deutschland.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-014",
+    "category": "sports",
+    "question": "Designed by Derek Gardner, which six-wheeled Formula 1 car achieved its lone Grand Prix victory with Jody Scheckter at the 1976 Swedish Grand Prix?",
+    "answer": "Tyrrell P34",
+    "detail": "Using four custom 10-inch front wheels to cut aerodynamic drag and increase braking contact patch, the car scored a 1–2 finish at Anderstorp with Patrick Depailler second before Goodyear stopped developing its tiny tyres.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-015",
+    "category": "sports",
+    "question": "Which Formula 1 constructor achieved the unique feat in 1966 of winning the World Drivers' Championship with its own founder and eponymous car builder behind the wheel?",
+    "answer": "Brabham",
+    "detail": "Australian Jack Brabham captured his third world title driving the Repco-powered Brabham BT19, becoming the only driver in Formula 1 history to win the championship in a car bearing his own name.",
+    "source": "BBC Mastermind",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-016",
+    "category": "sports",
+    "question": "Which Japanese marque won the 1991 24 Hours of Le Mans with its rotary-engined 787B, becoming the first Japanese manufacturer to win the race outright?",
+    "answer": "Mazda",
+    "detail": "Driven by Johnny Herbert, Volker Weidler, and Bertrand Gachot, the shrieking quad-rotor R26B remains the only non-piston engine ever to claim overall victory at Le Mans.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-017",
+    "category": "sports",
+    "question": "Nicknamed 'The Intimidator,' which seven-time NASCAR Cup Series champion was killed in a final-lap crash at the 2001 Daytona 500?",
+    "answer": "Dale Earnhardt",
+    "detail": "Driving Richard Childress Racing's iconic black No. 3 Chevrolet, Earnhardt tied Richard Petty's seven championships; his fatal crash spurred NASCAR to mandate HANS head-and-neck devices and SAFER barriers.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-018",
+    "category": "sports",
+    "question": "Nicknamed 'The Doctor,' which Italian motorcycle racer won seven premier-class MotoGP/500cc world titles and nine Grand Prix world championships overall between 1997 and 2009?",
+    "answer": "Valentino Rossi",
+    "detail": "Instantly recognizable by his permanent race number 46, Rossi famously switched from dominant Honda to struggling Yamaha in 2004 and won the season opener in South Africa on his way to back-to-back titles.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-019",
+    "category": "sports",
+    "question": "At the 2016 Spanish Grand Prix, aged 18 years and 228 days, who became the youngest winner of a Formula 1 Grand Prix on his debut race for Red Bull Racing?",
+    "answer": "Max Verstappen",
+    "detail": "Promoted mid-season from Toro Rosso to replace Daniil Kvyat, Verstappen capitalised on Mercedes teammates Lewis Hamilton and Nico Rosberg colliding on lap one and held off Kimi Räikkönen for victory.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-020",
+    "category": "sports",
+    "question": "Nicknamed 'Mr. Le Mans,' which Danish endurance racer holds the all-time record for overall victories at the 24 Hours of Le Mans, winning nine times between 1997 and 2013?",
+    "answer": "Tom Kristensen",
+    "detail": "Kristensen broke Jacky Ickx's long-standing record of six wins in 2005, collecting one victory with Joest Porsche, one with Bentley in 2003, and seven with Audi.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-021",
+    "category": "sports",
+    "question": "Which French golfer famously squandered a three-stroke lead on the 72nd hole of the 1999 Open Championship at Carnoustie by wading barefoot into the Barry Burn before losing a playoff?",
+    "answer": "Jean van de Velde",
+    "detail": "Needing only a double-bogey six on the final hole, he hit a grandstand railing, thick rough, the burn, and a greenside bunker to make seven, eventually losing the four-hole playoff to Scotland's Paul Lawrie.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-022",
+    "category": "sports",
+    "question": "What two-word nickname, coined by sportswriter Herbert Warren Wind in 1958, designates the crucial stretch of holes 11, 12, and 13 at Augusta National Golf Club?",
+    "answer": "Amen Corner",
+    "detail": "Wind adapted the phrase from the 1930s jazz record 'Shoutin' in That Amen Corner' by Mezz Mezzrow while chronicling Arnold Palmer's pivotal embedded-ball ruling at the 12th hole during his first Masters triumph.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-023",
+    "category": "sports",
+    "question": "Who became the first golfer to complete the modern men's Career Grand Slam, sealing the set at the 1935 Masters with his celebrated 4-wood albatross on the 15th hole?",
+    "answer": "Gene Sarazen",
+    "detail": "Holed from 235 yards as 'the shot heard 'round the world,' Sarazen's double eagle vaulted him into a tie with Craig Wood before he won the 36-hole playoff by five strokes.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-024",
+    "category": "sports",
+    "question": "Which Scottish golfer sank the decisive putt on the 18th green at The Belfry in 1985 to seal Europe's first Ryder Cup victory since 1957?",
+    "answer": "Sam Torrance",
+    "detail": "Defeating Andy North 1 up in Sunday singles, Torrance's putt took Europe past the 14½-point mark in a 16½–11½ triumph, the first victory since continental European players joined the team in 1979.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-025",
+    "category": "sports",
+    "question": "At the tense 1991 Ryder Cup at Kiawah Island—dubbed the 'War on the Shore'—which German golfer missed a six-foot par putt on the 18th green to hand the United States victory?",
+    "answer": "Bernhard Langer",
+    "detail": "Langer's miss against Hale Irwin halved the final singles match and gave the U.S. a 14½–13½ win, ending Europe's six-year hold on the trophy.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-026",
+    "category": "sports",
+    "question": "Which golfer staged the largest final-round comeback in U.S. Open history at Cherry Hills in 1960, driving the first green and shooting 65 to erase a seven-stroke deficit?",
+    "answer": "Arnold Palmer",
+    "detail": "Palmer birdied six of the opening seven holes to overtake Ben Hogan and finish two shots clear of 20-year-old amateur Jack Nicklaus, giving birth to 'Arnie's Army.'",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-027",
+    "category": "sports",
+    "question": "Nicknamed 'The Black Knight,' which South African became the first non-American to complete golf's modern men's Career Grand Slam by winning the 1965 U.S. Open?",
+    "answer": "Gary Player",
+    "detail": "Defeating Kel Nagle in an 18-hole playoff at Bellerive Country Club, Player became only the third man after Gene Sarazen and Ben Hogan to win all four modern majors, retiring with nine major titles.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-028",
+    "category": "sports",
+    "question": "At which Illinois golf club did Europe rally from a 10–6 final-day deficit in 2012 to win 14½–13½ and retain the Ryder Cup?",
+    "answer": "Medinah Country Club",
+    "detail": "Playing on Course No. 3, Europe won 8½ points from the 12 Sunday singles matches, with Martin Kaymer holing the clinching putt on the 18th against Steve Stricker in the 'Miracle at Medinah.'",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-029",
+    "category": "sports",
+    "question": "Ranked 396th in the world, which American golfer stunned the field to win the 2003 Open Championship at Royal St George's in his very first major championship appearance?",
+    "answer": "Ben Curtis",
+    "detail": "Curtis finished one shot ahead of Thomas Bjørn and Vijay Singh, becoming the first player since Francis Ouimet at the 1913 U.S. Open to win a major championship on his debut.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-030",
+    "category": "sports",
+    "question": "Which Swedish 10-time LPGA major champion became the first woman in 58 years to play in a PGA Tour event when she teed off at the 2003 Colonial Invitational?",
+    "answer": "Annika Sörenstam",
+    "detail": "Shooting rounds of 71 and 74 to miss the cut by four strokes, Sörenstam also shot the first and only official 59 in LPGA Tour history at the 2001 Standard Register PING.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-031",
+    "category": "sports",
+    "question": "Which South Korean golfer became the first Asian-born man to win a golf major when he overtook Tiger Woods in the final round of the 2009 PGA Championship?",
+    "answer": "Y. E. Yang",
+    "detail": "At Hazeltine National, Yang Yong-eun erased a two-stroke 54-hole deficit to win by three shots, handing Woods his first-ever defeat in a major after holding at least a share of the third-round lead.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-032",
+    "category": "sports",
+    "question": "In 1930, Bobby Jones completed golf's original 'Impregnable Quadrilateral' Grand Slam by winning the U.S. Open, the Open Championship, the U.S. Amateur, and what fourth event?",
+    "answer": "The Amateur Championship",
+    "detail": "Also called the British Amateur, Jones won it at St Andrews to launch his unprecedented calendar sweep before capturing the Open at Hoylake, the U.S. Open at Interlachen, and the U.S. Amateur at Merion.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-033",
+    "category": "sports",
+    "question": "By what two-word name is the Golf Champion Trophy—awarded to the winner of the Open Championship since Tom Kidd received it in 1873—universally known?",
+    "answer": "Claret Jug",
+    "detail": "It replaced the original red leather Challenge Belt after Young Tom Morris won three consecutive Opens (1868–1870) and kept the belt outright; Morris's 1872 triumph is the first engraved on the jug.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-034",
+    "category": "sports",
+    "question": "At the 1969 Ryder Cup at Royal Birkdale, to which British opponent did Jack Nicklaus famously concede a short final-green putt, producing the competition's first-ever tie?",
+    "answer": "Tony Jacklin",
+    "detail": "Nicknamed 'The Concession,' Nicklaus picked up Jacklin's marker on the 18th green, resulting in a 16–16 draw that allowed the defending champion United States to retain the cup.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-035",
+    "category": "sports",
+    "question": "Which County Antrim links course in Northern Ireland returned to the Open Championship rota in 2019 after a 68-year absence, seeing Shane Lowry win by six strokes?",
+    "answer": "Royal Portrush",
+    "detail": "Previously hosting the 1951 Open won by Max Faulkner, Royal Portrush's Dunluce Links remains the only course outside Great Britain ever to host the Open Championship.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-036",
+    "category": "sports",
+    "question": "Which Canadian defeated Len Mattiace in a sudden-death playoff to win the 2003 Masters Tournament, becoming the first left-handed man to win a green jacket?",
+    "answer": "Mike Weir",
+    "detail": "Weir won the Masters one year before fellow left-hander Phil Mickelson claimed his first green jacket, becoming the first Canadian male golfer to capture a major championship.",
+    "source": "Reddit r/trivia",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-037",
+    "category": "sports",
+    "question": "Who won the celebrated 1985 World Snooker Championship final 18–17 on the final black ball against Steve Davis in front of 18.5 million late-night BBC viewers?",
+    "answer": "Dennis Taylor",
+    "detail": "Having trailed 8–0 after the opening session, the Northern Irishman in his signature upside-down glasses never once led the match until sinking the decisive black at 12:23 a.m.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-038",
+    "category": "sports",
+    "question": "What is the highest mathematically possible break in snooker if a player begins their visit with a free ball?",
+    "answer": "155",
+    "detail": "By nominating a colour as a free ball red, potting it followed by a black for eight points, and then clearing all 15 reds with blacks plus all colours, a player adds eight points to the standard 147 maximum.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-039",
+    "category": "sports",
+    "question": "Against which English opponent did Ronnie O'Sullivan compile the fastest maximum 147 break in snooker history at the 1997 World Championship, timed at 5 minutes and 8 seconds?",
+    "answer": "Mick Price",
+    "detail": "Originally timed at 5 minutes 20 seconds on television, Guinness World Records later revised the duration of O'Sullivan's breathtaking first-round Crucible break to 5 minutes and 8 seconds.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-040",
+    "category": "sports",
+    "question": "Nicknamed 'The Grinder,' which Canadian became the first non-British and non-Irish player to win the World Snooker Championship at the Crucible Theatre in 1980?",
+    "answer": "Cliff Thorburn",
+    "detail": "Thorburn beat Alex Higgins 18–16 in the 1980 final and returned to Sheffield in 1983 to compile the first-ever 147 maximum break in World Championship history.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-041",
+    "category": "sports",
+    "question": "Which Welsh player won the 1979 World Snooker Championship as a qualifier before becoming the first Crucible first-time champion to fall victim to the 'Crucible Curse' in 1980?",
+    "answer": "Terry Griffiths",
+    "detail": "Griffiths beat Dennis Taylor 24–16 in the 1979 final before losing his opening match to Steve Davis the following year; no first-time Crucible champion has ever successfully defended the title.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-042",
+    "category": "sports",
+    "question": "Which Scottish player became the youngest winner of the World Snooker Championship in 1990 at age 21, going on to win seven Crucible titles during the 1990s?",
+    "answer": "Stephen Hendry",
+    "detail": "Hendry defeated Jimmy White 18–12 in the 1990 final and dominated the decade with seven titles by 1999, a modern-era record Ronnie O'Sullivan eventually equalled in 2022.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-043",
+    "category": "sports",
+    "question": "Which hugely popular English snooker player lost six World Championship finals between 1984 and 1994—including five in a row—without ever winning the title?",
+    "answer": "Jimmy White",
+    "detail": "'The Whirlwind' fell once to Steve Davis, once to John Parrott, and four times to Stephen Hendry, coming closest in an agonising 18–17 defeat to Hendry in 1994 after missing a black off its spot.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-044",
+    "category": "sports",
+    "question": "Which Belgian player won the 2023 World Snooker Championship at the Crucible, becoming the first champion from continental Europe?",
+    "answer": "Luca Brecel",
+    "detail": "'The Belgian Bullet' defeated four-time champion Mark Selby 18–15 in the final after earlier eliminating Ronnie O'Sullivan and overcoming a 14–5 deficit to beat Si Jiahui in the semi-finals.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-045",
+    "category": "sports",
+    "question": "Who won the inaugural 1994 WDC (later PDC) World Darts Championship by defeating Phil Taylor 6–1 in the final, becoming the first player to hold both BDO and PDC world titles?",
+    "answer": "Dennis Priestley",
+    "detail": "Nicknamed 'The Menace,' Yorkshireman Priestley had previously beaten Eric Bristow 6–0 to win the 1991 BDO World Championship prior to the 1993 split in professional darts.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-046",
+    "category": "sports",
+    "question": "Who threw the first televised nine-dart finish in darts history at the 1984 World Matchplay in Slough, finishing 144 via treble 18, treble 18, double 18?",
+    "answer": "John Lowe",
+    "detail": "'Old Stoneface' achieved the milestone against Keith Deller with scores of 180, 177, and 144, earning a £102,000 bonus and going on to win the tournament.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-047",
+    "category": "sports",
+    "question": "Which 23-year-old qualifier shocked Eric Bristow 6–5 in the 1983 BDO World Darts Championship final by checking out 138 after Bristow declined a shot at the bullseye?",
+    "answer": "Keith Deller",
+    "detail": "When Bristow opted to leave himself double 16 instead of going for the bull on 121, Deller hit treble 20, treble 18, and double 12 to become the first qualifier to win the world title.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-048",
+    "category": "sports",
+    "question": "In standard 501 darts, what is the highest 'bogey number'—the largest score below 170 that cannot mathematically be checked out in three darts?",
+    "answer": "169",
+    "detail": "While 170 is the maximum three-dart finish (T20, T20, Bull), 169 cannot be reached ending on a double or bullseye; the other bogey numbers under 170 are 168, 166, 165, 163, 162, and 159.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-049",
+    "category": "sports",
+    "question": "Which nightclub venue in Purfleet, Essex, hosted the PDC World Darts Championship from its inception in 1994 until the tournament moved to Alexandra Palace in 2008?",
+    "answer": "Circus Tavern",
+    "detail": "Phil Taylor claimed 11 of his 14 PDC world titles inside the intimate venue, which also staged Taylor's iconic 2007 sudden-death defeat to Raymond van Barneveld in its final year.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-050",
+    "category": "sports",
+    "question": "Who became the first woman to win a match at the PDC World Darts Championship when she beat Ted Evetts 3–2 at Alexandra Palace in December 2019?",
+    "answer": "Fallon Sherrock",
+    "detail": "Dubbed 'The Queen of the Palace,' Sherrock followed up her breakthrough victory by eliminating 11th seed Mensur Suljović 3–1 in the second round before falling to Chris Dobey.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-051",
+    "category": "sports",
+    "question": "Which Dutch darts legend defeated Phil Taylor 7–6 in a sudden-death leg to win the 2007 PDC World Darts Championship, his fifth overall world title?",
+    "answer": "Raymond van Barneveld",
+    "detail": "Having switched from the BDO with four Lakeside titles, 'Barney' fought back from 3–0 down to triumph on double 20 in what is widely regarded as the greatest match in darts history.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-052",
+    "category": "sports",
+    "question": "Which English prodigy became the youngest PDC World Darts Champion in history in January 2025, aged 17, by defeating Michael van Gerwen 7–3 at Alexandra Palace?",
+    "answer": "Luke Littler",
+    "detail": "'The Nuke,' who had burst onto the global scene by reaching the 2024 final at age 16, broke van Gerwen's own age record by more than seven years to lift the Sid Waddell Trophy.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-053",
+    "category": "sports",
+    "question": "Which 42-to-1 underdog stunned the boxing world by knocking out undefeated heavyweight champion Mike Tyson in the 10th round in Tokyo in February 1990?",
+    "answer": "Buster Douglas",
+    "detail": "Rising from an eighth-round knockdown at the Tokyo Dome, James 'Buster' Douglas floored Tyson with a crisp uppercut-led combination before losing the undisputed belts to Evander Holyfield eight months later.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-054",
+    "category": "sports",
+    "question": "Which undisputed world heavyweight boxing champion retired undefeated in 1956 with a 49–0 professional record, including 43 knockouts?",
+    "answer": "Rocky Marciano",
+    "detail": "Born Rocco Francis Marchegiano in Brockton, Massachusetts, he won the title by knocking out Jersey Joe Walcott in 1952 and defended it six times against opponents including Ezzard Charles and Archie Moore.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-055",
+    "category": "sports",
+    "question": "In which African capital city was the 1974 'Rumble in the Jungle' heavyweight title fight between Muhammad Ali and George Foreman staged?",
+    "answer": "Kinshasa",
+    "detail": "Held at Stade du 20 Mai in Zaire (now the Democratic Republic of the Congo), Ali employed his 'rope-a-dope' tactic to exhaust the heavy-hitting Foreman before knocking him out in the eighth round.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-056",
+    "category": "sports",
+    "question": "Which Brazilian jiu-jitsu specialist won the inaugural UFC 1 tournament in Denver in November 1993 by submitting three opponents in a single night?",
+    "answer": "Royce Gracie",
+    "detail": "The lightest fighter in the eight-man openweight bracket at 176 pounds, Gracie submitted Art Jimmerson, Ken Shamrock, and Gerard Gordeau, transforming modern martial arts training worldwide.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-057",
+    "category": "sports",
+    "question": "Who became boxing's only eight-division world champion by defeating Antonio Margarito for the vacant WBC super welterweight title in November 2010?",
+    "answer": "Manny Pacquiao",
+    "detail": "Starting with the WBC flyweight belt in 1998, the Filipino southpaw climbed across weight classes to win 12 major world titles and lineal championships in five divisions.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-058",
+    "category": "sports",
+    "question": "Which fighter ended Marvelous Marvin Hagler's 11-year unbeaten streak by split decision in their celebrated April 1987 middleweight title bout in Las Vegas?",
+    "answer": "Sugar Ray Leonard",
+    "detail": "Coming out of a three-year retirement and fighting at middleweight for the first time, Leonard relied on speed and late-round flurries to win on two of the three judges' scorecards.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-059",
+    "category": "sports",
+    "question": "Who became the UFC's first simultaneous two-division champion by knocking out Eddie Alvarez for the lightweight belt at UFC 205 in November 2016?",
+    "answer": "Conor McGregor",
+    "detail": "Already holding the featherweight title following a 13-second knockout of José Aldo, the Irishman headlined the UFC's debut event at Madison Square Garden with a second-round stoppage.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-060",
+    "category": "sports",
+    "question": "Who became the oldest fighter to win a major heavyweight boxing championship when he knocked out Michael Moorer in the 10th round in November 1994 at age 45?",
+    "answer": "George Foreman",
+    "detail": "Wearing the same red trunks he had worn 20 years earlier in Kinshasa, Foreman trailed badly on the scorecards before landing a short right hand to reclaim the WBA and IBF titles.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-061",
+    "category": "sports",
+    "question": "Which Ukrainian boxer defeated Tyson Fury by split decision in Riyadh in May 2024 to become the first undisputed heavyweight champion of the four-belt era?",
+    "answer": "Oleksandr Usyk",
+    "detail": "Having previously reigned as undisputed cruiserweight champion, Usyk scored a pivotal ninth-round knockdown against Fury before also winning their December 2024 rematch by unanimous decision.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-062",
+    "category": "sports",
+    "question": "Which fighter made 11 consecutive defenses of the UFC flyweight title between 2013 and 2017, capped by a flying armbar submission of Ray Borg?",
+    "answer": "Demetrious Johnson",
+    "detail": "Nicknamed 'Mighty Mouse,' Johnson surpassed Anderson Silva's previous UFC mark of 10 straight title defenses before losing a split decision to Henry Cejudo in 2018.",
+    "source": "Reddit r/trivia",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-063",
+    "category": "sports",
+    "question": "Who became the first female fighter signed to the UFC and its inaugural women's bantamweight champion in 2012, having previously won 2008 Olympic judo bronze?",
+    "answer": "Ronda Rousey",
+    "detail": "Rousey won her first six UFC championship bouts in under 18 combined minutes—including a 14-second armbar of Cat Zingano—before suffering her first career loss to Holly Holm in 2015.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-064",
+    "category": "sports",
+    "question": "Which British heavyweight boxer defeated Evander Holyfield in their November 1999 rematch to become the last undisputed heavyweight champion of the three-belt era?",
+    "answer": "Lennox Lewis",
+    "detail": "Winner of 1988 Olympic super-heavyweight gold for Canada, Lewis unified the WBC, WBA, and IBF crowns in Las Vegas eight months after their controversial draw at Madison Square Garden.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-065",
+    "category": "sports",
+    "question": "Who became the first African American world heavyweight boxing champion in December 1908 by stopping Canadian Tommy Burns in the 14th round in Sydney, Australia?",
+    "answer": "Jack Johnson",
+    "detail": "Known as the 'Galveston Giant,' Johnson held the crown until 1915 and famously defeated former undefeated champion Jim Jeffries in Reno's 1910 'Fight of the Century.'",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-066",
+    "category": "sports",
+    "question": "Which Brazilian fighter became the first woman to hold two UFC championship belts simultaneously by knocking out Cris Cyborg in 51 seconds at UFC 232 in December 2018?",
+    "answer": "Amanda Nunes",
+    "detail": "Nicknamed 'The Lioness,' Nunes captured the featherweight belt while already reigning at bantamweight and went on to defend both divisional titles multiple times.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-067",
+    "category": "sports",
+    "question": "Born Walker Smith Jr., which legendary boxer held the welterweight title from 1946 to 1951 and won the world middleweight championship five separate times in the 1950s?",
+    "answer": "Sugar Ray Robinson",
+    "detail": "Widely credited with inspiring the term 'pound-for-pound,' Robinson compiled a 128–1–2 record over his first 131 fights and won five of his six classic bouts against Jake LaMotta.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-068",
+    "category": "sports",
+    "question": "Which Russian UFC lightweight champion retired undefeated at 29–0 immediately after submitting Justin Gaethje with a triangle choke at UFC 254 in October 2020?",
+    "answer": "Khabib Nurmagomedov",
+    "detail": "Having previously defended his belt with submissions of Conor McGregor and Dustin Poirier, 'The Eagle' stepped away after the death of his father and lifelong trainer, Abdulmanap.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-069",
+    "category": "sports",
+    "question": "In which Pennsylvania town did Wilt Chamberlain score his NBA-record 100 points for the Philadelphia Warriors against the New York Knicks on March 2, 1962?",
+    "answer": "Hershey",
+    "detail": "Playing at Hershey Sports Arena before only 4,124 spectators with no television cameras present, Chamberlain shot 36-of-63 from the floor and an uncharacteristic 28-of-32 from the free-throw line.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-070",
+    "category": "sports",
+    "question": "Who remains the only player in NBA history to win the Finals MVP award while playing for the losing team, doing so with the Los Angeles Lakers in 1969?",
+    "answer": "Jerry West",
+    "detail": "In the inaugural year of the Finals MVP award, 'Mr. Clutch' averaged 37.9 points per game across a seven-game loss to the Boston Celtics and later served as the model for the NBA logo.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-071",
+    "category": "sports",
+    "question": "Which NBA team broke the Chicago Bulls' 72–10 regular-season record by going 73–9 in 2015–16, only to lose the Finals to Cleveland after leading 3–1?",
+    "answer": "Golden State Warriors",
+    "detail": "Led by Stephen Curry, the first unanimous NBA MVP, Golden State fell in Game 7 at home after LeBron James's chase-down block on Andre Iguodala and Kyrie Irving's decisive three-pointer.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-072",
+    "category": "sports",
+    "question": "Who became the first player to average a triple-double for an entire NBA regular season, posting 30.8 points, 12.5 rebounds, and 11.4 assists in 1961–62?",
+    "answer": "Oscar Robertson",
+    "detail": "Playing for the Cincinnati Royals, 'The Big O' stood alone in NBA history for 55 years until Russell Westbrook matched the feat for the Oklahoma City Thunder in 2016–17.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-073",
+    "category": "sports",
+    "question": "Which Boston Celtics center won 11 NBA championships in 13 seasons between 1957 and 1969, including the final two as a player-coach?",
+    "answer": "Bill Russell",
+    "detail": "Appointed Celtics coach in 1966, Russell became the first Black head coach in North American major professional sports, and the NBA permanently retired his number 6 league-wide in 2022.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-074",
+    "category": "sports",
+    "question": "Which NFL franchise completed the only undefeated, untied championship season in the Super Bowl era, finishing 17–0 in 1972 under head coach Don Shula?",
+    "answer": "Miami Dolphins",
+    "detail": "Miami capped its perfect campaign with a 14–7 win over Washington in Super Bowl VII; the 2007 New England Patriots went 16–0 in the regular season but lost Super Bowl XLII.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-075",
+    "category": "sports",
+    "question": "Which New York Giants wide receiver made the miraculous 'Helmet Catch' from Eli Manning during the game-winning drive of Super Bowl XLII in February 2008?",
+    "answer": "David Tyree",
+    "detail": "Pinning the football against his helmet on 3rd-and-5 while contested by Rodney Harrison for a 32-yard gain, Tyree never caught another pass in an NFL game.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-076",
+    "category": "sports",
+    "question": "Which Pittsburgh Steelers running back hauled in a deflected fourth-down pass from Terry Bradshaw to beat the Oakland Raiders in the 1972 'Immaculate Reception' playoff game?",
+    "answer": "Franco Harris",
+    "detail": "Scooping the ricocheting ball inches off the Three Rivers Stadium turf after Jack Tatum hit Frenchy Fuqua, Harris ran 60 yards for the winning touchdown with 22 seconds left.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-077",
+    "category": "sports",
+    "question": "Drafted 16th overall out of Mississippi Valley State in 1985, which NFL wide receiver holds the career records for receptions (1,549), receiving yards (22,895), and receiving touchdowns (197)?",
+    "answer": "Jerry Rice",
+    "detail": "Rice won three Super Bowls with the San Francisco 49ers, earned 10 First-Team All-Pro honours, and caught passes in an NFL-record 274 consecutive regular-season games.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-078",
+    "category": "sports",
+    "question": "Which Buffalo Bills placekicker pushed a 47-yard field goal 'wide right' with eight seconds left in Super Bowl XXV, handing the New York Giants a 20–19 victory?",
+    "answer": "Scott Norwood",
+    "detail": "The heartbreaking miss in January 1991 opened Buffalo's unprecedented and agonising run of four consecutive Super Bowl defeats from 1991 to 1994.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-079",
+    "category": "sports",
+    "question": "Which New York Yankees pitcher threw the only perfect game in World Series history, retiring all 27 Brooklyn Dodgers batters in Game 5 of the 1956 Series?",
+    "answer": "Don Larsen",
+    "detail": "Using a no-windup delivery to catcher Yogi Berra, Larsen needed 97 pitches for the 2–0 victory, prompting Berra's famous celebratory leap into his arms.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-080",
+    "category": "sports",
+    "question": "Which Baltimore Orioles shortstop broke Lou Gehrig's 56-year-old consecutive-games record in September 1995 by playing his 2,131st straight MLB game?",
+    "answer": "Cal Ripken Jr.",
+    "detail": "Dubbed the 'Iron Man,' Ripken did not miss a single game between May 30, 1982, and September 19, 1998, voluntarily ending his record streak at 2,632 consecutive games.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-081",
+    "category": "sports",
+    "question": "Which Major League Baseball franchise ended a 108-year World Series championship drought in November 2016 by beating the Cleveland Indians in 10 innings of Game 7?",
+    "answer": "Chicago Cubs",
+    "detail": "Following a 17-minute rain delay before extra innings, Ben Zobrist's RBI double lifted Chicago to an 8–7 victory, finally burying the 'Curse of the Billy Goat' dating back to 1945.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-082",
+    "category": "sports",
+    "question": "Who hit baseball's 'Shot Heard 'Round the World,' a walk-off three-run home run off Ralph Branca in the 1951 National League tiebreaker to win the pennant for the New York Giants?",
+    "answer": "Bobby Thomson",
+    "detail": "Scottish-born Thomson's ninth-inning blast at the Polo Grounds capped a four-run rally against the Brooklyn Dodgers and inspired Russ Hodges's immortal call: 'The Giants win the pennant!'",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-083",
+    "category": "sports",
+    "question": "In December 1981, Wayne Gretzky smashed the NHL's '50 goals in 50 games' mark by reaching 50 in just 39 games; against which team did he score five goals in that 39th game?",
+    "answer": "Philadelphia Flyers",
+    "detail": "Playing for the Edmonton Oilers on December 30, 1981, Gretzky sealed a 7–5 victory with an empty-netter for his fifth goal of the night, shattering the 50-in-50 record shared by Maurice Richard and Mike Bossy.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-084",
+    "category": "sports",
+    "question": "Which six-time Vezina Trophy-winning Montreal Canadiens goaltender popularized the modern fiberglass goalie mask after taking a slap shot to the face at Madison Square Garden in 1959?",
+    "answer": "Jacques Plante",
+    "detail": "After Andy Bathgate's shot split his nose, Plante defied coach Toe Blake by refusing to return without his homemade practice mask, immediately sparking an 18-game Canadiens unbeaten streak.",
+    "source": "BBC Mastermind",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-085",
+    "category": "sports",
+    "question": "Which Pittsburgh Penguins great remains the only NHL player to score five goals in five different ways—even strength, power play, short-handed, penalty shot, and empty net—in a single game?",
+    "answer": "Mario Lemieux",
+    "detail": "'Super Mario' completed the unique five-way feat on December 31, 1988, against the New Jersey Devils, finishing the 8–6 victory with eight points.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-086",
+    "category": "sports",
+    "question": "Which Boston Bruins defenseman scored the iconic airborne overtime goal in Game 4 of the 1970 Stanley Cup Finals to sweep the St. Louis Blues?",
+    "answer": "Bobby Orr",
+    "detail": "Tripped by Noel Picard a split second after beating goaltender Glenn Hall, Orr flew horizontally through the air in one of sports photography's most famous frames, captured by Ray Lussier.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-087",
+    "category": "sports",
+    "question": "Which thoroughbred won the 1973 Belmont Stakes by an astonishing 31 lengths in a still-standing record time of 2:24 flat to complete the U.S. Triple Crown?",
+    "answer": "Secretariat",
+    "detail": "Ridden by Ron Turcotte and trained by Lucien Laurin, 'Big Red' broke a 25-year Triple Crown drought while setting stakes records in the Kentucky Derby, Preakness, and Belmont.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-088",
+    "category": "sports",
+    "question": "Which steeplechaser remains the only three-time winner of the Aintree Grand National, triumphing in 1973, 1974, and 1977?",
+    "answer": "Red Rum",
+    "detail": "Trained on Southport sands by Ginger McCain, Red Rum also finished second in 1975 and 1976, completing five consecutive Grand Nationals without a single fall.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-089",
+    "category": "sports",
+    "question": "Which Irish jockey became the first woman to ride the winner of the Grand National when steering Minella Times to victory at Aintree in April 2021?",
+    "answer": "Rachael Blackmore",
+    "detail": "Weeks earlier, Blackmore had also become the first female jockey to win the Champion Hurdle and claim the leading-rider title at the Cheltenham Festival.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-090",
+    "category": "sports",
+    "question": "Which 100-to-1 outsider won the 1967 Grand National after safely skirting a chaotic 23rd-fence pile-up that halted virtually the entire field?",
+    "answer": "Foinavon",
+    "detail": "Ridden by John Buckingham, the horse steered past the melee triggered by loose horse Popham Down; Aintree later permanently named the 7th and 23rd obstacle the Foinavon Fence.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-091",
+    "category": "sports",
+    "question": "Which Italian jockey famously rode all seven winners on the card at Ascot on September 28, 1996, a 25,051-to-1 accumulator dubbed the 'Magnificent Seven'?",
+    "answer": "Frankie Dettori",
+    "detail": "Capped by Fujiyama Crest's victory in the final race, Dettori's clean sweep cost British bookmakers an estimated £40 million and cemented his famous flying dismount in British sporting lore.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-092",
+    "category": "sports",
+    "question": "Which Bob Baffert-trained colt ended a 37-year U.S. Triple Crown drought in 2015 under jockey Victor Espinoza?",
+    "answer": "American Pharoah",
+    "detail": "Becoming the first Triple Crown winner since Affirmed in 1978, the horse—whose name retained an accidental spelling error—also won that autumn's Breeders' Cup Classic to complete racing's 'Grand Slam.'",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-093",
+    "category": "sports",
+    "question": "Which undefeated British flat racehorse, trained by Sir Henry Cecil, retired in 2012 with a 14–0 record and the highest official Timeform rating (147) in history?",
+    "answer": "Frankel",
+    "detail": "Ridden by Tom Queally in every race and named after American trainer Bobby Frankel, the son of Galileo won 10 Group 1 contests, highlighted by an 11-length romp in the 2012 Queen Anne Stakes.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-094",
+    "category": "sports",
+    "question": "Which diminutive Gordon Elliott-trained gelding became the first horse since Red Rum to win back-to-back Grand Nationals, triumphing in 2018 and 2019 under Davy Russell?",
+    "answer": "Tiger Roll",
+    "detail": "Also a five-time Cheltenham Festival winner across three different races, Tiger Roll was denied a chance at a historic 2020 hat-trick when the Grand National was cancelled due to COVID-19.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-095",
+    "category": "sports",
+    "question": "Which British-bred, Australian-trained mare remains the only horse to win three Melbourne Cups, triumphing consecutively in 2003, 2004, and 2005?",
+    "answer": "Makybe Diva",
+    "detail": "Partnered by jockey Glen Boss in all three Flemington victories, she carried a record 58 kilograms for a mare in her 2005 win before being named Australian Racehorse of the Year twice.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-096",
+    "category": "sports",
+    "question": "Which Northern Irish jump jockey won 20 consecutive British Champion Jump Jockey titles from 1995–96 to 2014–15 and rode more than 4,300 career winners?",
+    "answer": "AP McCoy",
+    "detail": "Sir Anthony McCoy finally captured the Grand National at his 15th attempt aboard Don't Push It in 2010 and became the first jockey ever to win BBC Sports Personality of the Year.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-097",
+    "category": "sports",
+    "question": "In which capital city did Bobby Fischer defeat Boris Spassky 12½–8½ in the 1972 'Match of the Century' for the World Chess Championship?",
+    "answer": "Reykjavik",
+    "detail": "Held at Iceland's Laugardalshöll amid Cold War tensions, Fischer lost Game 1 and forfeited Game 2 in a dispute over cameras before storming back to end 24 years of Soviet dominance.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-098",
+    "category": "sports",
+    "question": "What was the name of the IBM chess-playing supercomputer that defeated reigning World Champion Garry Kasparov 3½–2½ in a six-game match in New York in May 1997?",
+    "answer": "Deep Blue",
+    "detail": "Capable of evaluating 200 million positions per second, Deep Blue clinched the landmark rematch in just 19 moves of Game 6 after Kasparov blundered in a Caro-Kann Defence.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-099",
+    "category": "sports",
+    "question": "In chess, what German term denotes a situation in which any legal move a player makes will decisively worsen their position?",
+    "answer": "Zugzwang",
+    "detail": "Literally translating as 'compulsion to move,' zugzwang is a staple motif of king-and-pawn endgames where a player would remain safe if only they were allowed to pass their turn.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-100",
+    "category": "sports",
+    "question": "Which Indian grandmaster became the youngest undisputed World Chess Champion in history in December 2024, aged 18, by defeating Ding Liren 7½–6½ in Singapore?",
+    "answer": "Gukesh Dommaraju",
+    "detail": "Commonly known as Gukesh D, the teenager capitalized on a late Game 14 blunder by Ding to break Garry Kasparov's 1985 age record of 22 by nearly four years.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-101",
+    "category": "sports",
+    "question": "Which South Korean Go grandmaster lost 4–1 to Google DeepMind's AlphaGo in March 2016, securing humanity's lone win with his inspired 'Move 78' in Game 4?",
+    "answer": "Lee Sedol",
+    "detail": "An 18-time international Go champion, Lee played a dazzling wedge move on move 78 that disrupted AlphaGo's evaluation network; he remains the only human to defeat AlphaGo in a formal match.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-102",
+    "category": "sports",
+    "question": "Which out-of-work New York architect invented the board game Scrabble in 1938 under its early prototypes 'Lexiko' and 'Criss-Crosswords'?",
+    "answer": "Alfred Mosher Butts",
+    "detail": "Butts calculated the game's letter frequencies and point values by tediously counting character distributions on the front page of The New York Times during the Great Depression.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-103",
+    "category": "sports",
+    "question": "Which Hungarian grandmaster became the strongest female chess player in history, peaking at world No. 8 overall in 2005 and beating 11 world champions in classical or rapid play?",
+    "answer": "Judit Polgár",
+    "detail": "Raised in an educational experiment by her father László alongside sisters Susan and Sofia, she broke Bobby Fischer's record in 1991 by earning the grandmaster title aged 15 years and 4 months.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-104",
+    "category": "sports",
+    "question": "Which German mathematician and chess grandmaster held the World Chess Championship for an all-time record 27 consecutive years, from 1894 to 1921?",
+    "answer": "Emanuel Lasker",
+    "detail": "Defeating Wilhelm Steinitz in 1894, Lasker made five successful title defences—notably using psychological play to steer opponents into uncomfortable positions—before losing to José Raúl Capablanca in Havana.",
+    "source": "BBC Mastermind",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-105",
+    "category": "sports",
+    "question": "What is the standard name for the chess opening defined by the moves 1. e4 c5, the most popular and combative response to White's king's pawn opening at grandmaster level?",
+    "answer": "Sicilian Defence",
+    "detail": "First recorded by Italian player Pietro Carrera in 1617, the asymmetrical reply avoids mirrored pawn structures and branches into heavyweight systems such as the Najdorf, Dragon, and Sveshnikov.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-106",
+    "category": "sports",
+    "question": "In contract bridge, what is the name of the biennial world women's team championship trophy, first contested in 1974 and named after its inaugural Italian host city?",
+    "answer": "Venice Cup",
+    "detail": "The women's counterpart to the open-division Bermuda Bowl (founded in 1950), the inaugural Venice Cup saw the United States defeat host nation Italy in the final.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spfg-107",
+    "category": "sports",
+    "question": "Which German dental technician designed the 1995 strategy board game Settlers of Catan, winning the Spiel des Jahres and sparking the global Eurogame boom?",
+    "answer": "Klaus Teuber",
+    "detail": "Working in his basement in Darmstadt, Teuber created the modular hexagonal resource-trading game now known simply as Catan, which has sold more than 40 million copies worldwide.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-108",
+    "category": "sports",
+    "question": "Which Tennessee accountant turned a $39 online satellite entry into $2.5 million by winning the 2003 World Series of Poker Main Event, igniting the global poker boom?",
+    "answer": "Chris Moneymaker",
+    "detail": "Defeating seasoned pro Sammy Farha heads-up after a bold river bluff, Moneymaker's amateur triumph more than tripled WSOP Main Event entries from 839 in 2003 to 2,576 in 2004.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-109",
+    "category": "sports",
+    "question": "Which Florida mathematics professor and dominant World Checkers champion lost only seven games in 40 years before his famous 1992 and 1994 matches against the computer program Chinook?",
+    "answer": "Marion Tinsley",
+    "detail": "Tinsley defeated Chinook in 1992 and drew six straight games in their 1994 rematch before withdrawing with pancreatic cancer; Chinook went on to weakly solve checkers in 2007.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spfg-110",
+    "category": "sports",
+    "question": "Which Norwegian grandmaster held the World Chess Championship from 2013 to 2023 and reached the highest classical FIDE Elo rating in history at 2882 in May 2014?",
+    "answer": "Magnus Carlsen",
+    "detail": "After winning the crown from Viswanathan Anand and defending it four times, Carlsen voluntarily declined to defend the classical title in 2023 while remaining dominant in rapid and blitz chess.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  }
+]

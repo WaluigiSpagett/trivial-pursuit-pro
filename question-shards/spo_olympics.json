@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "spol-001",
+    "category": "sports",
+    "question": "Which Tahitian village hosted the surfing competition at the 2024 Paris Summer Olympics, setting an Olympic record distance of over 15,700 kilometres from the main host city?",
+    "answer": "Teahupo'o",
+    "detail": "Located on the southwestern coast of Tahiti in French Polynesia, Teahupo'o is renowned for its heavy, glassy reef break. It shattered the previous distance record set when Stockholm hosted the 1956 Melbourne equestrian events.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-002",
+    "category": "sports",
+    "question": "Who won Saint Lucia's first-ever Olympic medal by capturing gold in the women's 100 metres at the 2024 Paris Olympics?",
+    "answer": "Julien Alfred",
+    "detail": "Running in pouring rain at the Stade de France, Alfred clocked a national record of 10.72 seconds to defeat world champion Sha'Carri Richardson, and later added silver in the 200 metres.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-003",
+    "category": "sports",
+    "question": "At the 2024 Paris Olympics, which Cuban Greco-Roman wrestler became the first athlete in Olympic history to win five consecutive individual gold medals in the same event?",
+    "answer": "Mijaín López",
+    "detail": "López won super-heavyweight Greco-Roman gold in 2008, 2012, 2016, 2020, and 2024 before symbolically leaving his wrestling shoes in the centre of the mat to mark his retirement at age 41.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-004",
+    "category": "sports",
+    "question": "Who is the only athlete to win medals at both the Winter and Summer Olympic Games in the same calendar year, achieving the feat in 1988 in speed skating and track cycling?",
+    "answer": "Christa Luding-Rothenburger",
+    "detail": "Representing East Germany, she won 1000m gold and 500m silver on the Calgary oval in February 1988, then took sprint silver on the Seoul velodrome in September; because the Games were staggered after 1992, her feat cannot be repeated.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-005",
+    "category": "sports",
+    "question": "Which American remains the only athlete to win Olympic gold medals in two different sports across the Summer and Winter Games, triumphing in boxing in 1920 and four-man bobsleigh in 1932?",
+    "answer": "Eddie Eagan",
+    "detail": "Eagan won light-heavyweight boxing gold in Antwerp before joining Billy Fiske's victorious four-man bobsled crew in Lake Placid twelve years later. He later served as chairman of the New York State Athletic Commission.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-006",
+    "category": "sports",
+    "question": "Due to Australia's strict six-month equine quarantine laws, which European capital hosted the equestrian events of the 1956 Melbourne Summer Olympics?",
+    "answer": "Stockholm",
+    "detail": "The equestrian competitions took place in Stockholm in June 1956, five months before the main Games opened in Melbourne. It remains the only time a single Olympiad's Summer events were split across two different hemispheres.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-007",
+    "category": "sports",
+    "question": "Which Summer Olympic host city was represented by the cubist-styled Catalan sheepdog mascot Cobi, designed by Javier Mariscal?",
+    "answer": "Barcelona",
+    "detail": "Cobi was the mascot of the 1992 Barcelona Games, with his name derived from the Spanish acronym COOB '92 (Barcelona Olympic Organizing Committee). Initially polarizing, he became one of the most commercially successful mascots in Olympic history.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-008",
+    "category": "sports",
+    "question": "Which specific anabolic steroid did Canadian sprinter Ben Johnson test positive for after winning—and subsequently being stripped of—the 100-metre gold medal at the 1988 Seoul Olympics?",
+    "answer": "Stanozolol",
+    "detail": "Johnson had clocked a world-record 9.79 seconds in Seoul before testing positive for stanozolol three days later, elevating Carl Lewis to gold in the most infamous doping scandal of the modern Olympics.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-009",
+    "category": "sports",
+    "question": "At the 1996 Atlanta Olympics, which windsurfer won Hong Kong's first-ever Olympic medal by taking gold in the women's Mistral class?",
+    "answer": "Lee Lai-shan",
+    "detail": "Known locally as 'San San', Lee won gold one year before the 1997 handover of Hong Kong from Britain to China, making her victory the only time the colonial Hong Kong flag was raised to 'God Save the Queen' at an Olympics.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-010",
+    "category": "sports",
+    "question": "After Fred Lorz was disqualified for hitching an 11-mile ride in a car, which exhausted American was declared the winner of the chaotic 1904 St. Louis Olympic marathon?",
+    "answer": "Thomas Hicks",
+    "detail": "Hicks nearly collapsed in the sweltering heat and was kept moving by his handlers administering doses of strychnine sulfate mixed with raw egg whites and brandy, before being carried across the line in 3 hours 28 minutes.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-011",
+    "category": "sports",
+    "question": "At the 1908 London Olympics, which disoriented Italian runner was helped across the marathon finish line by race officials and consequently disqualified, handing gold to Johnny Hayes?",
+    "answer": "Dorando Pietri",
+    "detail": "Pietri collapsed five times on the final lap inside White City Stadium before officials hauled him over the tape. Queen Alexandra consoled him with a gilded silver cup, and Irving Berlin wrote a hit song in his honour.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-012",
+    "category": "sports",
+    "question": "Which royal residence served as the starting point of the 1908 London Olympic marathon, directly causing the race distance to be extended to the now-standard 26 miles 385 yards?",
+    "answer": "Windsor Castle",
+    "detail": "Organizers moved the start to the East Terrace of Windsor Castle so the royal children could watch, and finished in front of the royal box at White City Stadium; the IAAF permanently adopted 42.195 km as the official marathon distance in 1921.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-013",
+    "category": "sports",
+    "question": "At the 2024 Paris Olympics, Canadian breaker Philip Kim won the inaugural men's Olympic breaking gold medal under what stage name?",
+    "answer": "Phil Wizard",
+    "detail": "Representing Canada at the Place de la Concorde, Phil Wizard defeated France's Dany Dann 3–0 in the final on the same weekend Japan's B-Girl Ami won the women's title in breaking's sole scheduled Olympic appearance.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-014",
+    "category": "sports",
+    "question": "Which German flatwater canoeist won Olympic gold medals at six different Summer Games between 1980 and 2004, retiring with eight golds and four silvers?",
+    "answer": "Birgit Fischer",
+    "detail": "Competing first for East Germany and later for unified Germany—and missing 1984 only because of the Eastern Bloc boycott—Fischer was both the youngest (18) and oldest (42) Olympic canoeing champion of her era.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-015",
+    "category": "sports",
+    "question": "At age 72 years and 281 days during the 1920 Antwerp Games, which Swedish shooter became—and remains—the oldest medallist in modern Olympic history?",
+    "answer": "Oscar Swahn",
+    "detail": "Swahn won silver in the team running deer double-shots event in 1920, eight years after becoming the oldest Olympic gold medallist at age 64 in Stockholm. He competed alongside his son Alfred at three Games.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spol-016",
+    "category": "sports",
+    "question": "At the 2024 Paris Olympics, which Georgian pistol shooter—who won her first gold for the Soviet Union in 1988—became the first woman in history to compete at ten Olympic Games?",
+    "answer": "Nino Salukvadze",
+    "detail": "Salukvadze appeared at every Summer Games from 1988 to 2024, tying Canadian equestrian Ian Millar's overall Olympic appearance record. In 2016 in Rio, she and her son Tsotne Machavariani became the first mother-and-son pair to compete at the same Olympics.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-017",
+    "category": "sports",
+    "question": "What three-letter IOC country code was assigned to the Unified Team of twelve former Soviet republics at the 1992 Albertville and Barcelona Olympics?",
+    "answer": "EUN",
+    "detail": "Derived from the French 'Équipe Unifiée', the Unified Team marched under the Olympic Flag and topped the overall medal table at the Barcelona Summer Games with 45 golds and 112 medals.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-018",
+    "category": "sports",
+    "question": "Which Summer Olympic Games marked the final appearance of tug of war as an official Olympic medal sport?",
+    "answer": "1920 Antwerp",
+    "detail": "Contested at five Olympiads from 1900 to 1920 as part of the athletics programme, tug of war ended its Olympic run in Antwerp with a team from the City of London Police winning gold for Great Britain.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-019",
+    "category": "sports",
+    "question": "Which Mexican hurdler became the first woman to light the Olympic cauldron, performing the honour at the 1968 Mexico City Opening Ceremony?",
+    "answer": "Enriqueta Basilio",
+    "detail": "Running up 90 steep steps at the Estadio Olímpico Universitario, the 20-year-old Basilio ignited the flame on 12 October 1968, breaking a 40-year tradition of exclusively male final torchbearers.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spol-020",
+    "category": "sports",
+    "question": "At the 1936 Berlin Olympics, which German long jumper famously advised Jesse Owens to place a towel before the take-off board during qualifying before finishing with silver?",
+    "answer": "Luz Long",
+    "detail": "Long openly embraced Owens in front of Adolf Hitler after the final and maintained a friendship with him until being killed in Sicily in 1943. He was posthumously awarded the Pierre de Coubertin medal for sportsmanship.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-021",
+    "category": "sports",
+    "question": "At the 2024 Paris Olympics, which South Korean archer set a women's 72-arrow ranking-round world record of 694 before sweeping individual, team, and mixed-team gold medals?",
+    "answer": "Lim Si-hyeon",
+    "detail": "Lim broke compatriot Kang Chae-young's five-year-old world record of 692 on the opening day of archery at Les Invalides, then anchored South Korea's tenth consecutive women's team Olympic title.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-022",
+    "category": "sports",
+    "question": "What was the collective Chinese name for the five mascots—Beibei, Jingjing, Huanhuan, Yingying, and Nini—of the 2008 Beijing Summer Olympics?",
+    "answer": "Fuwa",
+    "detail": "Meaning 'good-luck dolls', the five Fuwa corresponded to the five Olympic rings and Chinese elements; when their first syllables are joined together, they form the phrase 'Běijīng huānyíng nǐ' ('Beijing welcomes you').",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-023",
+    "category": "sports",
+    "question": "Which Hungarian sabre fencer won gold medals at six consecutive Summer Olympics between 1932 and 1960, accumulating seven Olympic golds in total?",
+    "answer": "Aladár Gerevich",
+    "detail": "Gerevich won six straight team sabre titles plus the 1948 individual sabre gold; when the Hungarian fencing committee doubted he was fit for Rome 1960 at age 50, he defeated every other member of the national team in a trial.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spol-024",
+    "category": "sports",
+    "question": "Nicknamed 'The Pocket Hercules', which weightlifter defected from Bulgaria in 1986 and went on to win three consecutive Olympic gold medals for Turkey in 1988, 1992, and 1996?",
+    "answer": "Naim Süleymanoğlu",
+    "detail": "Standing just 1.47 metres tall, Süleymanoğlu was the first weightlifter to clean and jerk more than three times his own body weight and set 46 world records over his career.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-025",
+    "category": "sports",
+    "question": "In February 2014 in Donetsk—Sergey Bubka's hometown—which French pole vaulter broke Bubka's 21-year-old overall world record by clearing 6.16 metres indoors?",
+    "answer": "Renaud Lavillenie",
+    "detail": "With Bubka himself watching from the stands, the 2012 Olympic champion cleared 6.16m on his first attempt. His record stood for six years until Armand Duplantis cleared 6.17m in Toruń in February 2020.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-026",
+    "category": "sports",
+    "question": "Which Soviet athlete set the still-standing women's outdoor long jump world record of 7.52 metres in Leningrad in June 1988?",
+    "answer": "Galina Chistyakova",
+    "detail": "Chistyakova broke Jackie Joyner-Kersee and Heike Drechsler's shared mark of 7.45m three months before the Seoul Olympics, where she settled for bronze behind Joyner-Kersee and Drechsler.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-027",
+    "category": "sports",
+    "question": "Which Czechoslovakian runner set the women's 800-metre world record of 1:53.28 in Munich in July 1983, the longest-standing individual outdoor world record in track and field?",
+    "answer": "Jarmila Kratochvílová",
+    "detail": "Primarily a 400-metre specialist, Kratochvílová entered the Munich 800m largely to build endurance before winning both the 400m and 800m titles at the inaugural 1983 World Championships in Helsinki weeks later.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-028",
+    "category": "sports",
+    "question": "Which British athlete became the first man to surpass 18 metres in the triple jump, setting the still-standing world record of 18.29 metres at the 1995 World Championships in Gothenburg?",
+    "answer": "Jonathan Edwards",
+    "detail": "Edwards broke the world record twice in the same final—leaping 18.16m on his first attempt and 18.29m on his second—before adding Olympic gold in Sydney five years later.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-029",
+    "category": "sports",
+    "question": "Running blind from the outside in lane eight, which South African sprinter won 400-metre gold at the 2016 Rio Olympics in a world-record time of 43.03 seconds?",
+    "answer": "Wayde van Niekerk",
+    "detail": "Van Niekerk shaved 0.15 seconds off Michael Johnson's 17-year-old world record while coached by 74-year-old Ans Botha. He also remains the only runner to break 10 seconds in the 100m, 20 seconds in the 200m, and 44 seconds in the 400m.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-030",
+    "category": "sports",
+    "question": "At the 2020 Tokyo Olympics, Italian high jumper Gianmarco Tamberi famously agreed to forego a jump-off and share the gold medal with which Qatari athlete?",
+    "answer": "Mutaz Essa Barshim",
+    "detail": "After both men cleared 2.37 metres cleanly and missed three times at 2.39m, Barshim asked the official, 'Can we have two golds?'—creating the first shared Olympic athletics gold medal since 1912.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-031",
+    "category": "sports",
+    "question": "Which Moroccan middle-distance runner set the men's 1500-metre world record of 3:26.00 in Rome in 1998 before completing a 1500m and 5000m golden double at the 2004 Athens Olympics?",
+    "answer": "Hicham El Guerrouj",
+    "detail": "After heartbreaking defeats in the 1996 and 2000 Olympic 1500m finals, El Guerrouj became the first man since Paavo Nurmi in 1924 to win both the 1500m and 5000m Olympic titles at the same Games.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-032",
+    "category": "sports",
+    "question": "Which American 400-metre hurdler won 122 consecutive races between August 1977 and June 1987, a streak lasting nine years, nine months, and nine days?",
+    "answer": "Edwin Moses",
+    "detail": "Pioneering a revolutionary 13-stride pattern between hurdles, Moses won Olympic gold in 1976 and 1984 before Danny Harris finally snapped his streak (which included 107 consecutive finals) in Madrid in 1987.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-033",
+    "category": "sports",
+    "question": "Which Norwegian hurdler shattered Kevin Young's 29-year-old men's 400-metre hurdles world record in July 2021 before slashing it to 45.94 seconds to win Olympic gold in Tokyo?",
+    "answer": "Karsten Warholm",
+    "detail": "Warholm's blistering 45.94-second run in Tokyo was the first sub-46-second clocking in history, coming in a race so fast that silver medallist Rai Benjamin (46.17s) also beat Warholm's previous world mark of 46.70s.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-034",
+    "category": "sports",
+    "question": "At the 2024 Paris Olympics, which Kenyan runner became the first woman in history to win three consecutive Olympic gold medals in the 1500 metres?",
+    "answer": "Faith Kipyegon",
+    "detail": "Following victories in Rio 2016 and Tokyo 2020, Kipyegon defended her crown in Paris with an Olympic record of 3:51.29, having also claimed silver in the 5000 metres earlier in the week.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-035",
+    "category": "sports",
+    "question": "At the 2024 Paris Olympics, which Dutch distance runner completed an unprecedented modern treble by winning bronze in both the 5,000m and 10,000m before capturing marathon gold?",
+    "answer": "Sifan Hassan",
+    "detail": "Running more than 62 kilometres across six days, Hassan outkicked Tigst Assefa in the final metres to win the women's marathon in an Olympic record 2:22:55, matching Emil Zátopek's 1952 feat of medalling in all three events.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-036",
+    "category": "sports",
+    "question": "In July 2024, weeks before winning Olympic gold in Paris, which Ukrainian high jumper broke Stefka Kostadinova's 37-year-old women's world record by clearing 2.10 metres?",
+    "answer": "Yaroslava Mahuchikh",
+    "detail": "Mahuchikh cleared 2.10m on her first attempt at the Paris Diamond League meeting on 7 July 2024, surpassing Kostadinova's 2.09m mark that had stood since the 1987 Rome World Championships.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-037",
+    "category": "sports",
+    "question": "Which Finnish distance runner won five gold medals at the 1924 Paris Olympics, famously capturing both the 1500-metre and 5000-metre finals less than an hour apart?",
+    "answer": "Paavo Nurmi",
+    "detail": "Known as the 'Flying Finn' and famed for carrying a stopwatch during races, Nurmi finished his career with nine Olympic gold medals and three silvers, plus 22 official world records.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-038",
+    "category": "sports",
+    "question": "Which Ethiopian runner won the 1960 Rome Olympic marathon running barefoot, becoming the first Olympic gold medallist from sub-Saharan Africa?",
+    "answer": "Abebe Bikila",
+    "detail": "A member of Emperor Haile Selassie's Imperial Guard, Bikila discarded his ill-fitting shoes before the race and won along the Appian Way in a world-best 2:15:16.2; four years later in Tokyo, he defended his title wearing shoes.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-039",
+    "category": "sports",
+    "question": "Which Czech javelin thrower won three consecutive Olympic gold medals (1992, 1996, and 2000) and set the still-standing men's world record of 98.48 metres in 1996?",
+    "answer": "Jan Železný",
+    "detail": "Železný threw 98.48m in Jena, Germany, in May 1996 and also captured three World Championship titles. He later coached fellow Czech Olympic champions Barbora Špotáková and Jakub Vadlejch.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-040",
+    "category": "sports",
+    "question": "At the 1984 Los Angeles Olympics, which American became the first Olympian of either sex to win gold medals in both the 200 metres and 400 metres at the same Games?",
+    "answer": "Valerie Brisco-Hooks",
+    "detail": "Brisco-Hooks achieved the rare 200m–400m double twelve years before Michael Johnson and Marie-José Pérec repeated the feat in Atlanta 1996, adding a third gold in Los Angeles in the 4×400m relay.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spol-041",
+    "category": "sports",
+    "question": "In May 2001 at the Hypo-Meeting in Götzis, Austria, which Czech athlete became the first person in history to surpass 9,000 points in the decathlon?",
+    "answer": "Roman Šebrle",
+    "detail": "Šebrle amassed 9,026 points to break compatriot Tomáš Dvořák's world record of 8,994, and went on to win Olympic decathlon gold in Athens in 2004 and the World title in Osaka in 2007.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-042",
+    "category": "sports",
+    "question": "Which Polish sprinter won seven Olympic medals across five Games (1964–1980) and in 1974 became the first woman to run the 400 metres in under 50 seconds?",
+    "answer": "Irena Szewińska",
+    "detail": "Born Irena Kirszenstein, she is the only athlete—male or female—to have held world records in the 100m, 200m, and 400m, winning Olympic golds in the 4×100m (1964), 200m (1968), and 400m (1976).",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spol-043",
+    "category": "sports",
+    "question": "In April 2024 in Ramona, Oklahoma, which Lithuanian discus thrower broke Jürgen Schult's 38-year-old men's world record with a throw of 74.35 metres?",
+    "answer": "Mykolas Alekna",
+    "detail": "At age 21, Alekna surpassed Schult's 1986 mark of 74.08m—which had been the oldest standing men's outdoor athletics world record—following in the footsteps of his father Virgilijus, a two-time Olympic discus champion.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-044",
+    "category": "sports",
+    "question": "At the 2024 Paris Olympics, which Pakistani javelin thrower launched an Olympic-record 92.97 metres to win Pakistan's first-ever individual Olympic gold medal?",
+    "answer": "Arshad Nadeem",
+    "detail": "Nadeem broke Andreas Thorkildsen's 2008 Olympic record by over two metres to defeat defending champion Neeraj Chopra, ending Pakistan's 40-year wait for an Olympic gold in any sport since 1984 field hockey.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-045",
+    "category": "sports",
+    "question": "Coached by Bob Bowman, which French swimmer won four individual gold medals at the 2024 Paris Olympics, including capturing the 200m butterfly and 200m breaststroke titles on the same night?",
+    "answer": "Léon Marchand",
+    "detail": "Marchand won the 400m IM, 200m butterfly, 200m breaststroke, and 200m IM—all in Olympic-record times—performing the unprecedented butterfly-and-breaststroke double within two hours on 31 July 2024.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-046",
+    "category": "sports",
+    "question": "Which Serbian swimmer did Michael Phelps out-touch by a single hundredth of a second (50.58 to 50.59) to keep his eight-gold streak alive in the 100-metre butterfly final at Beijing 2008?",
+    "answer": "Milorad Čavić",
+    "detail": "Čavić led at the turn and appeared to reach the wall first to the naked eye, but Omega's touch-pad confirmation showed Phelps's frantic extra half-stroke depressed the sensor with enough force 0.01 seconds sooner.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-047",
+    "category": "sports",
+    "question": "At the 1988 Seoul Olympics, which Surinamese swimmer edged Matt Biondi by 0.01 seconds in the 100-metre butterfly to become the first Black athlete to win an Olympic swimming gold medal?",
+    "answer": "Anthony Nesty",
+    "detail": "Nesty caught Biondi gliding into the finish wall to claim Suriname's first-ever Olympic medal. He later coached the United States men's Olympic swimming team at Paris 2024.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-048",
+    "category": "sports",
+    "question": "At the 2000 Sydney Olympics, which Dutch swimmer became the first man to break 48 seconds in the 100-metre freestyle and upset home favourite Ian Thorpe in the 200-metre freestyle final?",
+    "answer": "Pieter van den Hoogenband",
+    "detail": "Van den Hoogenband clocked 47.84 seconds in the 100m semifinals before winning both the 100m and 200m freestyle golds, and later defended his 100m Olympic crown in Athens in 2004.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-049",
+    "category": "sports",
+    "question": "Which Australian swimmer won gold in the women's 100-metre freestyle at three consecutive Olympics (1956, 1960, and 1964) and became the first woman to swim the event in under one minute?",
+    "answer": "Dawn Fraser",
+    "detail": "Fraser broke the one-minute barrier in Melbourne in October 1962 (59.9s) and held the 100m freestyle world record for nearly 16 years. She was notoriously banned after the 1964 Tokyo Games for attempting to steal a flag from Emperor Hirohito's palace.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-050",
+    "category": "sports",
+    "question": "Nicknamed the 'Iron Lady' for her punishing race schedule, which Hungarian swimmer won three individual golds at the 2016 Rio Olympics and smashed the 400m individual medley world record by over two seconds?",
+    "answer": "Katinka Hosszú",
+    "detail": "Hosszú clocked 4:26.36 in the 400m IM—a record that lasted until Summer McIntosh broke it in 2023—and also captured gold in the 100m backstroke and 200m IM in Rio.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-051",
+    "category": "sports",
+    "question": "At the 2024 Paris Olympics, which Chinese sprinter broke his own men's 100-metre freestyle world record with a time of 46.40 seconds, winning gold by more than a full second?",
+    "answer": "Pan Zhanle",
+    "detail": "Pan's 1.08-second margin over silver medallist Kyle Chalmers was the largest in the Olympic men's 100m freestyle since Johnny Weissmuller won in 1928, and he followed it with a 45.92-second relay anchor split in the medley relay.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-052",
+    "category": "sports",
+    "question": "Which East German swimmer won six gold medals at the 1988 Seoul Olympics, setting a record for the most golds won by a female athlete at a single Games?",
+    "answer": "Kristin Otto",
+    "detail": "Otto triumphed in the 50m freestyle, 100m freestyle, 100m backstroke, 100m butterfly, and two relays—demonstrating extraordinary versatility across three different strokes in a single Olympiad.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-053",
+    "category": "sports",
+    "question": "Which of the four competitive swimming strokes was added to the Olympic programme most recently, making its debut at the 1956 Melbourne Games after formally separating from breaststroke?",
+    "answer": "Butterfly",
+    "detail": "Swimmers had previously used butterfly arm recoveries within breaststroke races until FINA split them into distinct disciplines in the early 1950s. William Yorzyk and Shelley Mann won the inaugural Olympic butterfly titles in 1956.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-054",
+    "category": "sports",
+    "question": "Which American diver completed consecutive Olympic doubles in the 3-metre springboard and 10-metre platform (1984 and 1988), despite famously striking his head on the board during Seoul preliminaries?",
+    "answer": "Greg Louganis",
+    "detail": "After suffering a concussion and receiving temporary stitches in Seoul, Louganis returned to nail his remaining dives and defend both titles, finishing his career with four Olympic golds and one silver.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-055",
+    "category": "sports",
+    "question": "Nicknamed 'The Tsar', which Russian swimmer won both the 50-metre and 100-metre freestyle Olympic gold medals at the 1992 and 1996 Games?",
+    "answer": "Alexander Popov",
+    "detail": "Coached by Gennadi Touretski, Popov won Barcelona 1992 golds for the Unified Team and Atlanta 1996 golds for Russia, surviving a near-fatal stabbing in Moscow just weeks after the Atlanta Games.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-056",
+    "category": "sports",
+    "question": "Which Australian became the first female swimmer to win seven medals at a single Olympic Games, taking four golds and three bronzes at Tokyo 2020?",
+    "answer": "Emma McKeon",
+    "detail": "McKeon swept the 50m and 100m freestyle golds alongside two relay golds in Tokyo, matching Soviet gymnast Maria Gorokhovskaya's 1952 record for the most medals by a woman at a single Olympiad.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-057",
+    "category": "sports",
+    "question": "Which British swimmer became the first man to break both the 58-second and 57-second barriers in the 100-metre breaststroke, setting a world record of 56.88 seconds in 2019?",
+    "answer": "Adam Peaty",
+    "detail": "Peaty went unbeaten in major 100m breaststroke finals for eight years, winning Olympic golds in Rio 2016 and Tokyo 2020 before taking silver behind Nicolò Martinenghi in Paris 2024.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-058",
+    "category": "sports",
+    "question": "At age 17 during the 2024 Paris Olympics, which Canadian swimmer won three individual gold medals—capturing the 400m individual medley, 200m butterfly, and 200m individual medley?",
+    "answer": "Summer McIntosh",
+    "detail": "McIntosh also won silver behind Ariarne Titmus in the 400m freestyle, becoming the first Canadian athlete ever to win three gold medals at a single Summer or Winter Olympic Games.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-059",
+    "category": "sports",
+    "question": "For 48 years until Michael Phelps surpassed her in 2012, which Soviet gymnast held the record for the most Olympic medals of any athlete, finishing with 18 medals across three Games?",
+    "answer": "Larisa Latynina",
+    "detail": "Competing in 1956, 1960, and 1964, Latynina won nine golds, five silvers, and four bronzes. Her tally of 14 individual Olympic medals remains the all-time record for any female Olympian.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-060",
+    "category": "sports",
+    "question": "Representing the Unified Team at the 1992 Barcelona Olympics, which Belarusian gymnast won a single-Games record six gymnastics gold medals, including four on a single day?",
+    "answer": "Vitaly Scherbo",
+    "detail": "Scherbo swept the team, individual all-around, pommel horse, rings, vault, and parallel bars titles in Barcelona—winning all four apparatus golds on 2 August 1992.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-061",
+    "category": "sports",
+    "question": "Nicknamed 'King Kohei', which Japanese gymnast won six consecutive World all-around titles (2009–2015) alongside back-to-back Olympic all-around gold medals in 2012 and 2016?",
+    "answer": "Kōhei Uchimura",
+    "detail": "Widely regarded as the greatest male artistic gymnast of all time, Uchimura held the men's all-around crown continuously across eight consecutive major global championships before retiring in 2022.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-062",
+    "category": "sports",
+    "question": "Having represented the Unified Team, Uzbekistan, and Germany across a 30-year span, which vault specialist competed in a gymnastics-record eight consecutive Summer Olympics from 1992 to 2020?",
+    "answer": "Oksana Chusovitina",
+    "detail": "Chusovitina won team gold in Barcelona 1992 and vault silver for Germany at Beijing 2008—competing in Germany largely to fund leukemia treatment for her young son Alisher—before receiving a standing ovation in Tokyo at age 46.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-063",
+    "category": "sports",
+    "question": "Gymnastics replaced its 'Perfect 10' scoring system with an open-ended code in 2006 largely due to Athens 2004 judging scandals involving Paul Hamm and which South Korean all-around medallist?",
+    "answer": "Yang Tae-young",
+    "detail": "Judges mistakenly gave Yang a 9.9 start value instead of 10.0 on the parallel bars, a 0.1-point error that cost him the Olympic all-around gold by 0.049 points and accelerated the shift to separate Difficulty and Execution scores.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-064",
+    "category": "sports",
+    "question": "Nicknamed the 'Sparrow from Minsk', which Soviet gymnast became the first to perform a backward somersault on the balance beam and gave her name to a now-banned standing backflip on the uneven bars?",
+    "answer": "Olga Korbut",
+    "detail": "Korbut captivated television audiences with three golds at Munich 1972. Her signature 'Korbut Flip'—standing atop the high bar and flipping backward to re-grasp it—was later prohibited under the Code of Points for safety reasons.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-065",
+    "category": "sports",
+    "question": "At the 2024 Paris Olympics, which Brazilian gymnast defeated Simone Biles for floor exercise gold to become Brazil's most decorated Olympian of all time with six career medals?",
+    "answer": "Rebeca Andrade",
+    "detail": "Having overcome three torn ACLs earlier in her career, Andrade won four medals in Paris (floor gold, all-around and vault silvers, team bronze) to add to her Tokyo vault gold and all-around silver.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-066",
+    "category": "sports",
+    "question": "At the 2024 Paris Olympics, which Filipino gymnast became the first athlete from the Philippines to win two Olympic gold medals, taking both floor exercise and vault in consecutive days?",
+    "answer": "Carlos Yulo",
+    "detail": "Following weightlifter Hidilyn Diaz's breakthrough Tokyo gold, Yulo delivered the Philippines' second and third Olympic titles ever on 3 and 4 August 2024, defeating Israel's Artem Dolgopyat on floor and Armenia's Artur Davtyan on vault.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-067",
+    "category": "sports",
+    "question": "Which Czechoslovakian gymnast won a female-record seven individual Olympic gold medals across 1964 and 1968 and silently looked down and away during the Soviet anthem on the Mexico City podium?",
+    "answer": "Věra Čáslavská",
+    "detail": "After going into hiding during the August 1968 Warsaw Pact invasion of Czechoslovakia, Čáslavská won four golds in Mexico City and used her shared floor-exercise podium with Larisa Petrik to protest the occupation—costing her decades of state persecution at home.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spol-068",
+    "category": "sports",
+    "question": "Dubbed the 'Vault of Death' for its extreme injury risk, the handspring double front somersault in women's gymnastics is named after which Russian gymnast who first landed it in 1999?",
+    "answer": "Produnova",
+    "detail": "Elena Produnova debuted the vault at the 1999 Universiade; only a handful of women—including India's Dipa Karmakar at Rio 2016—have ever successfully completed it in Olympic or World competition.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-069",
+    "category": "sports",
+    "question": "Named after Soviet world champion Natalia Yurchenko, a 'Yurchenko-style' gymnastics vault is defined by what opening acrobatic entry onto the springboard?",
+    "answer": "Round-off",
+    "detail": "Unlike traditional forward-running handspring vaults, a Yurchenko begins with a round-off onto the springboard followed by a back handspring onto the table—forming the foundation of modern skills like the Biles II (Yurchenko double pike).",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-070",
+    "category": "sports",
+    "question": "At the 2024 Paris Olympics, which Algerian gymnast became the first athlete from Africa to win an Olympic gymnastics medal, taking uneven bars gold with a score of 15.700?",
+    "answer": "Kaylia Nemour",
+    "detail": "Born in France to a French mother and Algerian father, Nemour switched sporting allegiance to Algeria in 2023 following a dispute with the French Gymnastics Federation, then stunned Qiu Qiyuan and Sunisa Lee on bars in Paris.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-071",
+    "category": "sports",
+    "question": "Who is the most decorated Olympic rower in history, having won eight medals—including five golds spanning 20 years from 1984 to 2004—for Romania?",
+    "answer": "Elisabeta Lipă",
+    "detail": "Lipă won her first gold at age 19 in the Los Angeles double sculls and her fifth at age 39 in the Athens women's eight, capturing Olympic gold in both sculling and sweep rowing across six Games.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-072",
+    "category": "sports",
+    "question": "What is the traditional name for the 4-mile 374-yard stretch of the River Thames between Putney and Mortlake over which the Oxford and Cambridge Boat Race is rowed?",
+    "answer": "The Championship Course",
+    "detail": "First used for the Boat Race in 1845, the course runs upstream on the incoming tide from Putney Bridge to Chiswick Bridge, passing landmarks including Hammersmith Bridge and Barnes Bridge.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-073",
+    "category": "sports",
+    "question": "First contested in 1844, what is the prestigious premier trophy awarded to the winner of the men's single sculls at the Henley Royal Regatta?",
+    "answer": "Diamond Challenge Sculls",
+    "detail": "Originally featuring a real diamond-encrusted scarf pin awarded to the victor, the 'Diamonds' is one of rowing's oldest prizes; Australian Stuart MacKenzie won it six consecutive times between 1957 and 1962.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-074",
+    "category": "sports",
+    "question": "New Zealand rowers Hamish Bond and Eric Murray won 69 consecutive international races without defeat between 2009 and 2016 in which Olympic boat class?",
+    "answer": "Coxless pair",
+    "detail": "The 'Kiwi Pair' swept six World Championships and back-to-back Olympic golds in London 2012 and Rio 2016, setting a world best time of 6:08.50 in their 2012 Olympic heat.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-075",
+    "category": "sports",
+    "question": "Which American won both single and double sculls gold at the 1920 Antwerp Olympics after Henley Royal Regatta barred him for having worked as a bricklayer—and later became the father of actress Grace Kelly?",
+    "answer": "Jack Kelly Sr.",
+    "detail": "Infuriated by Henley's class-based amateur rule banning manual labourers, Kelly beat Britain's Henley champion Jack Beresford in Antwerp and reportedly mailed his sweaty green rowing cap to King George V.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-076",
+    "category": "sports",
+    "question": "Which American university's working-class men's eight won gold at the 1936 Berlin Olympics in a shell crafted by George Pocock, inspiring Daniel James Brown's book 'The Boys in the Boat'?",
+    "answer": "University of Washington",
+    "detail": "Coached by Al Ulbrickson, the Washington Huskies defeated Italy and host Germany by six-tenths of a second on the Grünau course after rowing from the disadvantaged outside lane.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-077",
+    "category": "sports",
+    "question": "Joining the Soviet Union's Vyacheslav Ivanov as the only men to win three consecutive Olympic single sculls titles, which Finnish rower took gold in 1976, 1980, and 1984?",
+    "answer": "Pertti Karppinen",
+    "detail": "Standing 2.01 metres tall, Karppinen was famous for his devastating late-race sprints, repeatedly overtaking West German rival Peter-Michael Kolbe in the final 500 metres of both the 1976 and 1984 Olympic finals.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spol-078",
+    "category": "sports",
+    "question": "Which New Zealand single sculler defended his London 2012 Olympic title at Rio 2016 by edging Croatia's Damir Martin in a photo finish with both men clocking an identical 6:41.34?",
+    "answer": "Mahé Drysdale",
+    "detail": "High-speed photofinish cameras determined Drysdale's bow ball crossed the line roughly five thousandths of a second ahead of Martin—the closest single sculls finish in Olympic history.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-079",
+    "category": "sports",
+    "question": "Owned by Eton College and located in Buckinghamshire near Windsor, which purpose-built 2,200-metre lake hosted the rowing and canoe sprint events of the 2012 London Olympics?",
+    "answer": "Dorney Lake",
+    "detail": "Also known as Eton Dorney, the flat-water venue witnessed Great Britain top the Olympic rowing medal table with four golds, two silvers, and three bronzes, including Helen Glover and Heather Stanning's landmark women's pair triumph.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-080",
+    "category": "sports",
+    "question": "Croatian brothers Martin and Valent, who share what surname, became the first rowers to win Olympic gold in both sculling (2016 double sculls) and sweep rowing (2020 and 2024 coxless pairs)?",
+    "answer": "Sinković",
+    "detail": "Having also won silver in the quadruple sculls in 2012, the Sinković brothers surged past Great Britain in the final 250 metres of the Paris 2024 coxless pair final to claim their third consecutive Olympic title.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-081",
+    "category": "sports",
+    "question": "Nicknamed 'Il Pirata' for his trademark bandana and earrings, which Italian climber won both the Giro d'Italia and the Tour de France in 1998, the last rider of the 20th century to achieve the double?",
+    "answer": "Marco Pantani",
+    "detail": "Pantani conquered Jan Ullrich in freezing rain over the Col du Galibier to seal his 1998 Tour victory; 26 years elapsed before Tadej Pogačar became the next male cyclist to win both Grand Tours in the same season.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-082",
+    "category": "sports",
+    "question": "In 2024, Tadej Pogačar became only the third male cyclist to win cycling's Triple Crown (Giro d'Italia, Tour de France, and World Road Race Championship in one year), joining Eddy Merckx (1974) and which Irish rider (1987)?",
+    "answer": "Stephen Roche",
+    "detail": "Roche won the 1987 Giro amid fierce intra-team tension with Roberto Visentini, edged Pedro Delgado in the Tour de France, and out-sprinted Moreno Argentin in Villach, Austria, to take the rainbow jersey.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-083",
+    "category": "sports",
+    "question": "What is the narrowest winning margin in Tour de France history, achieved in 1989 when Greg LeMond used aerodynamic tri-bars to overhaul Laurent Fignon on the final-stage time trial into Paris?",
+    "answer": "Eight seconds",
+    "detail": "Starting Stage 21 fifty seconds adrift of Fignon, LeMond blasted the 24.5 km course from Versailles to the Champs-Élysées at 54.5 km/h to beat his French rival by 58 seconds on the day and eight seconds overall.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-084",
+    "category": "sports",
+    "question": "Known in French as the 'Trouée d'Arenberg', a notoriously brutal five-star cobbled forest trench is the defining obstacle of which one-day cycling Monument?",
+    "answer": "Paris–Roubaix",
+    "detail": "Added to the 'Hell of the North' in 1968 on the suggestion of former miner and cyclist Jean Stablinski, the 2.3-kilometre straight cobbled track through Wallers forest routinely shatters pelotons and bike frames.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-085",
+    "category": "sports",
+    "question": "Nicknamed 'La Doyenne' ('The Old Lady') because it was first contested in 1892, which Ardennes race is the oldest of cycling's five Monuments?",
+    "answer": "Liège–Bastogne–Liège",
+    "detail": "Featuring relentless steep climbs like the Côte de La Redoute in Wallonia, Liège–Bastogne–Liège has been won a record five times by Eddy Merckx, with Alejandro Valverde and Moreno Argentin close behind on four.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-086",
+    "category": "sports",
+    "question": "Nicknamed 'Monsieur Paris–Roubaix' for winning that race four times, which Belgian is one of only three male riders—alongside Eddy Merckx and Rik Van Looy—to win all five cycling Monuments?",
+    "answer": "Roger De Vlaeminck",
+    "detail": "De Vlaeminck claimed 11 Monument victories between 1970 and 1979 (four Paris–Roubaix, three Milan–San Remo, two Il Lombardia, one Tour of Flanders, and one Liège–Bastogne–Liège), plus a record six straight Tirreno–Adriatico titles.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "spol-087",
+    "category": "sports",
+    "question": "In July 2024 in Saint-Vulbas, which British sprinter broke Eddy Merckx's long-standing record by winning his 35th career Tour de France stage?",
+    "answer": "Mark Cavendish",
+    "detail": "Having come out of a planned 2023 retirement after crashing out with a broken collarbone, the 'Manx Missile' sprinted past Jasper Philipsen on Stage 5 at age 39 to claim sole possession of the all-time stage-win record.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-088",
+    "category": "sports",
+    "question": "Derived from the red tail lamp hung on the rear carriage of a railway train, what French phrase designates the rider who finishes in last place overall in the Tour de France?",
+    "answer": "Lanterne rouge",
+    "detail": "Finishers have occasionally fought tactical duels to claim the unofficial title because of the lucrative post-Tour criterium invitations it attracts; Belgium's Wim Vansevenant finished lanterne rouge three consecutive times from 2006 to 2008.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-089",
+    "category": "sports",
+    "question": "Nicknamed 'Big Mig' and possessing a reported resting heart rate of 28 beats per minute, which Spanish cyclist became the first rider to win five consecutive Tour de France titles (1991–1995)?",
+    "answer": "Miguel Induráin",
+    "detail": "Dominating through immense time-trial power, Induráin also won back-to-back Giro d'Italia titles in 1992 and 1993 and captured the inaugural Olympic men's individual time trial gold in Atlanta 1996.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-090",
+    "category": "sports",
+    "question": "Nicknamed 'Le Blaireau' ('The Badger'), which aggressive Breton cyclist remains the last Frenchman to win the Tour de France, claiming his fifth title in 1985?",
+    "answer": "Bernard Hinault",
+    "detail": "Hinault won 10 Grand Tours in total—five Tours de France, three Giri d'Italia, and two Vueltas a España—making him the only rider besides Jacques Anquetil, Eddy Merckx, and Alberto Contador to win every Grand Tour at least twice.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-091",
+    "category": "sports",
+    "question": "Which British former World Road Race Champion collapsed and died on the barren upper slopes of Mont Ventoux during Stage 13 of the 1967 Tour de France?",
+    "answer": "Tom Simpson",
+    "detail": "Simpson succumbed to heat exhaustion combined with amphetamines and alcohol near the summit on 13 July 1967, prompting the UCI to institute mandatory anti-doping tests at the Tour the following year. A granite memorial marks the spot.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-092",
+    "category": "sports",
+    "question": "Known in Italy as 'Il Campionissimo' ('Champion of Champions'), which cyclist became the first rider in history to win the Giro d'Italia and Tour de France in the same year, achieving the feat in 1949?",
+    "answer": "Fausto Coppi",
+    "detail": "Coppi repeated the Giro–Tour double in 1952 and engaged in a legendary rivalry with Gino Bartali that divided post-war Italy. He also held the UCI Hour Record for 14 years.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-093",
+    "category": "sports",
+    "question": "Before switching permanently to red ('maillot rojo') in 2010, what colour jersey was worn by the general classification leader of the Vuelta a España from 1999 to 2009?",
+    "answer": "Gold",
+    "detail": "The Vuelta previously used orange, white, and yellow ('amarillo') before adopting the metallic gold 'jersey de oro' for eleven editions between 1999 and 2009 to distinguish itself visually from the Tour de France.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-094",
+    "category": "sports",
+    "question": "At the 2024 Paris Olympics, which Belgian cyclist became the first man in Olympic history to win gold in both the individual time trial and the road race at the same Games?",
+    "answer": "Remco Evenepoel",
+    "detail": "After conquering rain-slicked cobbles in the time trial, Evenepoel overcame a late puncture near the Louvre during the 273 km road race to solo to victory beneath the Eiffel Tower.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-095",
+    "category": "sports",
+    "question": "Originated in Japan in 1948 for pari-mutuel gambling and added to the Olympics in 2000, what track cycling sprint event sees riders draft behind a motorized pacer called a derny before launching a final-lap dash?",
+    "answer": "Keirin",
+    "detail": "In Olympic keirin, six riders follow the derny as it gradually accelerates to 50 km/h before pulling off the track with three laps remaining, triggering a high-speed tactical sprint.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-096",
+    "category": "sports",
+    "question": "Which British track sprinter retired after the 2020 Tokyo Olympics as Great Britain's most decorated male Olympian, with seven gold medals and two silvers?",
+    "answer": "Jason Kenny",
+    "detail": "Kenny sealed his seventh gold with an audacious solo breakaway in the Tokyo keirin final, surpassing Sir Chris Hoy's British record of six Olympic golds. Together with his wife Laura Kenny, the couple hold twelve Olympic gold medals.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-097",
+    "category": "sports",
+    "question": "At the 2002 Salt Lake City Winter Olympics, which Australian short-track speed skater won the Southern Hemisphere's first-ever Winter Olympic gold medal after all four skaters ahead of him crashed on the final corner?",
+    "answer": "Steven Bradbury",
+    "detail": "Bradbury had already survived a quarterfinal disqualification and a semifinal pile-up to reach the 1000m final, where his deliberate strategy of staying clear of the frontrunners paid off so famously that 'doing a Bradbury' entered Australian English.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-098",
+    "category": "sports",
+    "question": "Which Norwegian cross-country skier retired in 2018 as the most decorated Winter Olympian in history, having accumulated 15 Olympic medals (8 gold, 4 silver, 3 bronze)?",
+    "answer": "Marit Bjørgen",
+    "detail": "Bjørgen competed at five Winter Olympics from 2002 to 2018, winning five medals at both Vancouver 2010 and PyeongChang 2018 alongside 18 World Championship gold medals.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-099",
+    "category": "sports",
+    "question": "Nicknamed 'The King of Biathlon', which Norwegian swept all four men's biathlon gold medals at the 2002 Salt Lake City Winter Olympics on his way to 13 career Olympic medals?",
+    "answer": "Ole Einar Bjørndalen",
+    "detail": "Bjørndalen won the sprint, pursuit, individual, and relay in 2002—and even finished fifth in the 30 km freestyle cross-country ski race at the same Games—retiring in 2018 with eight Olympic golds and 95 World Cup individual wins.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-100",
+    "category": "sports",
+    "question": "At the 1980 Lake Placid Winter Olympics, which American speed skater became the only athlete in history to win all five individual speed skating gold medals at a single Games?",
+    "answer": "Eric Heiden",
+    "detail": "Sweeping everything from the explosive 500m sprint to the gruelling 10,000m endurance race in Olympic-record times (plus a world record in the 10,000m), Heiden later became a professional cyclist who raced the 1986 Tour de France and an orthopaedic surgeon.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-101",
+    "category": "sports",
+    "question": "At the 2018 PyeongChang Winter Olympics, which Czech athlete became the first woman to win gold medals in two different sports at the same Winter Games, capturing the Alpine Super-G and snowboarding parallel giant slalom?",
+    "answer": "Ester Ledecká",
+    "detail": "Ranked 43rd in the Super-G and racing on a pair of Mikaela Shiffrin's spare skis, Ledecká stunned defending champion Anna Veith by 0.01 seconds before winning her primary snowboard event a week later.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-102",
+    "category": "sports",
+    "question": "By winning the women's 1500 metres at the 2022 Beijing Winter Olympics, which Dutch speed skater became the first athlete in Olympic history—Summer or Winter—to win individual gold medals at five consecutive Games?",
+    "answer": "Ireen Wüst",
+    "detail": "Wüst claimed individual golds in Turin 2006 (3000m), Vancouver 2010 (1500m), Sochi 2014 (3000m), PyeongChang 2018 (1500m), and Beijing 2022 (1500m), retiring with 13 Olympic medals as the Netherlands' most successful Olympian.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "spol-103",
+    "category": "sports",
+    "question": "Held every January on the terrifying Streif course in Kitzbühel, Austria, what is the name of the Alpine skiing World Cup race widely regarded as the most dangerous and prestigious downhill in the sport?",
+    "answer": "Hahnenkamm",
+    "detail": "Named after the mountain above Kitzbühel, the Streif features an 85% gradient at the Mausefalle jump where skiers launch up to 80 metres down the slope and hit speeds exceeding 140 km/h.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-104",
+    "category": "sports",
+    "question": "Which Swedish Alpine ski racer set an overall World Cup record of 86 victories between 1974 and 1989—a benchmark that stood for 34 years until Mikaela Shiffrin surpassed it in March 2023?",
+    "answer": "Ingemar Stenmark",
+    "detail": "Remarkably, Stenmark accumulated all 86 wins exclusively in the technical disciplines of slalom (40) and giant slalom (46), never winning a speed race, and captured both technical golds at the 1980 Lake Placid Olympics.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-105",
+    "category": "sports",
+    "question": "Nicknamed 'La Bomba', which flamboyant Italian Alpine skier won back-to-back Olympic giant slalom gold medals in 1988 and 1992 alongside slalom gold in Calgary?",
+    "answer": "Alberto Tomba",
+    "detail": "Tomba was the first Alpine skier to successfully defend an Olympic title, finishing his career with five Olympic medals and 50 World Cup race victories across slalom and giant slalom.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-106",
+    "category": "sports",
+    "question": "At the 1994 Lillehammer Winter Olympics, which 16-year-old Ukrainian figure skater edged American Nancy Kerrigan on a 5–4 judges' split to win independent Ukraine's first-ever Olympic gold medal?",
+    "answer": "Oksana Baiul",
+    "detail": "Having collided with Germany's Tanja Szewczenko in practice and skated the free programme with stitches in her shin, Baiul won by a tenth of a point on artistic impression after the ceremony was delayed while organizers searched for a recording of the Ukrainian anthem.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-107",
+    "category": "sports",
+    "question": "In figure skating, which of the six standard recognized jumps is the only one that takes off from a forward edge, adding an extra half-revolution in the air?",
+    "answer": "Axel",
+    "detail": "Named after Norwegian skater Axel Paulsen, who first performed it in 1882 wearing speed skates, the jump requires 3.5 rotations for a triple and 4.5 for a quadruple—first landed in competition by Ilia Malinin in 2022.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-108",
+    "category": "sports",
+    "question": "At the 1988 Calgary Winter Olympics, which Finnish ski jumper swept all three ski jumping gold medals—normal hill, large hill, and the inaugural team event?",
+    "answer": "Matti Nykänen",
+    "detail": "Nykänen won the individual large hill in Calgary by an astonishing 17 points and retired with four Olympic golds, one silver, and four Four Hills Tournament wins before a turbulent post-athletic life as a pop singer.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "spol-109",
+    "category": "sports",
+    "question": "Which uninhabited Scottish island in the Firth of Clyde is the primary quarry for the rare, water-resistant blue hone granite used to manufacture Olympic curling stones?",
+    "answer": "Ailsa Craig",
+    "detail": "Kays of Scotland holds exclusive rights to harvest Ailsa Craig granite—composed of ultra-dense Blue Hone for the running band and Common Green for the stone body—which resists cracking under sub-zero impacts.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "spol-110",
+    "category": "sports",
+    "question": "Which German luger became the first woman to win three consecutive Olympic singles luge gold medals (2014, 2018, and 2022), retiring with six Olympic golds and one bronze?",
+    "answer": "Natalie Geisenberger",
+    "detail": "Geisenberger paired each of her three singles titles with a team relay gold alongside Tobias Wendl and Tobias Arlt, returning to dominate Beijing 2022 less than two years after giving birth to her son.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  }
+]

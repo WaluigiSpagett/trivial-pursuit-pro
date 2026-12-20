@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer gold ring -->
+    <path
+        android:fillColor="#D6B262"
+        android:pathData="M54,20 A34,34 0 1,1 53.99,20 Z" />
+    <!-- Dark inner rim -->
+    <path
+        android:fillColor="#0B1615"
+        android:pathData="M54,23.5 A30.5,30.5 0 1,1 53.99,23.5 Z" />
+    <!-- 6 Classic Trivial Pursuit Wedges (radius 27 around center 54,54) -->
+    <!-- Blue: Geography (-90 to -30 deg) -->
+    <path
+        android:fillColor="#1D63DC"
+        android:pathData="M54,54 L54,27 A27,27 0 0,1 77.38,40.5 Z" />
+    <!-- Pink: TV & Movies (-30 to 30 deg) -->
+    <path
+        android:fillColor="#D63585"
+        android:pathData="M54,54 L77.38,40.5 A27,27 0 0,1 77.38,67.5 Z" />
+    <!-- Yellow: History (30 to 90 deg) -->
+    <path
+        android:fillColor="#D99B08"
+        android:pathData="M54,54 L77.38,67.5 A27,27 0 0,1 54,81 Z" />
+    <!-- Brown: Art & Lit (90 to 150 deg) -->
+    <path
+        android:fillColor="#8D4B22"
+        android:pathData="M54,54 L54,81 A27,27 0 0,1 30.62,67.5 Z" />
+    <!-- Green: Science & Nature (150 to 210 deg) -->
+    <path
+        android:fillColor="#178241"
+        android:pathData="M54,54 L30.62,67.5 A27,27 0 0,1 30.62,40.5 Z" />
+    <!-- Orange: Sports & Leisure (210 to 270 deg) -->
+    <path
+        android:fillColor="#E05A14"
+        android:pathData="M54,54 L30.62,40.5 A27,27 0 0,1 54,27 Z" />
+    <!-- Center hub -->
+    <path
+        android:fillColor="#D6B262"
+        android:pathData="M54,43 A11,11 0 1,1 53.99,43 Z" />
+    <path
+        android:fillColor="#0B1615"
+        android:pathData="M54,45.5 A8.5,8.5 0 1,1 53.99,45.5 Z" />
+</vector>

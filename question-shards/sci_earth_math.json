@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "scem-001",
+    "category": "science",
+    "question": "What boundary between Earth's crust and mantle is named after the Croatian seismologist who identified it in 1909 from sudden jumps in seismic wave velocity?",
+    "answer": "Mohorovičić discontinuity",
+    "detail": "Commonly shortened to the Moho, it was deduced by Andrija Mohorovičić after analysing seismograms from the 1909 Pokupsko earthquake near Zagreb. It lies roughly 5 to 10 kilometres beneath ocean floors and 30 to 50 kilometres beneath continents.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-002",
+    "category": "science",
+    "question": "Which blue aluminosilicate mineral is famous for its extreme hardness anisotropy, scoring roughly 4.5 to 5 parallel to its long crystal axis and 6.5 to 7 perpendicular to it?",
+    "answer": "Kyanite",
+    "detail": "Sharing the chemical formula Al2SiO5 with its polymorphs andalusite and sillimanite, kyanite forms in high-pressure metamorphic rocks. Its name derives from the Greek 'kyanos', meaning deep blue.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-003",
+    "category": "science",
+    "question": "Named after a Japanese and an American seismologist, what dipping planar zone of earthquake foci traces a subducting oceanic slab down to depths of roughly 700 kilometres?",
+    "answer": "Wadati–Benioff zone",
+    "detail": "Kiyoo Wadati first documented deep-focus earthquakes beneath Japan in the 1920s, and Hugo Benioff independently mapped the inclined seismic planes in 1949. These zones provided decisive early evidence for plate tectonics.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-004",
+    "category": "science",
+    "question": "Named after a South African river, what ultramafic volcanic rock erupted almost exclusively during the Archaean Eon because it required mantle temperatures exceeding 1,600 °C?",
+    "answer": "Komatiite",
+    "detail": "Described in 1969 by brothers Morris and Richard Viljoen along the Komati River, komatiites are extraordinarily rich in magnesium and feature distinctive bladed olivine crystals known as spinifex texture.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-005",
+    "category": "science",
+    "question": "Borrowed from Javanese, what volcanological term denotes a fast-moving, destructive mudflow of volcanic ash, debris, and water like the one that buried Armero, Colombia, in 1985?",
+    "answer": "Lahar",
+    "detail": "Lahars can travel at highway speeds down river valleys and solidify almost like concrete once they stop. The 1985 Nevado del Ruiz eruption melted summit glaciers to trigger lahars that killed over 20,000 people.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-006",
+    "category": "science",
+    "question": "What gossamer strands of golden volcanic glass, spun when winds stretch molten basalt droplets from lava fountains, are named after the Hawaiian goddess of volcanoes?",
+    "answer": "Pele's hair",
+    "detail": "Individual fibres of Pele's hair are often less than half a millimetre thick yet can stretch up to two metres long. Closely related tear-shaped droplets of quenched volcanic glass are called Pele's tears.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-007",
+    "category": "science",
+    "question": "Proposed as Earth's eighth continent in a landmark 2017 Geological Society of America paper led by Nick Mortimer, what 94%-submerged landmass includes New Zealand and New Caledonia?",
+    "answer": "Zealandia",
+    "detail": "Also known in Māori as Te Riu-a-Māui, Zealandia spans roughly 4.9 million square kilometres after splitting away from Gondwana around 80 million years ago. In 2023 geologists completed mapping the entire submerged continent.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-008",
+    "category": "science",
+    "question": "Located in South Africa's Free State, what 2-billion-year-old structure is the largest verified meteorite impact crater on Earth?",
+    "answer": "Vredefort crater",
+    "detail": "Originally estimated at 250 to 300 kilometres across, the Vredefort impact structure has largely eroded away to leave its central uplift, the Vredefort Dome, which became a UNESCO World Heritage site in 2005.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-009",
+    "category": "science",
+    "question": "Reaching a true vertical depth of 12,262 metres in 1989 near Russia's border with Norway, what Soviet scientific drilling project remains the deepest artificial point on Earth?",
+    "answer": "Kola Superdeep Borehole",
+    "detail": "Drilling stopped when rock temperatures reached 180 °C—nearly double the expected 100 °C—causing the rock to behave more like plastic. Although later oil wells were longer along deviated paths, none have beaten its vertical depth.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-010",
+    "category": "science",
+    "question": "Bearing the chemical formula HgS, what bright scarlet mineral has historically served as the primary ore of mercury and the natural source of vermilion pigment?",
+    "answer": "Cinnabar",
+    "detail": "Almadén in Spain holds the world's largest cinnabar deposits and was mined continuously for over two millennia. Heating cinnabar in air oxidises the sulphur to sulphur dioxide and releases elemental mercury vapour.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-011",
+    "category": "science",
+    "question": "Which Danish seismologist deduced in 1936 from seismic P-wave shadow-zone data that Earth has a solid inner core inside its liquid outer core?",
+    "answer": "Inge Lehmann",
+    "detail": "Lehmann published her breakthrough in a famously terse paper titled simply 'P′' after studying seismic waves from the 1929 Murchison earthquake in New Zealand. She lived to the age of 104.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-012",
+    "category": "science",
+    "question": "What geological term describes a slice of oceanic crust and upper mantle thrust onto continental crust during tectonic collision, famously exposed in Oman and Cyprus?",
+    "answer": "Ophiolite",
+    "detail": "Named from the Greek for 'snake stone' after the greenish, scaly appearance of serpentine rocks, ophiolites give geologists rare dry-land access to complete cross-sections of oceanic lithosphere.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-013",
+    "category": "science",
+    "question": "Named in 1990 from a Russian word meaning 'homeland', what Mesoproterozoic supercontinent assembled roughly 1.1 billion years ago and began breaking apart around 750 million years ago?",
+    "answer": "Rodinia",
+    "detail": "Mark and Dianna McMenamin coined the name from 'rodina' (homeland) and 'rodit' (to give birth) because it was the parent of all subsequent continents. Its breakup is often linked to the global Cryogenian glaciations.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-014",
+    "category": "science",
+    "question": "Providing major geological evidence for Earth's Great Oxidation Event, what three-word name designates Precambrian sedimentary rocks made of alternating layers of iron oxides and chert?",
+    "answer": "Banded iron formations",
+    "detail": "Deposited predominantly between 2.4 and 1.8 billion years ago when photosynthetic cyanobacteria oxygenated iron-rich oceans, these formations supply the majority of the world's mined iron ore today.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-015",
+    "category": "science",
+    "question": "Rising in northern Tanzania's Gregory Rift, what is the only active volcano on Earth known to erupt natrocarbonatite lava, which emerges black and rapidly turns white?",
+    "answer": "Ol Doinyo Lengai",
+    "detail": "Meaning 'Mountain of God' in Maasai, its sodium- and potassium-carbonate lava erupts at an unusually cool 500 to 600 °C and flows almost as fluidly as water before reacting with atmospheric moisture to turn chalky white.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-016",
+    "category": "science",
+    "question": "Coined by American geologist Clarence Dutton in 1889, what term describes the gravitational equilibrium between Earth's lithosphere and asthenosphere that drives post-glacial rebound?",
+    "answer": "Isostasy",
+    "detail": "Like wooden blocks floating at different heights in water depending on thickness and density, continental crust sits higher than denser oceanic crust and slowly rises when massive ice sheets melt away.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-017",
+    "category": "science",
+    "question": "Which sulphur-bearing feldspathoid mineral gives lapis lazuli its intense deep blue hue and was historically refined into natural ultramarine pigment?",
+    "answer": "Lazurite",
+    "detail": "Lapis lazuli is a metamorphic rock rather than a single mineral, composed primarily of lazurite alongside white calcite and flecks of golden pyrite. Its finest deposits have been mined in Afghanistan's Badakhshan region for millennia.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-018",
+    "category": "science",
+    "question": "Meaning 'glowing cloud' in French, what two-word volcanological term was coined by Alfred Lacroix after the 1902 eruption of Mount Pelée to describe a dense, incandescent pyroclastic flow?",
+    "answer": "Nuée ardente",
+    "detail": "On 8 May 1902 a nuée ardente swept down Mount Pelée in Martinique and destroyed the city of Saint-Pierre within minutes, killing roughly 30,000 residents and leaving only a handful of survivors.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-019",
+    "category": "science",
+    "question": "Exposed along a river in Canada's Northwest Territories and first dated in 1989, what metamorphic formation at roughly 4.03 billion years old contains Earth's oldest known intact bedrock?",
+    "answer": "Acasta Gneiss",
+    "detail": "Although individual detrital zircon crystals from Western Australia's Jack Hills are older at 4.4 billion years, the Acasta Gneiss Complex preserves the oldest surviving intact crustal rock unit from the Hadean–Archaean transition.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scem-020",
+    "category": "science",
+    "question": "Born from a submarine eruption off Iceland's southern coast in November 1963, what volcanic island became a strictly protected natural laboratory for studying ecological colonisation?",
+    "answer": "Surtsey",
+    "detail": "Named after Surtr, the fire giant of Norse mythology, the island reached a peak area of 2.7 square kilometres in 1967 before wave erosion shrank it by more than half. Only authorised scientists are permitted ashore.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-021",
+    "category": "science",
+    "question": "Named after a Serbian geophysicist, what collective term describes the long-term variations in Earth's orbital eccentricity, axial tilt, and precession that pace ice ages?",
+    "answer": "Milankovitch cycles",
+    "detail": "Milutin Milanković calculated how these three astronomical cycles—operating on periods of roughly 100,000, 41,000, and 26,000 years—alter high-latitude summer insolation enough to trigger the advance or retreat of ice sheets.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-022",
+    "category": "science",
+    "question": "Explaining Fridtjof Nansen's observation that Arctic sea ice drifted at an angle to the wind, what oceanographic phenomenon causes net wind-driven water flow to move 90° to the right of the wind in the Northern Hemisphere?",
+    "answer": "Ekman transport",
+    "detail": "Derived mathematically in 1905 by Swedish oceanographer Vagn Walfrid Ekman, the balance between wind stress, friction, and the Coriolis effect creates the Ekman spiral, driving coastal upwelling and ocean gyres.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-023",
+    "category": "science",
+    "question": "Coined in 1888 by Gustavus Hinrichs from the Spanish word for 'straight', what meteorological term designates a widespread, long-lived straight-line windstorm produced by fast-moving thunderstorms?",
+    "answer": "Derecho",
+    "detail": "Hinrichs chose the name to contrast straight-line wind damage with the rotating winds of a tornado (from Spanish 'tornar', to turn). To qualify, a wind damage swath must extend at least 400 kilometres.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-024",
+    "category": "science",
+    "question": "Also known as planetary waves, what giant meanders in the jet stream and oceans arise from the conservation of potential vorticity on a rotating planet and are named after a Swedish-American meteorologist?",
+    "answer": "Rossby waves",
+    "detail": "Identified by Carl-Gustaf Rossby in 1939, atmospheric Rossby waves steer high- and low-pressure weather systems across mid-latitudes and can stall to produce prolonged heatwaves or cold snaps.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-025",
+    "category": "science",
+    "question": "Named after an Arctic-alpine wildflower whose pollen spiked in European sediments, what abrupt cold period returned the Northern Hemisphere to near-glacial conditions roughly 12,900 to 11,700 years ago?",
+    "answer": "Younger Dryas",
+    "detail": "Named for the mountain avens (Dryas octopetala), the cooling likely resulted from a massive pulse of glacial meltwater disrupting Atlantic thermohaline circulation, ending in just a few decades to usher in the Holocene.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-026",
+    "category": "science",
+    "question": "Analogous to a thermocline for temperature, what oceanographic term denotes a sharp vertical layer in a water column where salinity changes rapidly with depth?",
+    "answer": "Halocline",
+    "detail": "Haloclines are especially pronounced in polar oceans, estuaries, and flooded limestone cenotes where fresh water floats directly atop denser saltwater, sharply limiting vertical mixing.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-027",
+    "category": "science",
+    "question": "Initiated in March 1958 at Hawaii's Mauna Loa Observatory, what famous graph plots both the steady rise and seasonal sawtooth oscillation of atmospheric carbon dioxide?",
+    "answer": "Keeling Curve",
+    "detail": "Charles David Keeling's continuous measurements began at around 315 parts per million in 1958 and passed 420 ppm in the 2020s, with the annual zigzag reflecting Northern Hemisphere plant growth and decay.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-028",
+    "category": "science",
+    "question": "Equal to one million cubic metres per second, what non-SI unit named after a Norwegian pioneer of oceanography measures the volumetric flow rate of ocean currents?",
+    "answer": "Sverdrup",
+    "detail": "Named after Harald Sverdrup, the unit is roughly equivalent to the combined discharge of all the world's rivers. By comparison, the Gulf Stream peaks at over 100 sverdrups as it leaves Cape Hatteras.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-029",
+    "category": "science",
+    "question": "Forming near 80 kilometres altitude in the polar mesosphere, what highest clouds in Earth's atmosphere shine electric blue during deep summer twilight?",
+    "answer": "Noctilucent clouds",
+    "detail": "First documented in 1885 two years after the Krakatoa eruption, noctilucent ('night-shining') clouds consist of microscopic ice crystals nucleated around meteoric dust at temperatures below −120 °C.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-030",
+    "category": "science",
+    "question": "Meaning 'black tide' in Japanese for its deep cobalt waters, what warm western boundary current of the North Pacific is the counterpart to the Atlantic's Gulf Stream?",
+    "answer": "Kuroshio Current",
+    "detail": "Flowing northward past Taiwan and Japan's eastern coast before turning east as the North Pacific Current, the Kuroshio transports immense heat poleward and sustains Japan's mild coastal winters and coral reefs.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-031",
+    "category": "science",
+    "question": "Derived from the Greek for 'going down', what meteorological term describes a dense, gravity-driven wind that accelerates downslope from high plateaus or ice sheets, as along Antarctica's coast?",
+    "answer": "Katabatic wind",
+    "detail": "Radiative cooling chills air over elevated terrain until it becomes denser than air at the same level further out, sending it cascading downhill—sometimes exceeding hurricane force at Antarctica's Commonwealth Bay.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-032",
+    "category": "science",
+    "question": "Named after the Greek underworld, what deepest oceanic zone comprises deep-sea trenches lying more than 6,000 metres below the surface?",
+    "answer": "Hadal zone",
+    "detail": "Proposed by Danish oceanographer Anton Bruun in 1956, the hadal zone accounts for less than 0.2% of the ocean floor area yet contains the deepest 45% of the ocean's vertical depth range, down to nearly 11,000 metres.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-033",
+    "category": "science",
+    "question": "Discovered in 1971 by two NCAR scientists, what eastward-propagating pulse of tropical cloudiness and rainfall circles the globe every 30 to 60 days and strongly modulates monsoons?",
+    "answer": "Madden–Julian Oscillation",
+    "detail": "Roland Madden and Paul Julian identified the oscillation while analysing tropical wind and pressure records from Canton Island. Unlike El Niño, which is largely stationary, the MJO travels continuously eastward across the Indian and Pacific oceans.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-034",
+    "category": "science",
+    "question": "Taking its name from the Latin for 'twig' or 'rod', what meteorological term describes wispy streaks of rain or snow falling from a cloud that evaporate or sublimate before reaching the ground?",
+    "answer": "Virga",
+    "detail": "Common over deserts and arid plains, virga can still pose serious aviation hazards because evaporative cooling chills descending air pockets, triggering sudden microbursts of violent downdrafts.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-035",
+    "category": "science",
+    "question": "Calculated in 1992 by survey engineer Hrvoje Lukatela in the South Pacific, what oceanic pole of inaccessibility lies roughly 2,688 kilometres from the nearest land?",
+    "answer": "Point Nemo",
+    "detail": "Named after Jules Verne's submarine captain, Point Nemo is equidistant from Ducie Island, Motu Nui off Easter Island, and Antarctica's Maher Island. Space agencies routinely de-orbit defunct spacecraft into the surrounding South Pacific.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-036",
+    "category": "science",
+    "question": "Nicknamed an 'icicle of death', what downward-growing hollow tube of sea ice forms beneath polar pack ice when supercooled, hypersaline brine sinks and freezes surrounding seawater?",
+    "answer": "Brinicle",
+    "detail": "First described in the 1960s and famously captured on time-lapse film in 2011 for the BBC's Frozen Planet, a brinicle can reach the seabed and encase slow-moving starfish and sea urchins in lethal sheets of ice.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-037",
+    "category": "science",
+    "question": "Which English Quaker chemist and amateur meteorologist presented a pioneering 1802 essay classifying clouds into cirrus, cumulus, and stratus?",
+    "answer": "Luke Howard",
+    "detail": "Howard delivered 'On the Modifications of Clouds' to London's Askesian Society, creating the Latin nomenclature still used worldwide. His work deeply inspired Romantic poet Johann Wolfgang von Goethe and painter John Constable.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-038",
+    "category": "science",
+    "question": "Launched in 2000 and named after a mythological Greek ship, what global ocean-observing programme operates roughly 4,000 autonomous profiling floats measuring temperature and salinity down to 2,000 metres?",
+    "answer": "Argo",
+    "detail": "Named to pair with the Jason satellite altimetry mission, Argo floats drift at 1,000 metres depth, dive to 2,000 metres every ten days, and surface to transmit real-time ocean heat profiles via satellite.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scem-039",
+    "category": "science",
+    "question": "Discovered by Charles Doolittle Walcott in 1909 in British Columbia's Yoho National Park, what Middle Cambrian fossil bed is famed for preserving soft-bodied animals such as Hallucigenia and Opabinia?",
+    "answer": "Burgess Shale",
+    "detail": "Dating to about 508 million years ago, the Burgess Shale captured an extraordinary snapshot of Cambrian Explosion marine diversity in fine mudstones, later popularised by Stephen Jay Gould's 1989 book Wonderful Life.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-040",
+    "category": "science",
+    "question": "Unearthed on Ellesmere Island in 2004 by Neil Shubin's team, what 375-million-year-old lobe-finned fish with wrist-like fins and a mobile neck bridges the transition from fish to land vertebrates?",
+    "answer": "Tiktaalik",
+    "detail": "Its name means 'large freshwater fish' in Inuktitut, chosen by elders in Nunavut. Possessing both fish gills and scales alongside a flat crocodile-like skull and weight-bearing fin bones, Tiktaalik was predicted before it was found.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-041",
+    "category": "science",
+    "question": "Which English obstetrician and fossil hunter formally described and named Iguanodon in 1825, making it only the second dinosaur genus ever named?",
+    "answer": "Gideon Mantell",
+    "detail": "Working from fossil teeth found in Sussex's Tilgate Forest—traditionally credited to his wife Mary Ann—Mantell noticed their resemblance to modern iguana teeth, though he famously mistook the dinosaur's thumb spike for a nose horn.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-042",
+    "category": "science",
+    "question": "Adopted from German mining terminology meaning 'storage place', what palaeontological term designates a fossil deposit prized for extraordinary preservation, often including soft tissues?",
+    "answer": "Lagerstätte",
+    "detail": "Palaeontologists distinguish concentration Lagerstätten, packed with dense bone beds, from conservation Lagerstätten such as Solnhofen or Messel, where anoxic conditions preserved feathers, skin, and stomach contents.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-043",
+    "category": "science",
+    "question": "Named after hills in South Australia and ratified by the IUGS in 2004 as the first new geological period in over a century, what final period of the Proterozoic precedes the Cambrian?",
+    "answer": "Ediacaran",
+    "detail": "Spanning roughly 635 to 539 million years ago, the Ediacaran Period hosted Earth's earliest widespread complex multicellular organisms, including enigmatic quilted fossils such as Dickinsonia and Charnia.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-044",
+    "category": "science",
+    "question": "Described in 1996 from China's Liaoning Province, what small compsognathid became the first non-avian dinosaur discovered with direct fossil evidence of feather-like filaments?",
+    "answer": "Sinosauropteryx",
+    "detail": "Later melanosome analysis of its preserved bristle-like protofeathers in 2010 revealed it sported ginger-orange plumage with a striped tail and a raccoon-like dark facial mask.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scem-045",
+    "category": "science",
+    "question": "Which South African museum curator discovered the first known living coelacanth in a trawler's catch in December 1938, leading J. L. B. Smith to name the genus Latimeria in her honour?",
+    "answer": "Marjorie Courtenay-Latimer",
+    "detail": "Spotting an unfamiliar iridescent blue, limb-finned fish on a fishing dock in East London, she sketched and preserved it before contacting ichthyologist J. L. B. Smith, who recognised an order thought extinct for 66 million years.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-046",
+    "category": "science",
+    "question": "Known for over a century solely from microscopic tooth-like phosphatic fossils used to date Palaeozoic rocks, what extinct eel-like jawless chordates were finally seen as complete animals in Scotland in 1983?",
+    "answer": "Conodonts",
+    "detail": "Soft-tissue fossils from the Lower Carboniferous Granton Shrimp Bed near Edinburgh revealed that conodonts were small, big-eyed, finned early vertebrates whose tooth-like elements formed an intricate feeding apparatus.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-047",
+    "category": "science",
+    "question": "Built by mats of photosynthetic cyanobacteria trapping layers of sediment, what dome-shaped structures date back roughly 3.5 billion years and still grow alive in Western Australia's Shark Bay?",
+    "answer": "Stromatolites",
+    "detail": "Meaning 'layered rock' in Greek, stromatolites are among the oldest macroscopic traces of life on Earth and persist today mainly in hypersaline lagoons where grazing marine snails cannot survive.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-048",
+    "category": "science",
+    "question": "Armed with self-sharpening bony jaw plates instead of true teeth, what heavily armoured Late Devonian apex predator is the most famous genus of arthrodire placoderm fish?",
+    "answer": "Dunkleosteus",
+    "detail": "Named in 1956 after Cleveland Museum of Natural History curator David Dunkle, Dunkleosteus possessed one of the most powerful bite forces of any fish, able to snap open its jaws rapidly to create suction.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-049",
+    "category": "science",
+    "question": "Discovered in Texas's Big Bend National Park in 1971 and named after a Mesoamerican feathered serpent deity, what Late Cretaceous pterosaur had a wingspan of 10 to 11 metres?",
+    "answer": "Quetzalcoatlus",
+    "detail": "Belonging to the azhdarchid family, Quetzalcoatlus stood as tall as a giraffe on the ground, likely stalking prey on all fours before launching into the air with a powerful quadrupedal vault.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-050",
+    "category": "science",
+    "question": "Accounting for up to 95% of land vertebrate fossils in some Early Triassic beds, what stout, tusked dicynodont therapsid is the classic 'disaster taxon' that thrived after the Permian–Triassic extinction?",
+    "answer": "Lystrosaurus",
+    "detail": "Because its fossils occur across Antarctica, India, and South Africa, Lystrosaurus also served as key palaeontological evidence supporting Alfred Wegener's theory of continental drift.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-051",
+    "category": "science",
+    "question": "Coined in 1829 by English geologist William Buckland from Greek roots meaning 'dung' and 'stone', what term denotes fossilised faeces?",
+    "answer": "Coprolite",
+    "detail": "Buckland recognised that odd spiral 'bezoar stones' found by Mary Anning at Lyme Regis were actually ichthyosaur droppings; he famously had a tabletop inlaid with polished specimens to show dinner guests.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-052",
+    "category": "science",
+    "question": "Named 'abnormal shrimp' because its segmented frontal appendages were first mistaken for crustaceans, what Cambrian apex predator hunted with stalked compound eyes and a circular mouth?",
+    "answer": "Anomalocaris",
+    "detail": "For decades its parts were assigned to three separate phyla—a shrimp's tail, a jellyfish's bell, and a sponge—until Harry Whittington and Derek Briggs pieced together complete specimens in 1985.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-053",
+    "category": "science",
+    "question": "Endemic to the Namib Desert of Namibia and Angola, what slow-growing gymnosperm can live over a millennium while producing only two continuously elongating strap-like leaves?",
+    "answer": "Welwitschia",
+    "detail": "Named after Austrian botanist Friedrich Welwitsch, who discovered it in 1859, Welwitschia mirabilis absorbs coastal fog through its tattered leaves and is featured on Namibia's national coat of arms.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-054",
+    "category": "science",
+    "question": "What genus of honey fungi includes Oregon's 'Humongous Fungus', a single clonal organism spanning nearly 10 square kilometres beneath Malheur National Forest?",
+    "answer": "Armillaria",
+    "detail": "Identified in 2000 as a single genetic individual of Armillaria ostoyae estimated to be over 2,400 years old, the subterranean mycelial network kills conifers using black root-like cords called rhizomorphs.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-055",
+    "category": "science",
+    "question": "Discovered in 1994 by bushwalker David Noble in a remote sandstone gorge in New South Wales, what critically endangered conifer was previously known only from fossils?",
+    "answer": "Wollemi pine",
+    "detail": "Despite its common name, Wollemia nobilis is not a true pine but a member of the ancient Araucariaceae family; fewer than 100 mature trees survive in the wild, though global propagation has safeguarded the species.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-056",
+    "category": "science",
+    "question": "Coined by German botanist Albert Bernhard Frank in 1885, what term describes the mutually beneficial symbiosis between a fungus and the roots of a vascular plant?",
+    "answer": "Mycorrhiza",
+    "detail": "Present in roughly 90% of land plant species, mycorrhizal fungi trade soil phosphorus, nitrogen, and water for plant-synthesised sugars and form underground networks linking neighbouring forest trees.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-057",
+    "category": "science",
+    "question": "Including the famous 'zombie-ant fungus' that compels carpenter ants to clamp onto leaves before sprouting from their heads, what is the scientific genus of these mind-altering fungi?",
+    "answer": "Ophiocordyceps",
+    "detail": "Split from the broader Cordyceps genus in 2007, Ophiocordyceps unilateralis invades an ant's muscle fibres rather than its brain, chemically hijacking its motor system to position the host at an ideal height for spore dispersal.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scem-058",
+    "category": "science",
+    "question": "First named from Pliocene fossils in 1941 before living specimens were discovered in central China later that decade, what genus of deciduous conifer is commonly known as the dawn redwood?",
+    "answer": "Metasequoia",
+    "detail": "Japanese palaeobotanist Shigeru Miki coined Metasequoia for fossilised foliage in 1941, unaware that small groves of Metasequoia glyptostroboides were still thriving in Sichuan and Hubei provinces.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-059",
+    "category": "science",
+    "question": "Abbreviated CAM and used by cacti, agaves, and pineapples, what water-conserving photosynthetic pathway opens stomata at night to fix carbon dioxide and is named after the stonecrop family?",
+    "answer": "Crassulacean acid metabolism",
+    "detail": "By taking in CO2 during cool desert nights and storing it as malic acid inside vacuoles until daylight photosynthesis, CAM plants lose far less water to transpiration than conventional C3 plants.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-060",
+    "category": "science",
+    "question": "Covering roughly 43 hectares in Utah's Fishlake National Forest, what Latin-derived nickname meaning 'I spread' is given to the massive clonal colony of quaking aspens sharing one root system?",
+    "answer": "Pando",
+    "detail": "Named in 1992 by University of Colorado researchers, Pando comprises around 47,000 genetically identical male stems weighing an estimated 6,000 metric tonnes, making it one of Earth's heaviest known organisms.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-061",
+    "category": "science",
+    "question": "Responsible for most fatal mushroom poisonings by irreversibly inhibiting RNA polymerase II, what bicyclic peptide is the principal lethal toxin in the death cap (Amanita phalloides)?",
+    "answer": "Alpha-amanitin",
+    "detail": "Heat-stable and unaffected by cooking or drying, alpha-amanitin causes deceptive gastrointestinal recovery before triggering catastrophic liver and kidney failure several days after ingestion.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-062",
+    "category": "science",
+    "question": "Named after a 19th-century German botanist, what waterproof band of suberin in plant root endodermis cells forces water and minerals to pass through living cell membranes rather than between cell walls?",
+    "answer": "Casparian strip",
+    "detail": "Described by Robert Caspary in 1865, this waxy gasket acts as a selective checkpoint preventing toxins and unwanted ions from slipping passively into the root's central xylem vessels.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-063",
+    "category": "science",
+    "question": "What genus of parasitic fungi infects rye and other cereal grasses, producing dark, alkaloid-laden sclerotia known as ergots linked to historical outbreaks of St Anthony's fire?",
+    "answer": "Claviceps",
+    "detail": "Claviceps purpurea contains ergotamine and lysergic acid precursors that cause severe vasoconstriction and hallucinations; Albert Hofmann derived LSD in 1938 while researching ergot alkaloids at Sandoz.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-064",
+    "category": "science",
+    "question": "What common name is given to rootless carnivorous plants of the genus Utricularia, which suck in tiny aquatic prey in under a millisecond using vacuum-powered underwater traps?",
+    "answer": "Bladderworts",
+    "detail": "By actively pumping water out of tiny spherical sacs to create negative pressure, bladderworts trigger trapdoors when prey brush sensory hairs, ranking them among the fastest-moving organisms in the plant kingdom.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-065",
+    "category": "science",
+    "question": "Which famous English children's author wrote a pioneering 1897 mycological paper on fungal spore germination that had to be read on her behalf at the Linnean Society of London because women were barred from attending?",
+    "answer": "Beatrix Potter",
+    "detail": "Before publishing The Tale of Peter Rabbit in 1902, Potter painted hundreds of scientifically exact watercolour studies of British fungi; the Linnean Society issued a formal posthumous apology to her in 1997.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-066",
+    "category": "science",
+    "question": "From Greek words for 'leaf' and 'arrangement', what botanical term describes the geometric arrangement of leaves, scales, or florets around a stem, often exhibiting Fibonacci spirals?",
+    "answer": "Phyllotaxis",
+    "detail": "Adjacent primordia frequently diverge by the golden angle of about 137.5°, minimising shading and maximising packing efficiency in sunflower heads, pinecones, and pineapples.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-067",
+    "category": "science",
+    "question": "Cut down on Nevada's Wheeler Peak in 1964 by a graduate student before its ring count of at least 4,862 years was discovered, what mythological name was given to that felled bristlecone pine?",
+    "answer": "Prometheus",
+    "detail": "Donald Currey had permission from the US Forest Service to sample the tree after his increment borer jammed; the accidental loss of Earth's oldest known non-clonal tree helped spur creation of Great Basin National Park.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-068",
+    "category": "science",
+    "question": "First identified in 1998 and driven by the aquatic fungus Batrachochytrium dendrobatidis, what infectious skin disease has caused declines in over 500 amphibian species worldwide?",
+    "answer": "Chytridiomycosis",
+    "detail": "The fungus disrupts electrolyte transport across amphibians' permeable skin, leading to cardiac arrest. Scientists consider it the deadliest wildlife pathogen ever recorded in terms of biodiversity loss.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-069",
+    "category": "science",
+    "question": "Which reclusive Russian mathematician proved the Poincaré conjecture in 2002–2003 using Ricci flow with surgery and subsequently declined both the Fields Medal and a $1 million Millennium Prize?",
+    "answer": "Grigori Perelman",
+    "detail": "Posting his proof in three brief papers on arXiv rather than a peer-reviewed journal, Perelman also proved Thurston's broader geometrisation conjecture before withdrawing from professional mathematics altogether.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-070",
+    "category": "science",
+    "question": "In 2014, which Iranian mathematician became the first woman awarded the Fields Medal, honoured for her work on the dynamics and geometry of Riemann surfaces?",
+    "answer": "Maryam Mirzakhani",
+    "detail": "A Stanford professor who had previously won two gold medals at the International Mathematical Olympiad, Mirzakhani died of breast cancer in 2017 at age 40; her birthday, 12 May, is celebrated as International Women in Mathematics Day.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-071",
+    "category": "science",
+    "question": "Formerly called the Taniyama–Shimura conjecture, what landmark theorem links elliptic curves over the rational numbers to modular forms and unlocked Andrew Wiles's proof of Fermat's Last Theorem?",
+    "answer": "Modularity theorem",
+    "detail": "Wiles, assisted by Richard Taylor, proved the semistable case in 1994—enough to settle Fermat's Last Theorem—while Christophe Breuil, Brian Conrad, Fred Diamond, and Taylor completed the general proof by 2001.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scem-072",
+    "category": "science",
+    "question": "Approximately equal to 0.57721 and defined as the limiting difference between the harmonic series and the natural logarithm, what mathematical constant γ is still not known to be rational or irrational?",
+    "answer": "Euler–Mascheroni constant",
+    "detail": "Introduced by Leonhard Euler in 1734 and denoted γ by Lorenzo Mascheroni in 1790, it appears throughout analytic number theory and the gamma function; if rational, its denominator must exceed 10^242080.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-073",
+    "category": "science",
+    "question": "Relying on the Axiom of Choice, what 1924 set-theoretic theorem proves that a solid three-dimensional ball can be partitioned into finitely many pieces and reassembled into two identical copies of the original?",
+    "answer": "Banach–Tarski paradox",
+    "detail": "Stefan Banach and Alfred Tarski showed that as few as five non-measurable subsets suffice using only rigid rotations and translations. It is a genuine theorem rather than a contradiction because the pieces lack well-defined volumes.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-074",
+    "category": "science",
+    "question": "Described in 1882 by a German mathematician, what closed, one-sided surface has an Euler characteristic of zero and cannot be embedded in three-dimensional Euclidean space without self-intersection?",
+    "answer": "Klein bottle",
+    "detail": "Felix Klein originally named it the 'Kleinsche Fläche' (Klein surface), which was mistranslated into English as 'bottle' via 'Flasche'. Slicing a Klein bottle neatly down its plane of symmetry yields two mirror-image Möbius strips.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-075",
+    "category": "science",
+    "question": "Mortally wounded in a Paris duel in May 1832 at age 20, which French mathematician founded modern group theory while proving that general polynomials of degree five or higher cannot be solved by radicals?",
+    "answer": "Évariste Galois",
+    "detail": "The night before the duel, Galois frantically annotated his manuscripts and wrote a letter to Auguste Chevalier summarising his discoveries; Joseph Liouville finally published them in 1846, reshaping algebra.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-076",
+    "category": "science",
+    "question": "Immortalised by G. H. Hardy's taxicab ride to visit Srinivasa Ramanujan in hospital, what smallest positive integer can be written as the sum of two positive cubes in two distinct ways?",
+    "answer": "1729",
+    "detail": "When Hardy remarked that his cab number seemed dull, Ramanujan immediately replied that 1729 equals both 1³ + 12³ and 9³ + 10³. Numbers with this property for n ways are now called taxicab numbers.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-077",
+    "category": "science",
+    "question": "Proposed in 1937 by a German mathematician, what notoriously stubborn unsolved conjecture claims that halving even integers and applying 3n + 1 to odd integers always eventually reaches 1?",
+    "answer": "Collatz conjecture",
+    "detail": "Paul Erdős famously quipped that mathematics is 'not yet ready for such problems'. Terence Tao proved in 2019 that the conjecture holds for almost all starting numbers in a logarithmic density sense, though a full proof remains elusive.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-078",
+    "category": "science",
+    "question": "Proved for all even-dimensional spheres by L. E. J. Brouwer in 1912, what colloquially named topological theorem implies you cannot comb a spherical coconut flat without a cowlick—and that Earth always has a windless spot?",
+    "answer": "Hairy ball theorem",
+    "detail": "Formally, any continuous tangent vector field on an even-dimensional n-sphere must vanish at least once. By contrast, a torus can be combed completely smooth because its Euler characteristic is zero.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-079",
+    "category": "science",
+    "question": "Hailed by Albert Einstein as the most creative female mathematical genius since higher education opened to women, which German algebraist proved a 1918 theorem connecting differentiable symmetries to conservation laws?",
+    "answer": "Emmy Noether",
+    "detail": "Noether's theorem underpins modern theoretical physics by showing, for instance, that time-translation symmetry yields conservation of energy. She also revolutionised abstract algebra through her theory of rings and ideals.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-080",
+    "category": "science",
+    "question": "Discovered in 1975 using an HP-65 programmable pocket calculator, what universal chaos-theory constant near 4.6692 governs the limiting ratio of successive period-doubling bifurcations?",
+    "answer": "Feigenbaum constant",
+    "detail": "Mitchell Feigenbaum found that this same ratio appears across vastly different nonlinear dynamical systems—from population models to dripping taps—as they transition from orderly oscillation into deterministic chaos.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-081",
+    "category": "science",
+    "question": "Once cited by Guinness World Records as the largest specific number ever used in a serious mathematical proof, what immense Ramsey-theory upper bound ends with the digit 7?",
+    "answer": "Graham's number",
+    "detail": "Popularised by Martin Gardner in 1977 from Ronald Graham's work on hypercube colourings, it is constructed via 64 layers of Knuth's up-arrow notation and vastly exceeds a googolplex—though later proofs like TREE(3) dwarf even it.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-082",
+    "category": "science",
+    "question": "Also credited to astronomer Simon Newcomb, what statistical law predicts that in many multi-scale real-world datasets—from river lengths to tax returns—the leading digit 1 occurs roughly 30.1% of the time?",
+    "answer": "Benford's law",
+    "detail": "Because scale-invariant data are distributed uniformly on a logarithmic scale, the probability of leading digit d equals log10(1 + 1/d). Forensic accountants regularly use deviations from Benford's law to flag fabricated financial records.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-083",
+    "category": "science",
+    "question": "Authoring over 1,500 papers with more than 500 collaborators while travelling endlessly with two suitcases, which Hungarian mathematician inspired a famous academic distance metric?",
+    "answer": "Paul Erdős",
+    "detail": "A mathematician's Erdős number measures shortest co-authorship steps from Erdős himself, who famously referred to small children as 'epsilons' and claimed a mathematician is a machine for turning coffee into theorems.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-084",
+    "category": "science",
+    "question": "Corresponding with Carl Friedrich Gauss under the pseudonym 'Monsieur Le Blanc', which self-taught French mathematician gave her name to primes p where 2p + 1 is also prime?",
+    "answer": "Sophie Germain",
+    "detail": "Germain also won the Paris Academy of Sciences prize in 1816 for her mathematical theory of vibrating elastic plates and made the most substantial 19th-century breakthrough toward proving the first case of Fermat's Last Theorem.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-085",
+    "category": "science",
+    "question": "Constructed by Robert Griess in 1982 with an order of roughly 8 × 10^53, what largest sporadic finite simple group exhibits startling links to modular functions known as 'moonshine'?",
+    "answer": "Monster group",
+    "detail": "John Conway and Simon Norton conjectured 'Monstrous Moonshine' after noticing that coefficients of the j-invariant matched dimensions of the Monster's representations—a connection proved by Richard Borcherds for the 1998 Fields Medal.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-086",
+    "category": "science",
+    "question": "Derived from the German for 'one stone', what single word names an aperiodic monotile—a lone shape that tiles the plane only non-periodically, finally discovered in 2023 as a 13-sided 'hat'?",
+    "answer": "Einstein",
+    "detail": "Hobbyist David Smith, together with mathematicians Joseph Myers, Craig Kaplan, and Chaim Goodman-Strauss, solved the decades-old einstein problem in 2023, soon followed by the chiral 'spectre' tile requiring no reflections.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scem-087",
+    "category": "science",
+    "question": "Introduced by Georg Cantor in the 1890s, what Hebrew-letter designation represents the cardinality of the set of natural numbers—the smallest infinite cardinal?",
+    "answer": "Aleph-null",
+    "detail": "Also read as aleph-nought or aleph-zero (ℵ0), it describes any countably infinite set, including the integers and rational numbers, whereas the real numbers possess a strictly larger uncountable cardinality.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-088",
+    "category": "science",
+    "question": "Described in 1926 by an Austrian-American mathematician, what three-dimensional fractal cube has infinite surface area, zero volume, and a Hausdorff dimension of about 2.727?",
+    "answer": "Menger sponge",
+    "detail": "Built by recursively punching square tunnels through the centres of every face of a cube, Karl Menger's fractal is a 'universal curve' in topology because every compact one-dimensional metric space embeds inside it.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-089",
+    "category": "science",
+    "question": "Named after a British statistician's 1951 paper, what statistical phenomenon occurs when a trend present across separate subgroups reverses or vanishes once the subgroups are aggregated?",
+    "answer": "Simpson's paradox",
+    "detail": "Famously illustrated by 1973 UC Berkeley graduate admissions data—where overall rates appeared biased against women even though individual departments slightly favoured them—it arises from confounding variables and unequal group sizes.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-090",
+    "category": "science",
+    "question": "First awarded in 2003 by the King of Norway to Jean-Pierre Serre, what annual mathematics prize named after a 19th-century Norwegian algebraist was created to mirror the Nobel Prizes?",
+    "answer": "Abel Prize",
+    "detail": "Honouring Niels Henrik Abel, who proved the insolvability of the general quintic equation before dying at 26, the prize carries no age limit—unlike the Fields Medal—and has honoured laureates such as Karen Uhlenbeck and John Nash.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-091",
+    "category": "science",
+    "question": "Which Bell Labs mathematician and electrical engineer founded information theory with his 1948 paper 'A Mathematical Theory of Communication', popularising the term 'bit'?",
+    "answer": "Claude Shannon",
+    "detail": "Shannon had already transformed circuit design in his 1937 MIT master's thesis by proving Boolean algebra could implement any logical switch network, earning him widespread recognition as the father of the digital age.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-092",
+    "category": "science",
+    "question": "Which Dutch computer scientist devised his famous shortest-path graph algorithm in 1956 and sparked structured programming debates with his 1968 letter 'Go To Statement Considered Harmful'?",
+    "answer": "Edsger Dijkstra",
+    "detail": "Winner of the 1972 Turing Award, Dijkstra claimed he invented his shortest-path algorithm in twenty minutes at an Amsterdam café without pencil or paper to demonstrate the new ARMAC computer.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-093",
+    "category": "science",
+    "question": "Which American computer scientist directed the MIT Instrumentation Laboratory division that developed the onboard flight software for the Apollo lunar landings?",
+    "answer": "Margaret Hamilton",
+    "detail": "Credited with helping popularise the term 'software engineering', Hamilton oversaw priority-display error recovery routines that kept the Apollo 11 guidance computer running despite overload alarms minutes before touchdown.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-094",
+    "category": "science",
+    "question": "Published in 1976 by two Stanford researchers, what cryptographic protocol introduced the first widely published method for two parties to establish a shared secret key over an insecure public channel?",
+    "answer": "Diffie–Hellman",
+    "detail": "Whitfield Diffie and Martin Hellman's 1976 paper 'New Directions in Cryptography' launched modern public-key cryptography using modular exponentiation, earning both the 2015 Turing Award.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-095",
+    "category": "science",
+    "question": "Proved undecidable by Alan Turing in 1936, what fundamental computer science problem asks whether an arbitrary program given an arbitrary input will eventually terminate or run forever?",
+    "answer": "Halting problem",
+    "detail": "Turing resolved David Hilbert's Entscheidungsproblem by introducing the abstract Turing machine and using a self-referential diagonalisation argument to show no general algorithm can decide termination for all programs.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-096",
+    "category": "science",
+    "question": "Formulated in 1982 by Leslie Lamport, Robert Shostak, and Marshall Pease, what military allegory models achieving consensus in a distributed computer network when some nodes may fail or act maliciously?",
+    "answer": "Byzantine Generals Problem",
+    "detail": "They proved that without cryptographic signatures, agreement requires more than two-thirds of the generals—or network nodes—to be loyal, a foundational result for fault-tolerant aviation systems and modern blockchains.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-097",
+    "category": "science",
+    "question": "Author of the multi-volume The Art of Computer Programming, which Stanford computer scientist also created the TeX typesetting system and awards $2.56 'hexadecimal dollar' cheques to readers who spot errors?",
+    "answer": "Donald Knuth",
+    "detail": "A 1974 Turing Award laureate, Knuth designed TeX in 1978 after growing frustrated with the declining quality of mathematical phototypesetting, and froze its version number to converge asymptotically toward pi.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-098",
+    "category": "science",
+    "question": "Working secretly at Britain's GCHQ in 1973, which British mathematician invented a public-key encryption algorithm equivalent to RSA four years before Rivest, Shamir, and Adleman published theirs?",
+    "answer": "Clifford Cocks",
+    "detail": "Building on James Ellis's concept of 'non-secret encryption', Cocks wrote out the scheme in a single evening, but GCHQ kept his achievement classified until 1997—long after RSA had been patented and commercialised.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scem-099",
+    "category": "science",
+    "question": "Alongside Ken Thompson, which Bell Labs computer scientist created the C programming language and co-developed the Unix operating system, sharing the 1983 Turing Award?",
+    "answer": "Dennis Ritchie",
+    "detail": "With Brian Kernighan, Ritchie co-authored the classic 1978 manual The C Programming Language ('K&R'), which introduced generations of programmers to the 'hello, world' example; he died in October 2011.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-100",
+    "category": "science",
+    "question": "Introduced in the landmark 2017 Google paper 'Attention Is All You Need', what neural network architecture relies on self-attention mechanisms and underpins modern large language models?",
+    "answer": "Transformer",
+    "detail": "Devised by Ashish Vaswani and seven co-authors, transformers replaced sequential recurrent networks with parallelisable attention layers, giving the 'T' in GPT (Generative Pre-trained Transformer).",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-101",
+    "category": "science",
+    "question": "Patented in 1856, what industrial metallurgical breakthrough became the first inexpensive method to mass-produce steel by blowing air through molten pig iron to burn off impurities?",
+    "answer": "Bessemer process",
+    "detail": "Henry Bessemer's pear-shaped converter slashed the time needed to turn pig iron into steel from days to about twenty minutes, fuelling the global expansion of railways, steel-hulled ships, and skyscrapers.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-102",
+    "category": "science",
+    "question": "Nicknamed 'Galloping Gertie', what Washington State suspension bridge twisted itself apart on 7 November 1940 due to aeroelastic flutter in 64 km/h winds?",
+    "answer": "Tacoma Narrows Bridge",
+    "detail": "Opened just four months earlier, its narrow, solid-plate deck trapped wind energy rather than letting air pass through; its dramatic collapse on colour film forever transformed aerodynamic bridge testing.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-103",
+    "category": "science",
+    "question": "Which self-taught Yorkshire carpenter and horologist built a series of marine chronometers culminating in his H4 sea watch to solve the 18th-century problem of determining longitude at sea?",
+    "answer": "John Harrison",
+    "detail": "Working over four decades after Britain's 1714 Longitude Act offered a £20,000 prize, Harrison invented bimetallic temperature-compensation strips and caged roller bearings, though Parliament only paid him late in life after King George III intervened.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-104",
+    "category": "science",
+    "question": "Demonstrated in 1804 by a French weaver and merchant, what punched-card-controlled textile machine directly inspired Charles Babbage's Analytical Engine and Herman Hollerith's tabulators?",
+    "answer": "Jacquard loom",
+    "detail": "Joseph Marie Jacquard's attachment automated complex brocade and damask patterns using chains of stiff perforated cards, demonstrating how binary-like instructions could be stored separately from machinery.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-105",
+    "category": "science",
+    "question": "Devised at Bell Labs in 1994, what quantum computing algorithm can factor large integers in polynomial time, posing a theoretical threat to RSA public-key encryption?",
+    "answer": "Shor's algorithm",
+    "detail": "Peter Shor combined modular arithmetic with a quantum Fourier transform to find the period of a function exponentially faster than the best-known classical algorithms, spurring the field of post-quantum cryptography.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scem-106",
+    "category": "science",
+    "question": "Conjectured by Eric Brewer in 2000 and proved in 2002, what distributed-systems principle states that during a network partition a data store cannot guarantee both consistency and availability?",
+    "answer": "CAP theorem",
+    "detail": "Standing for Consistency, Availability, and Partition tolerance, the theorem was formally proved by MIT's Seth Gilbert and Nancy Lynch and guides architectural trade-offs across modern cloud databases.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scem-107",
+    "category": "science",
+    "question": "Which Victorian civil engineer designed London's brick-lined intercepting sewer system and the Thames Embankments following the 'Great Stink' of 1858?",
+    "answer": "Joseph Bazalgette",
+    "detail": "Deliberately over-engineering his pipes to double the diameter calculated for Victorian London's population, Bazalgette created a network so robust it still handles the bulk of the metropolis's wastewater while helping end cholera epidemics.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-108",
+    "category": "science",
+    "question": "Built by Post Office engineer Tommy Flowers and installed at Bletchley Park in late 1943, what world's first programmable electronic digital computer helped crack German Lorenz cipher traffic?",
+    "answer": "Colossus",
+    "detail": "Using more than 1,500 thermionic valves to read punched paper tape at 5,000 characters per second, ten Colossus machines decrypted high-level Wehrmacht signals—including vital intelligence ahead of D-Day—before being dismantled in secrecy.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-109",
+    "category": "science",
+    "question": "Designed by John McCarthy at MIT in 1958 and renowned for its nested parentheses, what second-oldest high-level programming language still in widespread use takes its name from 'LISt Processor'?",
+    "answer": "Lisp",
+    "detail": "Only Fortran is older among surviving high-level languages; Lisp pioneered garbage collection, recursion, tree data structures, and homoiconicity, becoming the defining language of early artificial intelligence research.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scem-110",
+    "category": "science",
+    "question": "Exemplified by the 660-metric-tonne suspended steel sphere inside Taipei 101, what three-word engineering device counteracts wind- and earthquake-induced sway in skyscrapers?",
+    "answer": "Tuned mass damper",
+    "detail": "First patented for ships by Hermann Frahm in 1909, a tuned mass damper oscillates out of phase with a structure's resonant frequency, dissipating kinetic energy through hydraulic pistons to cut peak accelerations by up to 40%.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  }
+]

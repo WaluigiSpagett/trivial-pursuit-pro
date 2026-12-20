@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "scmb-001",
+    "category": "science",
+    "question": "Literally Latin for \"Turkish saddle,\" what depression in the sphenoid bone of the human skull houses the pituitary gland?",
+    "answer": "Sella turcica",
+    "detail": "The pituitary gland sits within the hypophyseal fossa of the sella turcica, flanked by the anterior and posterior clinoid processes. Enlargement or erosion of this bony cradle on cranial imaging is a classic sign of a pituitary adenoma.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-002",
+    "category": "science",
+    "question": "Named after a 19th-century German anatomist, what circular vessel in the eye drains aqueous humor from the anterior chamber into the bloodstream?",
+    "answer": "Canal of Schlemm",
+    "detail": "First described by Friedrich Schlemm in 1830, this endothelium-lined channel receives fluid through the trabecular meshwork and delivers it to episcleral veins. Resistance to outflow along this pathway elevates intraocular pressure in primary open-angle glaucoma.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-003",
+    "category": "science",
+    "question": "Which pea-shaped carpal bone of the human wrist is classified as a sesamoid bone embedded within the tendon of the flexor carpi ulnaris muscle?",
+    "answer": "Pisiform",
+    "detail": "Unlike the other seven carpal bones, the pisiform develops inside a tendon and articulates with only a single bone, the triquetrum. Its name derives from the Latin pisum, meaning pea.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-004",
+    "category": "science",
+    "question": "What perforated horizontal portion of the ethmoid bone transmits the filaments of the olfactory nerve from the nasal cavity into the cranial cavity?",
+    "answer": "Cribriform plate",
+    "detail": "Named from the Latin cribrum for sieve, the cribriform plate supports the olfactory bulbs immediately above the nasal roof. Fractures across it can shear olfactory axons, causing anosmia and cerebrospinal fluid rhinorrhea.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-005",
+    "category": "science",
+    "question": "Measuring roughly one millimeter in length, what is the smallest skeletal muscle in the human body?",
+    "answer": "Stapedius",
+    "detail": "Innervated by a branch of the facial nerve, the stapedius pulls on the neck of the stapes in the middle ear to dampen vibrations from loud noises via the acoustic reflex. Paralysis of the facial nerve often causes hyperacusis because this damping fails.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-006",
+    "category": "science",
+    "question": "What aggregated nodules of gut-associated lymphoid tissue, concentrated primarily in the ileum of the small intestine, sample luminal antigens via specialized M cells?",
+    "answer": "Peyer's patches",
+    "detail": "Described by Swiss anatomist Johann Conrad Peyer in 1677, these unencapsulated lymphoid follicles initiate mucosal immune responses against enteric pathogens. They are also the classic site of ulceration and potential perforation in typhoid fever.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-007",
+    "category": "science",
+    "question": "Guarded by the sphincter of Oddi, what anatomical dilatation is formed by the union of the main pancreatic duct and the common bile duct where they empty into the duodenum?",
+    "answer": "Ampulla of Vater",
+    "detail": "Named after German anatomist Abraham Vater, who described it in 1720, the hepatopancreatic ampulla opens at the major duodenal papilla. A gallstone lodging here can simultaneously obstruct both bile and pancreatic outflow, triggering acute pancreatitis.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-008",
+    "category": "science",
+    "question": "Taking its name from the Latin word for a ploughshare, which unpaired midline facial bone forms the inferior and posterior part of the human nasal septum?",
+    "answer": "Vomer",
+    "detail": "The thin, flat vomer articulates with the perpendicular plate of the ethmoid bone above and the maxillae and palatine bones below. Together with the septal cartilage, it divides the nasal cavity into left and right passages.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-009",
+    "category": "science",
+    "question": "Resting on the basilar membrane inside the cochlear duct, what specialized sensory epithelium contains the hair cells that transduce sound vibrations into nerve impulses?",
+    "answer": "Organ of Corti",
+    "detail": "Identified in 1851 by Italian anatomist Alfonso Corti, this spiral structure houses inner hair cells that relay auditory signals to the brain and outer hair cells that mechanically amplify quiet sounds. Because mammalian cochlear hair cells do not regenerate, their loss causes permanent sensorineural deafness.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-010",
+    "category": "science",
+    "question": "What specialized sebaceous glands along the rims of the upper and lower eyelids secrete the oily outer layer of the human tear film?",
+    "answer": "Meibomian glands",
+    "detail": "Named after 17th-century German physician Heinrich Meibom, these tarsal glands produce meibum, which prevents tears from evaporating too rapidly. Blockage of a meibomian gland produces a painless eyelid lump known as a chalazion.",
+    "source": "Reddit r/trivia",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-011",
+    "category": "science",
+    "question": "What resident macrophages line the sinusoids of the human liver to clear gut-derived bacteria and break down senescent red blood cells?",
+    "answer": "Kupffer cells",
+    "detail": "First observed in 1876 by Karl Wilhelm von Kupffer, these stellate phagocytes form the largest fixed macrophage population in the body. Positioned along portal blood flow, they act as a vital immunological filter before venous blood reaches the systemic circulation.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-012",
+    "category": "science",
+    "question": "Named from the Latin for a ship's keel, what cartilaginous ridge marks the point where the human trachea bifurcates into the left and right main bronchi?",
+    "answer": "Carina",
+    "detail": "Located roughly at the level of the sternal angle (T4–T5), the mucosa overlying the carina is among the most sensitive zones of the airway for triggering the cough reflex. Widening or distortion of the carinal angle on bronchoscopy can indicate enlarged subcarinal lymph nodes.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-013",
+    "category": "science",
+    "question": "From the Latin for \"hairless\" or \"smooth,\" what anatomical term denotes the region of the human forehead situated directly between the eyebrows and above the bridge of the nose?",
+    "answer": "Glabella",
+    "detail": "The glabella serves as a standard craniometric landmark on the frontal bone and is tested clinically in the glabellar tap reflex. Persistent blinking on repeated tapping (Myerson's sign) is a classic neurological finding in Parkinson's disease.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-014",
+    "category": "science",
+    "question": "Found uniquely in the submucosa of the human duodenum, what compound tubular glands secrete an alkaline, bicarbonate-rich mucus to neutralize acidic chyme entering from the stomach?",
+    "answer": "Brunner's glands",
+    "detail": "Described by Swiss anatomist Johann Conrad Brunner in 1688, these glands are a key histological marker distinguishing the duodenum from the jejunum and ileum. Their secretions also protect the duodenal mucosa and create the optimal pH for pancreatic digestive enzymes.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-015",
+    "category": "science",
+    "question": "What is the anatomical name for the diamond-shaped shallow depression located at the back of the human knee joint?",
+    "answer": "Popliteal fossa",
+    "detail": "Bounded superiorly by the hamstring tendons and inferiorly by the two heads of the gastrocnemius, the popliteal fossa transmits the popliteal artery, popliteal vein, and tibial and common fibular nerves. Fluid-filled swellings in this space are commonly known as Baker's cysts.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-016",
+    "category": "science",
+    "question": "Running superficially from the dorsal venous arch of the foot up the medial leg and thigh to the femoral vein, what is the longest vein in the human body?",
+    "answer": "Great saphenous vein",
+    "detail": "Its name likely derives either from the Greek saphenes (visible) or the Arabic al-safin (hidden). Because its superficial course is backed by deep venous drainage, segments of the great saphenous vein are routinely harvested as conduit grafts for coronary artery bypass surgery.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-017",
+    "category": "science",
+    "question": "Named after a 17th-century English physician who published Cerebri Anatome with illustrations by Christopher Wren, what heptagonal ring of arteries at the base of the brain provides collateral cerebral blood flow?",
+    "answer": "Circle of Willis",
+    "detail": "Thomas Willis described this arterial anastomosis linking the internal carotid and vertebrobasilar systems in 1664. Its junctions—especially around the anterior communicating artery—are the most common sites for saccular \"berry\" aneurysms.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-018",
+    "category": "science",
+    "question": "Named after an Italian physiologist, what somatic \"nurse cells\" line the seminiferous tubules of the testes to nourish developing spermatids and form the blood–testis barrier?",
+    "answer": "Sertoli cells",
+    "detail": "Discovered by Enrico Sertoli in 1865, these columnar cells respond to follicle-stimulating hormone (FSH) by secreting androgen-binding protein and inhibin. Tight junctions between adjacent Sertoli cells shield haploid germ cells from autoimmune attack.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-019",
+    "category": "science",
+    "question": "Described in 1904 by the father of quantum physicist Niels, what physiological phenomenon states that higher carbon dioxide levels and lower pH reduce hemoglobin's affinity for oxygen?",
+    "answer": "Bohr effect",
+    "detail": "Christian Bohr showed that metabolically active tissues—which generate excess CO2 and lactic acid—shift the oxygen–hemoglobin dissociation curve to the right. This allosteric shift ensures hemoglobin unloads more oxygen precisely where cellular demand is highest.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-020",
+    "category": "science",
+    "question": "Named for a German and an English physiologist, what cardiovascular law states that within physiological limits, the heart pumps out all the blood returned to it by increasing contractile force as ventricular filling rises?",
+    "answer": "Frank–Starling law",
+    "detail": "Formulated from independent experiments by Otto Frank in 1895 and Ernest Starling in 1914, the mechanism reflects optimal overlap of actin and myosin filaments as cardiac sarcomeres stretch. It automatically balances output between the right and left ventricles beat by beat.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-021",
+    "category": "science",
+    "question": "What hairpin-shaped segment of the human nephron drives countercurrent multiplication in the renal medulla to allow the production of hypertonic urine?",
+    "answer": "Loop of Henle",
+    "detail": "Described by Friedrich Gustav Jakob Henle in 1862, its descending limb is permeable to water while its thick ascending limb actively pumps out sodium, potassium, and chloride without water. Loop diuretics such as furosemide act directly on the Na+–K+–2Cl− cotransporter in that ascending limb.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-022",
+    "category": "science",
+    "question": "Discovered in 1893 by a Swiss cardiologist, what specialized tract of cardiac muscle fibers forms the sole normal electrical bridge from the atrioventricular node into the interventricular septum?",
+    "answer": "Bundle of His",
+    "detail": "Wilhelm His Jr. identified this conducting pathway across the fibrous cardiac skeleton, dividing into the left and right bundle branches. Damage to the bundle of His or its branches produces heart block, interrupting coordinated ventricular activation.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-023",
+    "category": "science",
+    "question": "Named after a 19th-century Czech anatomist, what large, glycogen-rich subendocardial fibers conduct electrical impulses at up to four meters per second to synchronize contraction of the heart's ventricles?",
+    "answer": "Purkinje fibers",
+    "detail": "Jan Evangelista Purkyně described these modified cardiomyocytes in 1839, though their electrical conduction role was only recognized decades later. By exciting the ventricular myocardium from apex to base, they drive blood upward toward the aortic and pulmonary valves.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-024",
+    "category": "science",
+    "question": "Secreted by parietal cells of the stomach, what glycoprotein must bind vitamin B12 before it can be absorbed in the terminal ileum?",
+    "answer": "Intrinsic factor",
+    "detail": "William Castle deduced the existence of this gastric factor in 1929 while studying pernicious anemia. Autoimmune destruction of parietal cells or antibodies against intrinsic factor itself prevent B12 uptake, causing megaloblastic anemia and subacute combined degeneration of the spinal cord.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-025",
+    "category": "science",
+    "question": "Secreted by type II alveolar cells and composed largely of dipalmitoylphosphatidylcholine, what lipoprotein substance reduces surface tension inside the lungs to prevent alveolar collapse?",
+    "answer": "Pulmonary surfactant",
+    "detail": "Inadequate surfactant production in premature infants born before roughly 32 weeks' gestation causes neonatal respiratory distress syndrome. Mary Ellen Avery's 1959 discovery of this deficiency paved the way for life-saving exogenous surfactant replacement therapy.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-026",
+    "category": "science",
+    "question": "Named for the husband-and-wife 1947 Nobel laureates who elucidated it, what metabolic loop shuttles lactate from exercising skeletal muscle to the liver for reconversion into glucose?",
+    "answer": "Cori cycle",
+    "detail": "Carl and Gerty Cori showed that anaerobic glycolysis in muscle generates lactate that travels via the bloodstream to hepatocytes, where gluconeogenesis regenerates glucose at a net cost of four ATP equivalents. Gerty Cori became the first woman to win the Nobel Prize in Physiology or Medicine.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-027",
+    "category": "science",
+    "question": "Named after a Finnish physician who first described a family from the Åland Islands in 1926, what large multimeric plasma glycoprotein tethers platelets to damaged vessel walls and stabilizes coagulation factor VIII?",
+    "answer": "Von Willebrand factor",
+    "detail": "Erik Adolf von Willebrand identified the inherited bleeding disorder caused by deficiency or dysfunction of this protein, which remains the most common hereditary coagulopathy worldwide. Ultralarge multimers of von Willebrand factor are normally cleaved by the plasma metalloprotease ADAMTS13.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-028",
+    "category": "science",
+    "question": "Named after a Scottish physiologist famed for self-experimentation with mine gases, what phenomenon describes hemoglobin's increased capacity to carry carbon dioxide when it is deoxygenated?",
+    "answer": "Haldane effect",
+    "detail": "Discovered by John Scott Haldane in 1914 alongside J. Christiansen and C. G. Douglas, deoxyhemoglobin is a weaker acid than oxyhemoglobin and forms carbamino compounds more readily. It acts as the reciprocal counterpart to the Bohr effect, facilitating CO2 uptake in tissues and unloading in the lungs.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-029",
+    "category": "science",
+    "question": "Also called \"visual purple,\" what G-protein-coupled photopigment in retinal rod cells combines the protein opsin with 11-cis-retinal to enable human scotopic vision?",
+    "answer": "Rhodopsin",
+    "detail": "When a single photon strikes rhodopsin, 11-cis-retinal isomerizes to all-trans-retinal, activating the G-protein transducin and hyperpolarizing the rod cell. George Wald earned a share of the 1967 Nobel Prize for elucidating this vitamin A–dependent visual cycle.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-030",
+    "category": "science",
+    "question": "What hepatic plasma glycoprotein binds free hemoglobin released into the bloodstream during intravascular hemolysis, causing its serum concentration to plummet during hemolytic anemias?",
+    "answer": "Haptoglobin",
+    "detail": "By sequestering free hemoglobin dimers into high-affinity complexes cleared via CD163 receptors on macrophages, haptoglobin prevents toxic iron loss and renal tubular damage. A markedly depressed serum haptoglobin level is a textbook laboratory indicator of hemolysis.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-031",
+    "category": "science",
+    "question": "Described in 1868 by two Viennese physiologists, what vagus-mediated pulmonary stretch reflex halts inspiration to protect the lungs from over-inflation?",
+    "answer": "Hering–Breuer reflex",
+    "detail": "Ewald Hering and Josef Breuer—later famed as Sigmund Freud's collaborator on hysteria—demonstrated that slowly adapting stretch receptors in airway smooth muscle send inhibitory signals to the medullary respiratory center. In humans, the reflex is active in newborns and primarily engages in adults during large tidal volumes.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-032",
+    "category": "science",
+    "question": "Elucidated in 1932 by Hans Krebs and Kurt Henseleit—five years before Krebs's more famous citric acid discovery—what five-step hepatic pathway converts toxic ammonia into a water-soluble compound for urinary excretion?",
+    "answer": "Urea cycle",
+    "detail": "Also called the ornithine cycle, it was the first cyclic metabolic pathway ever discovered, spanning both the mitochondria and cytosol of liver cells. Inherited deficiencies in its enzymes, such as ornithine transcarbamylase (OTC), cause life-threatening neonatal hyperammonemia.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-033",
+    "category": "science",
+    "question": "Named for its dark neuromelanin pigmentation, which paired midbrain nucleus undergoes severe loss of dopaminergic neurons in Parkinson's disease?",
+    "answer": "Substantia nigra",
+    "detail": "Specifically, degeneration of the substantia nigra pars compacta depletes dopamine projecting to the striatum via the nigrostriatal pathway. By the time classical motor symptoms like resting tremor and bradykinesia appear, more than half of these neurons are typically already lost.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-034",
+    "category": "science",
+    "question": "Damage to what C-shaped white-matter tract connecting Wernicke's area and Broca's area produces conduction aphasia, leaving patients fluent with intact comprehension but unable to repeat spoken phrases?",
+    "answer": "Arcuate fasciculus",
+    "detail": "Predicted theoretically by Carl Wernicke in 1874 before clinical confirmation, the arcuate fasciculus arches around the Sylvian fissure linking posterior temporal and inferior frontal language cortices. Patients with lesions here recognize their own paraphasic errors and struggle repeatedly to correct them.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-035",
+    "category": "science",
+    "question": "Receiving direct light input from intrinsically photosensitive retinal ganglion cells via the retinohypothalamic tract, what paired hypothalamic structure acts as the mammalian brain's master circadian pacemaker?",
+    "answer": "Suprachiasmatic nucleus",
+    "detail": "Composed of roughly 20,000 neurons sitting directly above the optic chiasm, the suprachiasmatic nucleus maintains an endogenous near-24-hour transcriptional feedback loop even when isolated in vitro. It synchronizes peripheral organ clocks and governs nocturnal melatonin release from the pineal gland.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-036",
+    "category": "science",
+    "question": "While oligodendrocytes myelinate axons in the central nervous system, what glial cells wrap individually around axons in the peripheral nervous system?",
+    "answer": "Schwann cells",
+    "detail": "Named after 19th-century German physiologist Theodor Schwann, each myelinating Schwann cell insulates just a single internodal segment of one peripheral axon. Unlike central glia, Schwann cells also form regeneration tubes that help guide severed peripheral nerves to regrow.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-037",
+    "category": "science",
+    "question": "Dense clusters of voltage-gated sodium channels at what periodic unmyelinated gaps along an axon enable rapid saltatory conduction of action potentials?",
+    "answer": "Nodes of Ranvier",
+    "detail": "Described in 1878 by French histologist Louis-Antoine Ranvier, these roughly one-micrometer interruptions in the myelin sheath allow electrical impulses to jump from node to node. This architecture increases conduction velocity dramatically while conserving metabolic energy.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-038",
+    "category": "science",
+    "question": "Literally Latin for \"blue spot,\" what small nucleus in the dorsal pons is the human brain's principal source of norepinephrine?",
+    "answer": "Locus coeruleus",
+    "detail": "Its bluish hue in unstained brain tissue comes from neuromelanin granules formed by the polymerization of oxidized norepinephrine. Projecting diffusely across the neocortex and limbic system, it regulates wakefulness, attention, and the physiological response to stress.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-039",
+    "category": "science",
+    "question": "Looping underneath the aortic arch on the left and the subclavian artery on the right, what branch of the vagus nerve innervates nearly all intrinsic muscles of the human larynx?",
+    "answer": "Recurrent laryngeal nerve",
+    "detail": "Its remarkably circuitous detour—which spans over four meters in giraffes—is an evolutionary vestige of the sixth pharyngeal arch artery in fish-like ancestors. Unilateral injury during thyroid or thoracic surgery causes hoarseness by paralyzing one vocal fold.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-040",
+    "category": "science",
+    "question": "Associated with lesions or developmental dysfunction in the fusiform face area of the ventral temporal cortex, what neurological condition is the specific inability to recognize familiar faces?",
+    "answer": "Prosopagnosia",
+    "detail": "Coined in 1947 by German neurologist Joachim Bodamer from Greek words for \"face\" and \"lack of knowledge,\" it is popularly known as face blindness. Notable individuals who have publicly discussed living with the condition include neurologist Oliver Sacks and primatologist Jane Goodall.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-041",
+    "category": "science",
+    "question": "Discovered in the medial entorhinal cortex by May-Britt and Edvard Moser—earning a share of the 2014 Nobel Prize—what neurons fire in a periodic hexagonal lattice to form an internal spatial coordinate system?",
+    "answer": "Grid cells",
+    "detail": "Reported in 2005, grid cells work alongside John O'Keefe's hippocampal place cells to provide mammals with a metric \"inner GPS\" for path integration. The entorhinal cortex where grid cells reside is also one of the very first brain regions affected in Alzheimer's disease.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-042",
+    "category": "science",
+    "question": "Lining the four ventricles of the human brain, what specialized network of fenestrated capillaries and modified ependymal cells secretes the majority of cerebrospinal fluid?",
+    "answer": "Choroid plexus",
+    "detail": "The choroid plexus produces roughly 500 milliliters of cerebrospinal fluid per day, turning over the entire cranial-spinal volume about three to four times daily. Tight junctions between its epithelial cells form the blood–cerebrospinal fluid barrier.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-043",
+    "category": "science",
+    "question": "Which Canadian neurosurgeon mapped the sensory and motor cortical homunculi in the 1930s–1950s by electrically stimulating the exposed brains of awake epilepsy patients?",
+    "answer": "Wilder Penfield",
+    "detail": "Working at the Montreal Neurological Institute, Penfield pioneered the \"Montreal procedure,\" using local anesthesia so patients could report sensations and memories while he localized seizure foci. His famous homunculus drawings illustrate the disproportionate cortical territory devoted to human hands, lips, and tongue.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-044",
+    "category": "science",
+    "question": "Known in neuroscience textbooks for half a century simply as \"Patient H.M.,\" who developed profound anterograde amnesia after a 1953 bilateral medial temporal lobectomy to treat epilepsy?",
+    "answer": "Henry Molaison",
+    "detail": "His full name was revealed only after his death in 2008. Studied for decades by Brenda Milner and Suzanne Corkin, Molaison could no longer form new declarative memories yet could still acquire new motor skills like mirror drawing, proving that memory is divided into distinct neural systems.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-045",
+    "category": "science",
+    "question": "Synthesized directly from glutamate by glutamate decarboxylase using vitamin B6 as a cofactor, what four-letter acronym denotes the principal inhibitory neurotransmitter in the mature mammalian central nervous system?",
+    "answer": "GABA",
+    "detail": "Gamma-aminobutyric acid hyperpolarizes postsynaptic neurons mainly by opening ligand-gated chloride channels at GABA-A receptors. Both benzodiazepines and barbiturates exert their sedative and anticonvulsant effects by positively modulating these same receptors.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-046",
+    "category": "science",
+    "question": "Published in 1909 by a German neurologist who stained cortical slices to map cytoarchitecture, what numbered system divides the human cerebral cortex into 52 regions—such as Area 17 for the primary visual cortex?",
+    "answer": "Brodmann areas",
+    "detail": "Korbinian Brodmann defined each region by the microscopic arrangement, density, and laminar thickness of its neurons rather than gross gyral landmarks. More than a century later, designations such as Area 4 (primary motor cortex) and Areas 44 and 45 (Broca's area) remain standard in neuroimaging.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-047",
+    "category": "science",
+    "question": "Whose name derives from the Fore word for \"trembling,\" what fatal neurodegenerative prion disease was transmitted via funerary endocannibalism in Papua New Guinea?",
+    "answer": "Kuru",
+    "detail": "Investigated by Daniel Carleton Gajdusek (1976 Nobel Prize) and Michael Alpers, kuru disproportionately afflicted women and children who prepared and consumed brain tissue during mourning rituals. After endocannibalism ended around 1960, cases dwindled, though incubation periods exceeding 50 years were eventually documented.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-048",
+    "category": "science",
+    "question": "Large, often binucleated abnormal B lymphocytes displaying a classic \"owl's-eye\" appearance under the microscope are the diagnostic histological hallmark of Hodgkin lymphoma—by what hyphenated eponym are they known?",
+    "answer": "Reed–Sternberg cells",
+    "detail": "Independently described by Carl Sternberg in 1898 and Dorothy Reed Mendenhall in 1902, these giant malignant cells characteristically express CD15 and CD30 markers. Paradoxically, they usually make up only a small fraction of the cells inside an enlarged Hodgkin lymph node, surrounded by reactive inflammatory cells.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-049",
+    "category": "science",
+    "question": "Discovered in 1960 by Peter Nowell and David Hungerford, what abnormally short chromosome resulting from a reciprocal translocation between chromosomes 9 and 22 drives chronic myeloid leukemia?",
+    "answer": "Philadelphia chromosome",
+    "detail": "Named after the city where Nowell (University of Pennsylvania) and Hungerford (Fox Chase Cancer Center) worked, it was the first consistent chromosomal abnormality linked to a specific human cancer. Janet Rowley showed in 1973 that it arises from a t(9;22) translocation creating the constitutively active BCR–ABL fusion tyrosine kinase.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-050",
+    "category": "science",
+    "question": "Literally Latin and Greek for \"grave muscle weakness,\" what autoimmune neuromuscular disorder is caused primarily by autoantibodies attacking postsynaptic nicotinic acetylcholine receptors at the neuromuscular junction?",
+    "answer": "Myasthenia gravis",
+    "detail": "Its hallmark is fatigable skeletal muscle weakness—often starting with drooping eyelids (ptosis) and double vision—that worsens with repeated use and improves with rest. Because the thymus frequently shows hyperplasia or thymoma in patients, thymectomy is often an effective treatment alongside acetylcholinesterase inhibitors like pyridostigmine.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-051",
+    "category": "science",
+    "question": "Frequently triggered by molecular mimicry following a Campylobacter jejuni gastrointestinal infection, what acute autoimmune polyneuropathy causes rapid ascending paralysis and loss of deep tendon reflexes?",
+    "answer": "Guillain–Barré syndrome",
+    "detail": "Named after French neurologists Georges Guillain and Jean Alexandre Barré, who described the classic cerebrospinal fluid finding of elevated protein with a normal white cell count in 1916, it targets peripheral nerve myelin or axons. Prompt treatment with intravenous immunoglobulin (IVIG) or plasmapheresis speeds recovery and helps prevent respiratory failure.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-052",
+    "category": "science",
+    "question": "Caused by an expanded CAG trinucleotide repeat on the short arm of chromosome 4, what autosomal dominant neurodegenerative disease exhibits genetic anticipation and progressive chorea?",
+    "answer": "Huntington's disease",
+    "detail": "Described by 22-year-old physician George Huntington in 1872, the mutated HTT gene encodes an abnormally long polyglutamine tract in the huntingtin protein that progressively destroys striatal neurons. Because the repeat often expands further during spermatogenesis, paternal transmission tends to produce earlier onset in offspring.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-053",
+    "category": "science",
+    "question": "Characterized by hepatic cirrhosis, basal ganglia dysfunction, and brownish-gold Kayser–Fleischer rings encircling the cornea, what autosomal recessive disorder stems from impaired copper excretion?",
+    "answer": "Wilson's disease",
+    "detail": "First detailed by British neurologist Samuel Alexander Kinnier Wilson in 1912, it results from mutations in the ATP7B copper-transporting ATPase gene, leading to toxic copper deposition in liver, brain, and Descemet's membrane. Lifelong copper chelation with penicillamine or trientine—or zinc therapy—can halt progression if started early.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-054",
+    "category": "science",
+    "question": "Caused by mutations in the FBN1 gene encoding the extracellular matrix protein fibrillin-1, what autosomal dominant connective-tissue disorder predisposes patients to ectopia lentis and fatal aortic dissection?",
+    "answer": "Marfan syndrome",
+    "detail": "Described by French pediatrician Antoine Marfan in 1896, patients often display arachnodactyly, extreme stature, and chest wall deformities. Beyond weakening elastic fibers structurally, defective fibrillin-1 causes excess transforming growth factor-beta (TGF-β) signaling, which accelerates aortic root dilation.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-055",
+    "category": "science",
+    "question": "Caused by a deficiency of the lysosomal enzyme hexosaminidase A, what fatal autosomal recessive disorder leads to GM2 ganglioside accumulation in neurons and a diagnostic \"cherry-red spot\" on the macula?",
+    "answer": "Tay–Sachs disease",
+    "detail": "Named after British ophthalmologist Warren Tay (who described the retinal spot in 1881) and American neurologist Bernard Sachs (who detailed the cellular pathology in 1887), it historically occurred at elevated carrier frequencies in Ashkenazi Jewish, French Canadian, and Cajun populations. Widespread carrier screening since the 1970s has dramatically reduced its incidence.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-056",
+    "category": "science",
+    "question": "Classically summarized by the \"four Ds\" of dermatitis, diarrhea, dementia, and death, what systemic deficiency disease results from severe lack of niacin (vitamin B3) or tryptophan?",
+    "answer": "Pellagra",
+    "detail": "Its name comes from the Italian pelle agra (\"sour\" or \"rough skin\"), reflecting the photosensitive \"Casal's necklace\" rash. In the early 20th century, U.S. Public Health Service physician Joseph Goldberger proved pellagra in the American South was dietary—linked to un-nixtamalized corn diets—rather than infectious.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-057",
+    "category": "science",
+    "question": "Presenting in \"dry\" neuropathic and \"wet\" cardiovascular heart-failure forms, what deficiency disease caused by lack of thiamine (vitamin B1) historically devastated populations subsisting on polished white rice?",
+    "answer": "Beriberi",
+    "detail": "Christiaan Eijkman won a share of the 1929 Nobel Prize after noticing that chickens fed polished rice developed a paralytic polyneuritis cured by rice bran. In chronic alcoholism, severe thiamine deficiency manifests neurologically as Wernicke–Korsakoff syndrome.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-058",
+    "category": "science",
+    "question": "Strongly linked to giving aspirin to children recovering from influenza or chickenpox, what rare pediatric emergency combines acute non-inflammatory encephalopathy with severe fatty degeneration of the liver?",
+    "answer": "Reye's syndrome",
+    "detail": "Named after Australian pathologist R. Douglas Reye, who reported the condition in 1963, it involves widespread mitochondrial injury in hepatocytes and brain tissue. Public health warnings against pediatric aspirin use in the 1980s slashed its incidence by more than 90 percent.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-059",
+    "category": "science",
+    "question": "Taking its name from the Greek for \"dusky-colored cell tumor\" because chromium salts stain its cells brown, what rare catecholamine-secreting tumor of the adrenal medulla causes paroxysmal spikes of severe hypertension?",
+    "answer": "Pheochromocytoma",
+    "detail": "Arising from chromaffin cells, pheochromocytomas trigger classic spells of pounding headache, palpitations, and drenching sweats due to surges of epinephrine and norepinephrine. Surgeons must administer alpha-adrenergic blockers before beta-blockers prior to resection to avoid unopposed vasoconstriction.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-060",
+    "category": "science",
+    "question": "Driven by human herpesvirus 8 (HHV-8) infection, what vascular tumor producing purplish cutaneous and mucosal lesions was one of the first AIDS-defining malignancies recognized in 1981?",
+    "answer": "Kaposi's sarcoma",
+    "detail": "Hungarian dermatologist Moritz Kaposi originally described an indolent form of the tumor in elderly Mediterranean men in 1872. In 1994, Yuan Chang and Patrick Moore discovered the causative gamma-herpesvirus (KSHV/HHV-8) using representational difference analysis.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-061",
+    "category": "science",
+    "question": "Primarily affecting children under five and presenting with prolonged fever, \"strawberry tongue,\" and peeling fingertips, what acute medium-vessel vasculitis is a leading cause of acquired pediatric coronary artery aneurysms?",
+    "answer": "Kawasaki disease",
+    "detail": "First described in 1967 by Japanese pediatrician Tomisaku Kawasaki as mucocutaneous lymph node syndrome, its exact trigger remains unknown though an infectious superantigen response is suspected. Prompt treatment with high-dose intravenous immunoglobulin (IVIG) and—uniquely among pediatric febrile illnesses—aspirin dramatically cuts aneurysm risk.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-062",
+    "category": "science",
+    "question": "Caused by the protozoan Trypanosoma cruzi and transmitted via the feces of nocturnal triatomine \"kissing\" bugs, what neglected tropical disease endemic to the Americas can lead decades later to dilated cardiomyopathy and megacolon?",
+    "answer": "Chagas disease",
+    "detail": "Brazilian physician Carlos Chagas achieved a unique feat in 1909 by identifying the pathogen, its insect vector, its animal reservoirs, and its clinical manifestations all by himself. Acute infection can produce Romaña's sign—painless unilateral eyelid swelling near the bite site.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-063",
+    "category": "science",
+    "question": "What is the formal medical name for \"river blindness,\" the filarial parasitic disease transmitted by blackflies of the genus Simulium?",
+    "answer": "Onchocerciasis",
+    "detail": "Microfilariae of the nematode Onchocerca volvulus migrate through skin and ocular tissue, where dying larvae trigger intense inflammation that scars the cornea. Mass annual distribution of ivermectin—whose discovery earned William Campbell and Satoshi Ōmura a share of the 2015 Nobel Prize—has eliminated transmission in several countries.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-064",
+    "category": "science",
+    "question": "Screened in newborns worldwide via the Guthrie heel-prick blood spot test, what autosomal recessive metabolic disorder stems from deficiency of the enzyme phenylalanine hydroxylase?",
+    "answer": "Phenylketonuria",
+    "detail": "Identified by Norwegian physician Ivar Asbjørn Følling in 1934 from the musty odor of phenylacetic acid in patients' urine, untreated PKU causes severe intellectual disability. Early initiation of a strict low-phenylalanine diet—avoiding high-protein foods and the sweetener aspartame—enables normal cognitive development.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-065",
+    "category": "science",
+    "question": "Mutations in what X-linked master transcription factor gene cause autoimmune IPEX syndrome in humans and the \"scurfy\" mouse phenotype, a discovery that earned Mary Brunkow and Fred Ramsdell (with Shimon Sakaguchi) the 2025 Nobel Prize in Physiology or Medicine?",
+    "answer": "FOXP3",
+    "detail": "Brunkow and Ramsdell mapped the Foxp3 gene in 2001, and subsequent work linked it directly to the CD4+CD25+ regulatory T cells (Tregs) that Sakaguchi had identified in 1995. Together, their discoveries established how peripheral immune tolerance restrains self-reactive lymphocytes from attacking healthy tissues.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-066",
+    "category": "science",
+    "question": "What is the least abundant of the five human immunoglobulin classes in normal blood serum, binding to high-affinity Fc receptors on mast cells and basophils to drive anaphylaxis and defense against helminths?",
+    "answer": "IgE",
+    "detail": "Independently discovered in 1966–67 by Kimishige and Teruko Ishizaka alongside Gunnar Johansson and Hans Bennich, IgE triggers rapid degranulation and histamine release when cross-linked by allergens. The monoclonal antibody omalizumab treats severe allergic asthma by neutralizing circulating IgE.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-067",
+    "category": "science",
+    "question": "Secreted across epithelial surfaces largely as a J-chain-linked dimer protected by a secretory component, which immunoglobulin class is the predominant antibody in human saliva, tears, gut mucus, and breast milk?",
+    "answer": "IgA",
+    "detail": "More IgA is synthesized daily in the human body than all other antibody isotypes combined, neutralizing pathogens at mucosal portals without triggering tissue-damaging complement activation. Selective IgA deficiency is the most common primary immunodeficiency in humans, though many affected individuals remain asymptomatic.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-068",
+    "category": "science",
+    "question": "Known specifically in humans as the HLA (human leukocyte antigen) system and located on the short arm of chromosome 6, what polymorphic gene complex encodes the cell-surface molecules that present peptide fragments to T cells?",
+    "answer": "Major histocompatibility complex",
+    "detail": "MHC class I molecules display intracellular peptides to CD8+ cytotoxic T cells, while MHC class II molecules present extracellular antigens to CD4+ helper T cells. Its extreme genetic diversity—elucidated by 1980 Nobel laureates Benacerraf, Dausset, and Snell—protects populations from novel pathogens while complicating organ transplant matching.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-069",
+    "category": "science",
+    "question": "Named by Paul Ehrlich in the 1890s because its heat-labile plasma proteins aided the bactericidal action of antibodies, what cascade of over 30 proteins culminates in assembling the pore-forming membrane attack complex?",
+    "answer": "Complement system",
+    "detail": "Activated through classical, lectin, or alternative pathways, the cascade cleaves central component C3 to opsonize microbes, recruit phagocytes via anaphylatoxins, and punch lytic holes (C5b–C9) into bacterial membranes. Deficiencies in terminal complement proteins carry a striking predisposition to recurrent Neisseria meningitis.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-070",
+    "category": "science",
+    "question": "Which transmembrane glycoprotein co-receptor expressed on helper T lymphocytes serves as the primary cellular docking receptor bound by HIV-1's gp120 envelope protein?",
+    "answer": "CD4",
+    "detail": "Entry of HIV-1 also requires a chemokine co-receptor, typically CCR5 or CXCR4; individuals homozygous for the CCR5-Δ32 deletion are highly resistant to infection. Falling peripheral CD4+ T-cell counts below 200 cells per microliter remain a core clinical threshold defining AIDS.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-071",
+    "category": "science",
+    "question": "First FDA-approved in 2017 with tisagenlecleucel (Kymriah) for refractory pediatric acute lymphoblastic leukemia, what living-drug immunotherapy genetically engineers a patient's own T cells to recognize tumor markers like CD19?",
+    "answer": "CAR-T cell therapy",
+    "detail": "Short for chimeric antigen receptor T-cell therapy, the approach fuses an antibody's antigen-binding domain to intracellular T-cell signaling motifs so engineered cells kill cancer without requiring MHC presentation. Pioneered by Zelig Eshhar, Carl June, Michel Sadelain, and others, its most serious acute toxicity is cytokine release syndrome.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-072",
+    "category": "science",
+    "question": "Named after a fruit-fly developmental gene whose German moniker means \"amazing\" or \"wild,\" what family of pattern-recognition receptors detects conserved microbial molecules to trigger human innate immunity?",
+    "answer": "Toll-like receptors",
+    "detail": "Bruce Beutler and Jules Hoffmann shared part of the 2011 Nobel Prize after showing that Toll-like receptors—such as TLR4 sensing bacterial lipopolysaccharide—act as frontline sentinels of the innate immune system. Their activation switches on NF-κB signaling and bridges innate recognition to adaptive T- and B-cell responses.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-073",
+    "category": "science",
+    "question": "By fusing a single antibody-producing B lymphocyte with an immortal myeloma cell to form a hybridoma, Georges Köhler and César Milstein won the 1984 Nobel Prize for creating a scalable way to produce what?",
+    "answer": "Monoclonal antibodies",
+    "detail": "Because every cell in a hybridoma clone descends from one parent B cell, the resulting antibodies are homogeneous and bind a single identical epitope. Today, monoclonal antibodies—identifiable by the suffix \"-mab\"—form the backbone of targeted therapies for cancer, autoimmune disease, and infectious illnesses.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-074",
+    "category": "science",
+    "question": "Discovered in 1992 by Tasuku Honjo—earning him a share of the 2018 Nobel Prize alongside James Allison's CTLA-4—what inhibitory immune-checkpoint receptor on T cells is blocked by cancer drugs like pembrolizumab and nivolumab?",
+    "answer": "PD-1",
+    "detail": "Programmed cell death protein 1 normally acts as a brake on T cells when engaged by PD-L1 on healthy tissues, preventing autoimmunity. Many tumors hijack this pathway by overexpressing PD-L1, so checkpoint-inhibitor antibodies \"release the brakes\" to restore antitumor T-cell killing.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-075",
+    "category": "science",
+    "question": "Elucidated by 1987 Nobel laureate Susumu Tonegawa and catalyzed by the RAG1 and RAG2 enzymes, what somatic DNA-shuffling process in developing B and T lymphocytes generates billions of distinct antigen receptors from a limited genome?",
+    "answer": "V(D)J recombination",
+    "detail": "By randomly cutting and splicing together Variable, Diversity, and Joining gene segments—while adding imprecise junctional nucleotides—developing lymphocytes bypass the old paradox of how finite human DNA could encode antibodies for virtually any pathogen. Complete loss of RAG1 or RAG2 causes severe combined immunodeficiency (SCID).",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-076",
+    "category": "science",
+    "question": "Predating Edward Jenner's cowpox vaccine and popularized in Britain in 1721 by Lady Mary Wortley Montagu after witnessing it in the Ottoman Empire, what term describes deliberate inoculation with live material from smallpox pustules?",
+    "answer": "Variolation",
+    "detail": "Named from variola, the Latin term for smallpox, the technique had been practiced for centuries in China, India, and the Ottoman world, typically cutting fatality rates from around 30 percent to 1–2 percent. Unlike Jenner's later vaccination, variolated recipients could still spark full-blown smallpox outbreaks in unvaccinated contacts.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-077",
+    "category": "science",
+    "question": "Originally marketed as a rat poison after its chemical precursor dicoumarol was traced to moldy sweet clover killing cattle, what oral anticoagulant inhibits vitamin K epoxide reductase?",
+    "answer": "Warfarin",
+    "detail": "Synthesized in 1948 by Karl Paul Link's laboratory and named for the Wisconsin Alumni Research Foundation plus \"-arin\" from coumarin, it entered clinical medicine in 1954 and was famously prescribed to President Dwight D. Eisenhower after his 1955 heart attack. Patients taking it must monitor their blood clotting via the International Normalized Ratio (INR).",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-078",
+    "category": "science",
+    "question": "Developed in the early 1960s by Scottish pharmacologist Sir James Black—contributing to his 1988 Nobel Prize—what drug became the first clinically successful beta-blocker?",
+    "answer": "Propranolol",
+    "detail": "Rather than screening compounds at random, Black rationally designed propranolol to block beta-adrenergic receptors and reduce myocardial oxygen demand in angina pectoris. He later repeated the feat for H2 histamine receptors with cimetidine, revolutionizing peptic ulcer treatment.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-079",
+    "category": "science",
+    "question": "Isolated from a Norwegian soil fungus (Tolypocladium inflatum) collected by a Sandoz employee on vacation in 1969, what calcineurin-inhibiting immunosuppressant revolutionized solid-organ transplantation in the 1980s?",
+    "answer": "Cyclosporine",
+    "detail": "Jean-François Borel recognized its selective suppression of T-lymphocyte interleukin-2 transcription without wiping out bone marrow, and Roy Calne pioneered its clinical use. Following FDA approval in 1983, one-year survival rates for kidney, liver, and heart transplants leaped dramatically.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-080",
+    "category": "science",
+    "question": "Sold as Taxol and originally isolated from the bark of the Pacific yew tree (Taxus brevifolia), what chemotherapy agent kills dividing cancer cells by hyper-stabilizing microtubules so they cannot disassemble?",
+    "answer": "Paclitaxel",
+    "detail": "Monroe Wall and Mansukh Wani isolated the compound in 1967, and Susan Horwitz uncovered its unique antimitotic mechanism in 1979. Because harvesting enough bark for a single patient originally required sacrificing several slow-growing yew trees, semisynthesis from renewable European yew needles solved the supply crisis.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-081",
+    "category": "science",
+    "question": "Derived from deadly nightshade (Atropa belladonna), what competitive muscarinic acetylcholine receptor antagonist is the primary frontline antidote for organophosphate nerve-agent poisoning?",
+    "answer": "Atropine",
+    "detail": "In organophosphate or sarin poisoning, blocked acetylcholinesterase causes lethal cholinergic overstimulation; atropine blocks muscarinic receptors to dry drowning airway secretions while oximes like pralidoxime reactivate the enzyme. Renaissance women famously used belladonna drops to dilate their pupils, giving the plant its \"beautiful lady\" name.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-082",
+    "category": "science",
+    "question": "Inspired by a 4th-century Chinese medical handbook advising cold extraction of sweet wormwood (Artemisia annua), Tu Youyou won a share of the 2015 Nobel Prize for isolating what landmark antimalarial compound?",
+    "answer": "Artemisinin",
+    "detail": "Working under China's secret Project 523 during the Vietnam War, Tu realized conventional boiling destroyed the active ingredient and switched to low-temperature ether extraction in 1971–72. Artemisinin-based combination therapies (ACTs) remain the global standard of care against chloroquine-resistant Plasmodium falciparum.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-083",
+    "category": "science",
+    "question": "Kept off the U.S. market by FDA reviewer Frances Oldham Kelsey after causing thousands of cases of limb-shortening phocomelia worldwide, what notorious 1957 sedative was later repurposed to treat multiple myeloma and leprosy complications?",
+    "answer": "Thalidomide",
+    "detail": "Marketed in West Germany as Contergan for insomnia and morning sickness, thalidomide disrupts limb-bud angiogenesis and degrades key developmental transcription factors via the cereblon E3 ubiquitin ligase. Its teratogenicity prompted the 1962 Kefauver–Harris Amendments requiring strict proof of drug safety and efficacy.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-084",
+    "category": "science",
+    "question": "Marketed under brand names including Ozempic and Wegovy, what synthetic peptide drug mimics the incretin hormone GLP-1 to stimulate glucose-dependent insulin release and curb appetite?",
+    "answer": "Semaglutide",
+    "detail": "Engineered by Novo Nordisk with a fatty-acid side chain that binds serum albumin, semaglutide resists rapid breakdown by the DPP-4 enzyme, extending native GLP-1's two-minute half-life to roughly a week. Originally approved for type 2 diabetes in 2017, it transformed obesity and cardiometabolic medicine in the 2020s.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-085",
+    "category": "science",
+    "question": "Extracted from the autumn crocus (Colchicum autumnale) and used since antiquity, what tubulin-binding alkaloid treats acute gout flares and familial Mediterranean fever by halting neutrophil migration?",
+    "answer": "Colchicine",
+    "detail": "By preventing microtubule polymerization inside white blood cells, colchicine dampens the NLRP3 inflammasome cascade triggered by uric acid crystals in joints. In 2023, low-dose colchicine also became the first anti-inflammatory drug specifically approved by the FDA to reduce cardiovascular events in coronary artery disease.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-086",
+    "category": "science",
+    "question": "Derived from the woolly foxglove (Digitalis lanata), what cardiac glycoside strengthens heart muscle contraction by inhibiting the sodium–potassium ATPase pump in cardiomyocytes?",
+    "answer": "Digoxin",
+    "detail": "Inhibiting the Na+/K+ pump raises intracellular sodium, slowing sodium–calcium exchange and increasing intracellular calcium stores for stronger systole. English physician William Withering published the classic 1785 treatise on foxglove for \"dropsy\" (heart-failure edema), and toxicity can famously produce yellow-green visual halos (xanthopsia).",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-087",
+    "category": "science",
+    "question": "Also known as arsphenamine or Compound 606, what organoarsenic drug introduced in 1910 by Paul Ehrlich and Sahachiro Hata became the first effective chemotherapeutic treatment for syphilis?",
+    "answer": "Salvarsan",
+    "detail": "Embodying Ehrlich's concept of the \"magic bullet\" (Magische Kugel), it selectively targeted the spirochete Treponema pallidum with far lower toxicity than older mercury regimens. Although superseded by penicillin in the 1940s, Salvarsan launched the entire field of synthetic antimicrobial chemotherapy.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-088",
+    "category": "science",
+    "question": "Traced chemically to guanidine compounds in French lilac (Galega officinalis), what biguanide drug is the world's most widely prescribed first-line oral medication for type 2 diabetes?",
+    "answer": "Metformin",
+    "detail": "Synthesized in 1922 and brought into clinical practice in France in 1957 by Jean Sterne as \"Glucophage\" (glucose eater), metformin lowers blood sugar chiefly by suppressing hepatic gluconeogenesis and activating AMP-activated protein kinase without causing hypoglycemia. It was not approved in the United States until 1994 due to earlier fears surrounding a related drug, phenformin.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-089",
+    "category": "science",
+    "question": "Secreted primarily by peritubular interstitial cells of the kidney in response to cellular hypoxia, what glycoprotein hormone stimulates red blood cell production in bone marrow?",
+    "answer": "Erythropoietin",
+    "detail": "Commonly abbreviated EPO, its oxygen-sensing regulation via hypoxia-inducible factor (HIF) earned William Kaelin, Peter Ratcliffe, and Gregg Semenza the 2019 Nobel Prize. Recombinant human EPO transformed anemia treatment in chronic kidney disease while becoming notorious as an illicit blood-doping agent in endurance cycling.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-090",
+    "category": "science",
+    "question": "Discovered in 1994 by Jeffrey Friedman and colleagues through positional cloning of genetically obese ob/ob mice, what hormone secreted by adipose tissue signals long-term energy stores to the hypothalamus?",
+    "answer": "Leptin",
+    "detail": "Named from the Greek leptos (\"thin\"), circulating leptin levels rise with body fat mass to inhibit appetite-driving NPY/AgRP neurons and promote satiety. While leptin injections cure rare congenital leptin deficiency, most common human obesity is marked by high leptin levels coupled with central leptin resistance.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-091",
+    "category": "science",
+    "question": "Identified in 1999 by Masayasu Kojima and Kenji Kangawa and secreted mainly by cells in the empty stomach fundus, what \"hunger hormone\" simultaneously stimulates appetite and pituitary growth-hormone release?",
+    "answer": "Ghrelin",
+    "detail": "Its name combines the Proto-Indo-European root ghre (\"to grow\") with \"growth hormone release-inducing.\" Plasma ghrelin spikes sharply just before meals and plunges after eating—and its suppression helps explain the durable weight loss seen after sleeve gastrectomy surgery.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-092",
+    "category": "science",
+    "question": "Secreted by I cells of the duodenum and jejunum when dietary fats and amino acids arrive from the stomach, what peptide hormone triggers gallbladder contraction and pancreatic enzyme release?",
+    "answer": "Cholecystokinin",
+    "detail": "Abbreviated CCK—from Greek roots meaning \"to move the bile sac\"—it also relaxes the sphincter of Oddi, slows gastric emptying, and acts on vagal afferents to signal short-term satiety. Historically, pancreozymin was thought to be a separate hormone until biochemists proved it was identical to CCK.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-093",
+    "category": "science",
+    "question": "Synthesized in the zona glomerulosa of the adrenal cortex as the final effector of the renin–angiotensin system, what steroid hormone increases blood pressure by stimulating renal sodium reabsorption and potassium excretion?",
+    "answer": "Aldosterone",
+    "detail": "Isolated in 1953 by Sylvia and James Tait, aldosterone is the body's principal mineralocorticoid, acting on principal cells of the renal collecting duct to upregulate epithelial sodium channels (ENaC). Autonomous overproduction by an adrenal adenoma causes Conn's syndrome, a surgically curable cause of secondary hypertension.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-094",
+    "category": "science",
+    "question": "Produced by both the hypothalamus and the delta cells of the pancreatic islets, what broadly inhibitory peptide hormone suppresses secretion of growth hormone, insulin, glucagon, and gastrin?",
+    "answer": "Somatostatin",
+    "detail": "Isolated from sheep hypothalami in 1973 by Roger Guillemin's group, somatostatin acts as an endocrine \"universal brake\" throughout the nervous and digestive systems. Its long-acting synthetic analog octreotide is used clinically to treat acromegaly, carcinoid syndrome, and acute variceal bleeding.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-095",
+    "category": "science",
+    "question": "Named from the Danish word Koagulation by its 1943 Nobel Prize–winning discoverer Henrik Dam, which fat-soluble vitamin is an essential cofactor for gamma-carboxylating hepatic clotting factors II, VII, IX, and X?",
+    "answer": "Vitamin K",
+    "detail": "Dam noticed severe subcutaneous hemorrhages in chicks raised on a cholesterol-free diet in 1929, and Edward Doisy later elucidated the vitamin's chemical structure to share the 1943 Nobel Prize. Because newborns have sterile guts and low placental transfer, routine neonatal vitamin K injections prevent fatal hemorrhagic disease of the newborn.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-096",
+    "category": "science",
+    "question": "Formerly termed vitamin H and essential as a coenzyme for carboxylase enzymes, which B vitamin can be depleted by eating large quantities of raw egg whites containing the binding protein avidin?",
+    "answer": "Biotin",
+    "detail": "Also designated vitamin B7, biotin forms one of the strongest non-covalent bonds known in biology when bound by avidin—a property widely exploited in molecular biology assays. Cooking egg whites denatures avidin, preventing \"egg-white injury\" and its accompanying alopecia and dermatitis.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-097",
+    "category": "science",
+    "question": "Secreted by the parafollicular (C) cells of the thyroid gland, what 32-amino-acid peptide hormone lowers blood calcium by directly inhibiting bone-resorbing osteoclasts?",
+    "answer": "Calcitonin",
+    "detail": "Discovered in 1962 by Douglas Harold Copp, calcitonin opposes parathyroid hormone to \"tone down\" serum calcium levels, though its long-term role in adult human calcium homeostasis is relatively minor. Elevated serum calcitonin is a crucial tumor marker for medullary thyroid carcinoma, which arises from C cells.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-098",
+    "category": "science",
+    "question": "Synthesized in the hypothalamus and released from the posterior pituitary, what nine-amino-acid peptide inserts aquaporin-2 water channels into renal collecting ducts—and causes central diabetes insipidus when deficient?",
+    "answer": "Vasopressin",
+    "detail": "Also called arginine vasopressin or antidiuretic hormone (ADH), it conserves body water in response to elevated blood osmolality and constricts arterioles at high concentrations. Vincent du Vigneaud won the 1955 Nobel Prize in Chemistry for isolating and synthesizing both vasopressin and oxytocin.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-099",
+    "category": "science",
+    "question": "Coining the term \"prion\" in 1982 for a nucleic-acid-free infectious protein, which American neurologist won the sole 1997 Nobel Prize in Physiology or Medicine?",
+    "answer": "Stanley Prusiner",
+    "detail": "Initially met with intense skepticism for challenging the dogma that all infectious agents require DNA or RNA, Prusiner demonstrated that misfolded scrapie prion protein (PrPSc) templates the conversion of normal cellular PrPC into toxic aggregates. His work explained transmissible spongiform encephalopathies including BSE and Creutzfeldt–Jakob disease.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-100",
+    "category": "science",
+    "question": "To prove that the bacterium Helicobacter pylori causes gastritis and peptic ulcers, which Australian physician famously drank a broth culture of the organism in 1984 before winning the 2005 Nobel Prize with Robin Warren?",
+    "answer": "Barry Marshall",
+    "detail": "Unable to infect animal models and frustrated by medical orthodoxy blaming ulcers on stress and spicy food, Marshall fulfilled Koch's postulates on himself, developing acute gastritis within days before curing himself with antibiotics. Their discovery turned a chronic, often surgical condition into one curable with a short course of antibiotics and acid suppression.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-101",
+    "category": "science",
+    "question": "Which Hungarian-born biochemist, after enduring demotion and years of rejected grants at the University of Pennsylvania, partnered with Drew Weissman to win the 2023 Nobel Prize for nucleoside modifications enabling mRNA vaccines?",
+    "answer": "Katalin Karikó",
+    "detail": "In their landmark 2005 paper, Karikó and Weissman showed that replacing uridine with pseudouridine stops synthetic mRNA from activating Toll-like receptors and triggering destructive inflammation while dramatically boosting protein translation. That insight became the technical cornerstone of the Pfizer–BioNTech and Moderna COVID-19 vaccines.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-102",
+    "category": "science",
+    "question": "First identified through the lin-4 developmental gene in Caenorhabditis elegans in 1993, what class of tiny non-coding RNA molecules earned Victor Ambros and Gary Ruvkun the 2024 Nobel Prize in Physiology or Medicine?",
+    "answer": "MicroRNA",
+    "detail": "Roughly 22 nucleotides long, microRNAs bind complementary sequences in messenger RNAs to silence or degrade them, adding an unexpected layer of post-transcriptional gene regulation. Initially dismissed as a worm-specific quirk, thousands of microRNAs are now known to control human development, physiology, and cancer pathways.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-103",
+    "category": "science",
+    "question": "Which Japanese stem-cell biologist demonstrated in 2006 that introducing just four transcription factors—Oct4, Sox2, Klf4, and c-Myc—can reprogram mature adult fibroblasts into induced pluripotent stem cells, earning a share of the 2012 Nobel Prize?",
+    "answer": "Shinya Yamanaka",
+    "detail": "Starting from a candidate list of 24 genes, Yamanaka narrowed the cocktail to the four \"Yamanaka factors,\" proving adult mammalian cells can be reverted to an embryonic-like state without destroying embryos. He shared the 2012 Nobel Prize with John Gurdon, who had pioneered somatic nuclear transfer in frogs in 1962.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scmb-104",
+    "category": "science",
+    "question": "Working in the maternity clinics of Vienna General Hospital in 1847, which Hungarian obstetrician slashed maternal mortality from childbed fever by mandating handwashing in chlorinated lime solution before deliveries?",
+    "answer": "Ignaz Semmelweis",
+    "detail": "Semmelweis noticed that mothers delivered by medical students coming straight from autopsy rooms died of puerperal fever at several times the rate of those attended by midwives. Unable to offer a germ-theory explanation before Pasteur, he was ostracized by Vienna's medical establishment and died in an asylum in 1865.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-105",
+    "category": "science",
+    "question": "Refuting the prevailing miasma theory during London's deadly 1854 Soho cholera outbreak, which English physician mapped cases to trace the epidemic to the contaminated Broad Street water pump?",
+    "answer": "John Snow",
+    "detail": "Also a pioneering anesthesiologist who administered chloroform to Queen Victoria during childbirth, Snow persuaded parish officials to remove the Broad Street pump handle as the outbreak waned. His subsequent \"Grand Experiment\" comparing London water companies cemented his legacy as a founder of modern epidemiology.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-106",
+    "category": "science",
+    "question": "Who coined the term \"antibiotic\" and won the sole 1952 Nobel Prize in Physiology or Medicine for discovering streptomycin, the first effective drug against tuberculosis—despite a bitter legal dispute with his graduate student Albert Schatz?",
+    "answer": "Selman Waksman",
+    "detail": "Working at Rutgers University, Waksman systematically screened soil actinomycetes, yielding more than 20 antimicrobials including streptomycin and neomycin. Schatz actually isolated streptomycin in October 1943, and a 1950 lawsuit legally recognized him as co-discoverer with a share of royalties—though the Nobel committee honored Waksman alone.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-107",
+    "category": "science",
+    "question": "Forbidden by the Nazi regime from accepting his 1939 Nobel Prize until 1947, which German pathologist discovered Prontosil, the first commercially available sulfonamide antibacterial drug?",
+    "answer": "Gerhard Domagk",
+    "detail": "Testing red azo dyes at IG Farben in 1932, Domagk found that Prontosil cured mice of lethal streptococcal infections and famously used an experimental dose in 1935 to save his six-year-old daughter Hildegarde from septicemia. French researchers soon showed that the body cleaves Prontosil into its active metabolite, sulfanilamide.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-108",
+    "category": "science",
+    "question": "Honored for developing serum antitoxin therapy against diphtheria, which German physiologist won the very first Nobel Prize in Physiology or Medicine in 1901?",
+    "answer": "Emil von Behring",
+    "detail": "Working alongside Japanese bacteriologist Kitasato Shibasaburō in Robert Koch's Berlin institute in 1890, Behring showed that cell-free serum from immunized animals could passively neutralize diphtheria and tetanus toxins. Many historians still regard Kitasato's omission from the inaugural 1901 prize as an early Nobel oversight.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-109",
+    "category": "science",
+    "question": "Fired from his hospital post after secretly threading a urinary catheter from his own elbow vein into his right atrium under X-ray in 1929, which German physician shared the 1956 Nobel Prize for pioneering cardiac catheterization?",
+    "answer": "Werner Forssmann",
+    "detail": "Tricking a surgical nurse into strapping him down before unlocking himself to perform the procedure, Forssmann walked downstairs to the X-ray room with 65 centimeters of tubing inside his chest to photograph the tip in his heart. Abandoned in Germany for years, his method was later developed clinically by co-laureates André Cournand and Dickinson Richards.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scmb-110",
+    "category": "science",
+    "question": "Which German virologist won half of the 2008 Nobel Prize in Physiology or Medicine for proving that human papillomaviruses cause cervical cancer, paving the way for HPV vaccines?",
+    "answer": "Harald zur Hausen",
+    "detail": "Breaking with 1970s orthodoxy that suspected herpes simplex virus, zur Hausen's team isolated HPV-16 and HPV-18 DNA directly from cervical cancer biopsies in 1983–84. He shared the 2008 prize with Françoise Barré-Sinoussi and Luc Montagnier, who were honored for discovering HIV.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  }
+]

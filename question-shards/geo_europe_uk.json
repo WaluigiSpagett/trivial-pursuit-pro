@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "geeu-001",
+    "category": "geography",
+    "question": "Which European national capital is the only one in the world whose city limits border two other sovereign states directly?",
+    "answer": "Bratislava",
+    "detail": "Positioned in southwestern Slovakia along the Danube, Bratislava shares municipal boundaries directly with both Austria and Hungary. The tripoint where the three countries meet sits just south of its Čunovo borough.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-002",
+    "category": "geography",
+    "question": "Standing at roughly 657 metres above sea level on the Meseta Central, which city is the highest-elevation national capital in the European Union?",
+    "answer": "Madrid",
+    "detail": "While Andorra la Vella is Europe's highest national capital overall, Andorra is outside the EU; among member states, Madrid sits more than 100 metres higher than runner-up Sofia.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-003",
+    "category": "geography",
+    "question": "While Podgorica serves as the administrative capital of Montenegro, which historic city at the foot of Mount Lovćen holds the constitutional title of Old Royal Capital?",
+    "answer": "Cetinje",
+    "detail": "Founded in the 15th century as a mountain refuge against Ottoman expansion, Cetinje remains the official seat of the President of Montenegro and houses its historic royal palaces and former foreign embassies.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-004",
+    "category": "geography",
+    "question": "Which European national capital grew from the Celtic and Roman fortified settlement of Singidunum at the confluence of the Sava and Danube rivers?",
+    "answer": "Belgrade",
+    "detail": "Commanding the ridge now crowned by Kalemegdan Fortress, Roman Singidunum guarded the Danube frontier before Slavic settlers later named the city Beograd, meaning 'White City'.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-005",
+    "category": "geography",
+    "question": "Known historically in German as Laibach and built over the Roman colony of Emona, which European national capital lies in a basin between the Alps and the Karst Plateau?",
+    "answer": "Ljubljana",
+    "detail": "Ljubljana served as the capital of the Habsburg duchy of Carniola under the name Laibach before becoming Slovenia's capital, with Roman Emona's wall remnants still visible downtown.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-006",
+    "category": "geography",
+    "question": "While Bern is Switzerland's federal city and seat of government, which city on Lake Geneva serves as the official seat of the Federal Supreme Court of Switzerland?",
+    "answer": "Lausanne",
+    "detail": "Switzerland deliberately distributes its federal institutions across linguistic regions, placing the parliament and executive in German-speaking Bern and the highest court in French-speaking Lausanne since 1875.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-007",
+    "category": "geography",
+    "question": "Which Baltic national capital was officially known in German, Russian, and English as Reval until Estonian independence in 1918?",
+    "answer": "Tallinn",
+    "detail": "Derived from the ancient county of Rävala, the name Reval persisted through Danish, Teutonic, Swedish, and Russian rule until the Estonian name Tallinn—often linked to 'Danish town'—became official.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-008",
+    "category": "geography",
+    "question": "Before Lisbon became the capital of Portugal in 1255, which historic university city on the Mondego River served as the kingdom's capital?",
+    "answer": "Coimbra",
+    "detail": "Coimbra was the capital of Portugal for over a century from 1131 and later became home to the University of Coimbra, founded in 1290 and one of Europe's oldest continuously operating universities.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-009",
+    "category": "geography",
+    "question": "Which port city on the Argolic Gulf served as the capital of the newly independent Kingdom of Greece until the seat of government moved to Athens in 1834?",
+    "answer": "Nafplio",
+    "detail": "Dominated by the Venetian Palamidi fortress, Nafplio welcomed King Otto in 1833 and functioned as Greece's capital after the War of Independence before Athens was chosen for its classical prestige.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-010",
+    "category": "geography",
+    "question": "Which city in northeastern Romania served as the capital of the Principality of Moldavia for nearly three centuries and briefly as Romania's wartime capital from 1916 to 1918?",
+    "answer": "Iași",
+    "detail": "Located near the Prut River border with Moldova, Iași hosted the Romanian royal court and government after Central Powers forces occupied Bucharest during World War I.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-011",
+    "category": "geography",
+    "question": "Which city in southwestern Finland was the country's oldest urban centre and served as the capital of the Grand Duchy of Finland until Tsar Alexander I moved the capital to Helsinki in 1812?",
+    "answer": "Turku",
+    "detail": "Known in Swedish as Åbo, Turku had been Finland's administrative heart under Swedish rule, so Russia relocated the capital east to Helsinki to weaken Stockholm's influence and sit closer to St Petersburg.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-012",
+    "category": "geography",
+    "question": "Known historically in German as Breslau, which Polish city on the Oder River is the traditional capital of Silesia and spans a dozen river islands linked by over a hundred bridges?",
+    "answer": "Wrocław",
+    "detail": "Transferred from Germany to Poland at the 1945 Potsdam Conference, Wrocław was rebuilt after devastating siege damage and remains Lower Silesia's cultural and economic hub.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-013",
+    "category": "geography",
+    "question": "Situated on the eastern shore of Lake Lugano, which Italian municipality is an exclave completely surrounded by the Swiss canton of Ticino?",
+    "answer": "Campione d'Italia",
+    "detail": "Separated from the Italian province of Como by less than a kilometre of Swiss territory, Campione d'Italia uses Swiss francs in daily life alongside euros and entered the EU customs territory in 2020.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-014",
+    "category": "geography",
+    "question": "Which Catalan town in the Pyrenees is a Spanish exclave completely surrounded by the French department of Pyrénées-Orientales, a legal quirk of the 1659 Treaty of the Pyrenees?",
+    "answer": "Llívia",
+    "detail": "The 1659 treaty ceded 33 villages of northern Cerdanya to France, but Llívia held a medieval royal charter classifying it as a town ('villa') rather than a village, keeping it under Spanish sovereignty.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-015",
+    "category": "geography",
+    "question": "Located along the High Rhine, which municipality of Baden-Württemberg is a German exclave completely surrounded by Switzerland?",
+    "answer": "Büsingen am Hochrhein",
+    "detail": "Bordered by the Swiss cantons of Schaffhausen, Zürich, and Thurgau, Büsingen belongs politically to Germany but sits inside the Swiss customs area and uses both German and Swiss postal codes.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-016",
+    "category": "geography",
+    "question": "Consisting of 22 separate exclaves inside the Netherlands—several of which contain Dutch counter-enclaves—which Belgian municipality shares an intricate patchwork border with Baarle-Nassau?",
+    "answer": "Baarle-Hertog",
+    "detail": "Stemming from medieval feudal land swaps between the Dukes of Brabant and the Lords of Breda, the boundary zigzags straight through houses, shops, and cafés, with nationality determined by a building's front door.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-017",
+    "category": "geography",
+    "question": "Which uninhabited river island in the Bidasoa River is the world's smallest condominium, alternating sovereignty between France and Spain every six months?",
+    "answer": "Pheasant Island",
+    "detail": "Site of the 1659 Treaty of the Pyrenees negotiations, Pheasant Island (Île des Faisans / Isla de los Faisanes) is administered by Spain from February to July and by France from August to January.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-018",
+    "category": "geography",
+    "question": "Lying immediately north of Vaduz along the Rhine, which industrial municipality is Liechtenstein's most populous as of the 2020s, outnumbering the capital itself?",
+    "answer": "Schaan",
+    "detail": "With roughly 6,000 residents compared to Vaduz's 5,800, Schaan is the principality's commercial powerhouse and headquarters of multinational toolmaker Hilti.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-019",
+    "category": "geography",
+    "question": "Crowned by the iconic Three Towers of Guaita, Cesta, and Montale, what is the name of the Apennine limestone ridge that forms the highest point of San Marino?",
+    "answer": "Monte Titano",
+    "detail": "Rising to 739 metres above the Adriatic coastal plain, Monte Titano's fortified summit and historic centre were inscribed together as a UNESCO World Heritage site in 2008.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-020",
+    "category": "geography",
+    "question": "Nicknamed 'Le Rocher', which historic ward of Monaco sits atop a rocky Mediterranean headland and houses both the Prince's Palace and the Cathedral of Our Lady Immaculate?",
+    "answer": "Monaco-Ville",
+    "detail": "One of the principality's traditional quarters alongside Monte Carlo, La Condamine, and Fontvieille, Monaco-Ville preserves medieval pedestrian lanes atop the promontory seized by François Grimaldi in 1297.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-021",
+    "category": "geography",
+    "question": "Transferred to Belgium under the 1919 Treaty of Versailles, which narrow former railway corridor created five tiny German exclaves completely surrounded by Belgian territory?",
+    "answer": "Vennbahn",
+    "detail": "Even though trains stopped running on the line decades ago and the trackbed became a cycling path, the strip remains sovereign Belgian land, cutting off five small German pockets including Mützenich and Ruitzhof.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-022",
+    "category": "geography",
+    "question": "Standing in the waters of Lake Koltajärvi in Lapland, what is the Swedish name of the concrete cairn marking the international tripoint of Finland, Norway, and Sweden?",
+    "answer": "Treriksröset",
+    "detail": "Built in 1926 ten metres offshore so visitors can walk around it on a wooden boardwalk, Treriksröset marks the world's northernmost point where three countries' borders intersect.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-023",
+    "category": "geography",
+    "question": "Which Adriatic resort town gives Bosnia and Herzegovina its sole 20-kilometre coastline, historically separating Croatia's Dubrovnik region into an exclave until the Pelješac Bridge opened in 2022?",
+    "answer": "Neum",
+    "detail": "This coastal corridor traces back to the 1699 Treaty of Karlowitz, when the Republic of Ragusa ceded strips of land to the Ottoman Empire as a buffer against Venice.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-024",
+    "category": "geography",
+    "question": "Prized for its rich zinc mine and briefly proposed as an Esperanto-speaking state, which 3.5-square-kilometre neutral territory existed from 1816 to 1919 where Prussia, the Netherlands, and later Belgium met?",
+    "answer": "Neutral Moresnet",
+    "detail": "Administered jointly after the Congress of Vienna failed to resolve ownership of the Vieille Montagne zinc deposit, Neutral Moresnet made the adjacent Vaalserberg a rare quadripoint until Belgium annexed it in 1919.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-025",
+    "category": "geography",
+    "question": "Covering roughly 17,700 square kilometres in northwestern Russia near St Petersburg, what is the largest freshwater lake located entirely within Europe?",
+    "answer": "Lake Ladoga",
+    "detail": "Draining into the Gulf of Finland via the short Neva River, Lake Ladoga is nearly twice the size of Europe's second-largest lake, neighbouring Lake Onega, and formed the frozen 'Road of Life' during the Siege of Leningrad.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-026",
+    "category": "geography",
+    "question": "Rising near the Reschen Pass in South Tyrol and flowing past Bolzano, Trento, and Verona to the Adriatic, which river is Italy's second-longest after the Po?",
+    "answer": "Adige",
+    "detail": "Known in German as the Etsch, the 410-kilometre Adige gives its name to the autonomous region of Trentino-Alto Adige and enters the Adriatic just north of the Po Delta.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-027",
+    "category": "geography",
+    "question": "Which major Central European river rises in the Krkonoše Mountains of the Czech Republic and flows past Dresden, Magdeburg, and Hamburg to empty into the North Sea at Cuxhaven?",
+    "answer": "Elbe",
+    "detail": "Called the Labe in Czech, the 1,094-kilometre Elbe is the only major river rising in Czechia that reaches the North Sea, and its stretch near Torgau marked the 1945 link-up of US and Soviet armies.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-028",
+    "category": "geography",
+    "question": "Which major Iberian river forms two separate stretches of the Spain–Portugal border and famously disappears underground into karst aquifers in La Mancha?",
+    "answer": "Guadiana",
+    "detail": "Flowing 744 kilometres to the Gulf of Cádiz, the Guadiana vanishes in its upper basin before re-emerging at springs known as the Ojos del Guadiana ('Eyes of the Guadiana').",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-029",
+    "category": "geography",
+    "question": "Known in German as the Nord-Ostsee-Kanal, which 98-kilometre artificial waterway across Schleswig-Holstein links the North Sea at Brunsbüttel to the Baltic Sea?",
+    "answer": "Kiel Canal",
+    "detail": "Opened in 1895 as the Kaiser-Wilhelm-Kanal so the German navy could bypass the Danish straits, the canal saves vessels an average of 250 nautical miles around the Jutland Peninsula.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-030",
+    "category": "geography",
+    "question": "Straddling the border between Albania and North Macedonia, which ancient tectonic lake is one of Europe's oldest and deepest lakes and is famous for its endemic trout?",
+    "answer": "Lake Ohrid",
+    "detail": "Estimated at over a million years old and reaching 288 metres deep, Lake Ohrid harbours more than 200 endemic species and is fed largely by underground karst springs from higher Lake Prespa.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-031",
+    "category": "geography",
+    "question": "Together with the Oder, which tributary river defines the southern stretch of the post-1945 international border between Germany and Poland?",
+    "answer": "Lusatian Neisse",
+    "detail": "Rising in the Jizera Mountains of Czechia, the Lusatian Neisse (Nysa Łużycka) joins the Oder near Ratzdorf and splits historic border towns such as Görlitz and Zgorzelec.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-032",
+    "category": "geography",
+    "question": "Engineered by Pierre-Paul Riquet and opened in 1681, which UNESCO-listed French canal connects the Garonne River at Toulouse to the Étang de Thau on the Mediterranean?",
+    "answer": "Canal du Midi",
+    "detail": "Stretching 240 kilometres through Occitanie, the Canal du Midi combined with the Canal de Garonne to create the Canal des Deux Mers, allowing vessels to avoid sailing around Gibraltar.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-033",
+    "category": "geography",
+    "question": "Completed in September 1992 across Bavaria, which 171-kilometre waterway links two major European river basins to create a navigable route from the North Sea to the Black Sea?",
+    "answer": "Rhine–Main–Danube Canal",
+    "detail": "Climbing via sixteen locks over the European Watershed near Hilpoltstein, the canal connects Bamberg on the Main to Kelheim on the Danube, fulfilling an engineering dream dating back to Charlemagne.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-034",
+    "category": "geography",
+    "question": "Straddling the border between Estonia and Russia, which fifth-largest lake in Europe was the frozen site of Alexander Nevsky's 1242 Battle on the Ice?",
+    "answer": "Lake Peipus",
+    "detail": "Known as Peipsi in Estonian and Lake Chudskoye in Russian, the shallow 3,555-square-kilometre lake drains northward into the Gulf of Finland via the Narva River.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-035",
+    "category": "geography",
+    "question": "Reaching a maximum depth of 514 metres in western Norway, what is the deepest lake in Europe?",
+    "answer": "Hornindalsvatnet",
+    "detail": "Because its surface lies only 53 metres above sea level, the glacially carved floor of Hornindalsvatnet plunges 461 metres below sea level in Norway's Vestland and Møre og Romsdal counties.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-036",
+    "category": "geography",
+    "question": "Rising in the Carpathians and flowing south across eastern Hungary and northern Serbia, which 966-kilometre waterway is the longest tributary of the Danube?",
+    "answer": "Tisza",
+    "detail": "While the Sava contributes a greater volume of water, the Tisza leads all Danube tributaries in length, draining the eastern Carpathian Basin before joining the Danube north of Belgrade.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-037",
+    "category": "geography",
+    "question": "Rising to 3,479 metres in Andalusia's Sierra Nevada, what is the highest mountain on the Iberian Peninsula?",
+    "answer": "Mulhacén",
+    "detail": "Named after Muley Hacén, the penultimate Nasrid Sultan of Granada, Mulhacén is mainland Spain's highest peak—second nationally only to Mount Teide in the Canary Islands.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-038",
+    "category": "geography",
+    "question": "At 2,925 metres in Bulgaria's Rila Mountains, which peak is the highest mountain in the entire Balkan Peninsula?",
+    "answer": "Musala",
+    "detail": "Edging out Greece's Mount Olympus by roughly eight metres, Musala takes its name from Ottoman Turkish 'Mus Allah' ('near God') and briefly bore the name Stalin Peak between 1949 and 1962.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-039",
+    "category": "geography",
+    "question": "Rising to 2,655 metres in Slovakia's High Tatras, which peak is the highest mountain in the entire Carpathian range?",
+    "answer": "Gerlachovský štít",
+    "detail": "Frequently shortened to Gerlach, the pyramidal peak was formerly the highest mountain in the Kingdom of Hungary and in Czechoslovakia before Slovakia's independence in 1993.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-040",
+    "category": "geography",
+    "question": "Rising to 2,864 metres in the Julian Alps, which limestone peak is Slovenia's highest mountain and appears stylised on its national flag?",
+    "answer": "Triglav",
+    "detail": "Its Slavic name means 'Three-Headed', reflecting either its triple-peaked silhouette from the Bohinj side or an ancient Slavic deity, and climbing it is regarded as a national rite of passage.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-041",
+    "category": "geography",
+    "question": "Lying at 1,370 metres on the border between Austria's Tyrol and Italy's South Tyrol, which Alpine pass is the lowest major crossing over the main ridge of the Eastern Alps?",
+    "answer": "Brenner Pass",
+    "detail": "Used since Roman times to connect Innsbruck with Verona and the Po Valley, the Brenner Pass carries one of Europe's busiest north-south road and rail corridors, soon to be supplemented by the Brenner Base Tunnel.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-042",
+    "category": "geography",
+    "question": "Standing at 2,469 metres in Jotunheimen National Park, which mountain is the highest peak in Norway and all of Scandinavia?",
+    "answer": "Galdhøpiggen",
+    "detail": "Historically rivalled by neighbouring Glittertind—whose summit glacier once lifted it slightly higher—Galdhøpiggen is unambiguously Northern Europe's tallest peak now that Glittertind's ice cap has melted down.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-043",
+    "category": "geography",
+    "question": "Opened in 2016 at 57 kilometres in length beneath the Lepontine Alps, which Swiss railway tunnel became the world's longest and deepest traffic tunnel?",
+    "answer": "Gotthard Base Tunnel",
+    "detail": "Built under up to 2,450 metres of rock overburden between Erstfeld and Bodio, the twin-bore tunnel provides a flat high-speed rail link across the Alps between Zurich and Milan.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-044",
+    "category": "geography",
+    "question": "Rising to 2,912 metres in the Gran Sasso d'Italia massif of Abruzzo, what is the highest peak of the Apennine Mountains?",
+    "answer": "Corno Grande",
+    "detail": "On the northern flank of Corno Grande sits the Calderone glacier, long counted as the southernmost glacier in Europe, though warming has reduced it to fragmented ice patches.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-045",
+    "category": "geography",
+    "question": "Located in Spain's Almería province in the rain shadow of the Sierra Nevada, which badlands region is mainland Europe's only true desert and hosted dozens of Spaghetti Westerns?",
+    "answer": "Tabernas Desert",
+    "detail": "Receiving under 250 millimetres of annual rainfall, the Tabernas badlands doubled for the American Southwest in classics such as 'The Good, the Bad and the Ugly' and 'Once Upon a Time in the West'.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-046",
+    "category": "geography",
+    "question": "Anchored by Hortobágy National Park on the Great Plain of eastern Hungary, what is the traditional Hungarian name for the vast temperate grassland forming the westernmost outlier of the Eurasian Steppe?",
+    "answer": "Puszta",
+    "detail": "Deriving from a Slavic root meaning 'empty' or 'barren', the Puszta is famed for its traditional herdsmen (csikós), Racka sheep, and Hungarian Grey cattle roaming flat alkali pastures.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-047",
+    "category": "geography",
+    "question": "Bounded by the Danube, Tisza, and Mureș rivers and the Carpathian Mountains, which historic Central European region is divided today among Romania, Serbia, and a corner of Hungary?",
+    "answer": "Banat",
+    "detail": "Formerly a Habsburg frontier province centred on Timișoara, the Banat was partitioned after World War I by the 1920 Treaty of Trianon, with roughly two-thirds going to Romania and one-third to Serbia.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-048",
+    "category": "geography",
+    "question": "At 3,404 metres in the Maladeta massif of Aragon, which peak is the highest mountain in the Pyrenees?",
+    "answer": "Aneto",
+    "detail": "Lying entirely on the Spanish side in Huesca province, Pico de Aneto carries the largest glacier in the Pyrenees and requires climbers to cross the narrow exposed ridge known as the Bridge of Muhammad.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-049",
+    "category": "geography",
+    "question": "Separating Italy's Apulia region from Albania, which roughly 72-kilometre-wide strait connects the Adriatic Sea to the Ionian Sea?",
+    "answer": "Strait of Otranto",
+    "detail": "Named after the Italian port town of Otranto on the Salento peninsula, the strait was the site of the Allied naval blockade known as the Otranto Barrage during World War I.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-050",
+    "category": "geography",
+    "question": "Notorious for strong currents and rocky shoals, which 11-kilometre-wide strait separates the French island of Corsica from the Italian island of Sardinia?",
+    "answer": "Strait of Bonifacio",
+    "detail": "Named after the cliff-top Corsican citadel overlooking its northern shore, the strait links the Tyrrhenian Sea to the western Mediterranean and is strictly regulated against large oil tankers.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-051",
+    "category": "geography",
+    "question": "Described by poet Luís de Camões as 'where the land ends and the sea begins', which granite headland in Portugal's Sintra municipality is the westernmost point of mainland continental Europe?",
+    "answer": "Cabo da Roca",
+    "detail": "Projecting into the Atlantic at 9°29'W roughly 40 kilometres west of Lisbon, Cabo da Roca rises 140 metres above the ocean and was known to the Romans as Promontorium Magnum.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-052",
+    "category": "geography",
+    "question": "While the tourist landmark of North Cape sits on the island of Magerøya, which headland in Norway's Finnmark is the true northernmost point of mainland continental Europe?",
+    "answer": "Cape Nordkinn",
+    "detail": "Known in Norwegian as Kinnarodden, Cape Nordkinn lies at 71°08'N on the Nordkyn Peninsula—roughly 23 kilometres from the nearest road and reachable only by a strenuous hike or boat.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-053",
+    "category": "geography",
+    "question": "Separating the Crimean Peninsula from Russia's Taman Peninsula, which narrow strait provides the sole maritime link between the Black Sea and the Sea of Azov?",
+    "answer": "Kerch Strait",
+    "detail": "Known in antiquity as the Cimmerian Bosporus, the Kerch Strait narrows to roughly four kilometres and has been a major geopolitical flashpoint since Russia annexed Crimea in 2014.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-054",
+    "category": "geography",
+    "question": "Stretching from Den Helder in the Netherlands along Germany's North Sea coast to Esbjerg in Denmark, which UNESCO-listed coastal zone is the world's largest unbroken system of intertidal sand and mud flats?",
+    "answer": "Wadden Sea",
+    "detail": "Sheltered by the Frisian Islands, the Wadden Sea's vast twice-daily mudflats support over ten million migratory birds along the East Atlantic Flyway and allow guided low-tide walks ('wattwandern') to offshore islands.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-055",
+    "category": "geography",
+    "question": "Which strait separating the Danish island of Zealand from the Swedish province of Scania has been spanned since 2000 by a combined road-and-rail bridge and tunnel?",
+    "answer": "Øresund",
+    "detail": "Known in English as The Sound, the Øresund narrows to just four kilometres between Helsingør and Helsingborg, where Denmark collected lucrative Sound Dues from passing ships for over four centuries.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-056",
+    "category": "geography",
+    "question": "Divided today chiefly among Croatia, Slovenia, and a small strip of Italy near Trieste, what is the largest peninsula in the Adriatic Sea?",
+    "answer": "Istria",
+    "detail": "Triangular in shape and famed for its hilltop Venetian towns, truffles, and the Roman amphitheatre at Pula, Istria passed from Austria-Hungary to Italy in 1919 and mostly to Yugoslavia after World War II.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-057",
+    "category": "geography",
+    "question": "Running between southern Norway and northern Denmark's Jutland Peninsula, which strait links the North Sea to the Kattegat?",
+    "answer": "Skagerrak",
+    "detail": "Named after the Danish town of Skagen at Jutland's northern tip, the Skagerrak includes the deep Norwegian Trench and formed the waters just north of the 1916 Battle of Jutland.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-058",
+    "category": "geography",
+    "question": "Located at 36°00'N in Andalusia where the Mediterranean meets the Atlantic, which headland is the southernmost point of mainland continental Europe?",
+    "answer": "Punta de Tarifa",
+    "detail": "Sitting on the causeway-linked Isla de las Palomas at the town of Tarifa, the promontory lies just 14 kilometres across the Strait of Gibraltar from Morocco and is further south than Algiers and Tunis.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-059",
+    "category": "geography",
+    "question": "Sitting at the entrance to the Gulf of Bothnia, which autonomous, demilitarised, monolingually Swedish-speaking archipelago belongs to Finland?",
+    "answer": "Åland Islands",
+    "detail": "With its capital at Mariehamn, Åland's sovereignty was awarded to Finland by the League of Nations in 1921 on the condition that its Swedish language, culture, and neutrality be permanently guaranteed.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-060",
+    "category": "geography",
+    "question": "Covering nearly 3,000 square kilometres in the Baltic Sea and famed for the walled Hanseatic town of Visby, what is Sweden's largest island?",
+    "answer": "Gotland",
+    "detail": "Formed largely of Silurian limestone sculpted into distinctive sea stacks called raukar, Gotland occupies a pivotal strategic position in the central Baltic where Sweden re-established a permanent garrison in 2018.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-061",
+    "category": "geography",
+    "question": "Known in Greek as Kerkyra, which island in the northern Ionian Sea was ruled by Venice for four centuries before becoming a British protectorate until its 1864 union with Greece?",
+    "answer": "Corfu",
+    "detail": "Lying right off the coast of southern Albania, Corfu uniquely retains British-era legacies such as cricket played on its central Spianada square and locally brewed ginger beer ('tsitsibira').",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-062",
+    "category": "geography",
+    "question": "Nicknamed the 'Lighthouse of the Mediterranean', which volcanic island in Italy's Aeolian archipelago has been in almost continuous eruption for over two millennia?",
+    "answer": "Stromboli",
+    "detail": "Rising 924 metres above the Tyrrhenian Sea—and over 2,000 metres from the seabed—Stromboli gave volcanology the term 'Strombolian eruption' for mild, rhythmic bursts of glowing incandescent lava.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-063",
+    "category": "geography",
+    "question": "Born from a submarine volcanic eruption off southern Iceland starting in November 1963, which UNESCO-listed island is closed to tourists so scientists can study ecological colonisation?",
+    "answer": "Surtsey",
+    "detail": "Named after the Norse fire giant Surtr, the island in the Vestmannaeyjar archipelago has shrunk by more than half through wave erosion while serving as a pristine natural laboratory for arriving plants and seabirds.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-064",
+    "category": "geography",
+    "question": "Lying far east of the rest of Denmark in the Baltic Sea—south of Sweden and north of Poland—which granite island is renowned for its four medieval fortified round churches?",
+    "answer": "Bornholm",
+    "detail": "Unlike flat, sandy mainland Denmark, Bornholm sits atop Baltic Shield bedrock and was occupied by Soviet troops until April 1946 after Germany's World War II surrender.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-065",
+    "category": "geography",
+    "question": "Located in the Norwegian Sea roughly 600 kilometres northeast of Iceland, which remote Norwegian island is dominated by Beerenberg, the world's northernmost active subaerial volcano?",
+    "answer": "Jan Mayen",
+    "detail": "Inhabited only by rotating Norwegian meteorological and military staff, Jan Mayen is named after a 17th-century Dutch whaling captain, and its 2,277-metre Beerenberg volcano last erupted in 1985.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-066",
+    "category": "geography",
+    "question": "Home to the capital city of Tórshavn, which is the largest and most populous of the 18 Faroe Islands?",
+    "answer": "Streymoy",
+    "detail": "Meaning 'Island of Currents' in Faroese, Streymoy holds more than 45 percent of the archipelago's population and is linked to neighbouring Eysturoy by both a bridge and the 2020 Eysturoyartunnilin subsea roundabout.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-067",
+    "category": "geography",
+    "question": "Linked to the mainland by a concrete arch bridge since 1980, which Croatian island in Kvarner Bay ties with neighbouring Cres as the largest island in the Adriatic Sea?",
+    "answer": "Krk",
+    "detail": "Both Krk and Cres measure precisely 405.78 square kilometres in official Croatian surveys; Krk is also celebrated as the cradle of Glagolitic literacy, home to the 1100 CE Baška tablet.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-068",
+    "category": "geography",
+    "question": "Famed for the Kaali meteorite crater field and the well-preserved medieval bishop's castle at Kuressaare, which island in the Baltic Sea is Estonia's largest?",
+    "answer": "Saaremaa",
+    "detail": "Covering 2,673 square kilometres at the mouth of the Gulf of Riga, Saaremaa retains juniper-studded coastal pastures, traditional post windmills, and a distinct island dialect.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-069",
+    "category": "geography",
+    "question": "Restored as an independent ceremonial county in 1997 after 23 years inside Leicestershire, England's smallest county of Rutland has which market town as its county town?",
+    "answer": "Oakham",
+    "detail": "Just west of the vast Rutland Water reservoir, Oakham is famous for its Norman Great Hall lined with ornate horseshoes traditionally forfeited by visiting peers of the realm.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-070",
+    "category": "geography",
+    "question": "Which Victorian spa town in mid-Wales serves as the administrative headquarters of Powys, the largest principal area in Wales by land area?",
+    "answer": "Llandrindod Wells",
+    "detail": "Developed in the 19th century around mineral springs in historic Radnorshire, Llandrindod Wells sits centrally within sprawling Powys, which covers nearly a quarter of Wales's total land area.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-071",
+    "category": "geography",
+    "question": "Set in a steep valley on the River Derwent, which former spa town replaced Derby as the administrative headquarters of Derbyshire County Council in 1958?",
+    "answer": "Matlock",
+    "detail": "Derbyshire County Council relocated its headquarters into the vast former Smedley's Hydropathic Establishment overlooking Matlock, leaving Derby as a separate unitary authority since 1997.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-072",
+    "category": "geography",
+    "question": "Standing on the River Chelmer and granted city status in 2012 for Queen Elizabeth II's Diamond Jubilee, which settlement is the county town of Essex?",
+    "answer": "Chelmsford",
+    "detail": "Famous as the birthplace of British radio through Guglielmo Marconi's 1899 wireless factory, Chelmsford has served as Essex's county town since the 13th century.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-073",
+    "category": "geography",
+    "question": "Rather than Salisbury or Swindon, which former woollen-cloth town in the west of the county has served as the administrative county town of Wiltshire since 1889?",
+    "answer": "Trowbridge",
+    "detail": "Chosen for its good railway connections when county councils were created under the Local Government Act 1888, Trowbridge hosts Wiltshire Council while Swindon became an independent unitary authority in 1997.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-074",
+    "category": "geography",
+    "question": "Rather than York or Harrogate, which market town in the Vale of Mowbray serves as the administrative county town of North Yorkshire?",
+    "answer": "Northallerton",
+    "detail": "Located along the historic Great North Road between the Yorkshire Dales and the North York Moors, Northallerton previously served as the county town of the North Riding of Yorkshire.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-075",
+    "category": "geography",
+    "question": "Renowned for its soaring Gothic minster, which market town north of Hull serves as the county town of the East Riding of Yorkshire?",
+    "answer": "Beverley",
+    "detail": "With Kingston upon Hull operating as a separate unitary authority, Beverley has remained the traditional administrative capital of the East Riding since medieval times.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-076",
+    "category": "geography",
+    "question": "Measuring just 19 metres along the River Welland near Stamford, Northamptonshire shares England's shortest ceremonial county boundary with which neighbouring county?",
+    "answer": "Lincolnshire",
+    "detail": "Squeezed tightly between Rutland to the west and Cambridgeshire's City of Peterborough to the east, the Northamptonshire parish of Easton on the Hill barely touches Lincolnshire along the Welland.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-077",
+    "category": "geography",
+    "question": "Nicknamed 'The Wee County' with Alloa as its administrative centre, which is the smallest historic county on the Scottish mainland?",
+    "answer": "Clackmannanshire",
+    "detail": "Covering just 159 square kilometres between the Ochil Hills and the River Forth, Clackmannanshire was absorbed into Central Region in 1975 before being restored as a unitary council area in 1996.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-078",
+    "category": "geography",
+    "question": "Formerly known as Haddingtonshire and revived as a unitary council area in 1996, which Scottish county has Haddington as its traditional county town?",
+    "answer": "East Lothian",
+    "detail": "Stretching along the southern shore of the Firth of Forth from Musselburgh to Dunbar, East Lothian is famous for its golf coast at Muirfield and North Berwick as well as Bass Rock.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-079",
+    "category": "geography",
+    "question": "Sitting mostly north of the river from which it takes its name, which northernmost town in England changed hands between England and Scotland more than a dozen times before 1482?",
+    "answer": "Berwick-upon-Tweed",
+    "detail": "Captured permanently for England by the future Richard III in 1482, Berwick retained special separate legal status for centuries and sits closer to Edinburgh than to Newcastle.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-080",
+    "category": "geography",
+    "question": "Bisected culturally and linguistically by the medieval Landsker Line, which southwestern Welsh county has a southern half long known as 'Little England beyond Wales'?",
+    "answer": "Pembrokeshire",
+    "detail": "Settled by Anglo-Normans and Flemings in the 12th century, south Pembrokeshire—around Pembroke, Tenby, and Haverfordwest—remained predominantly English-speaking for centuries in sharp contrast to Welsh-speaking north Pembrokeshire.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-081",
+    "category": "geography",
+    "question": "While the Severn is the United Kingdom's longest river, which Scottish river carries the largest average volume of water by discharge in the UK?",
+    "answer": "River Tay",
+    "detail": "At 193 kilometres, the Tay is also Scotland's longest river, discharging an average of roughly 170 cubic metres per second into the Firth of Tay—substantially more than either the Severn or the Thames.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-082",
+    "category": "geography",
+    "question": "Rising to 886 metres in Bannau Brycheiniog (the Brecon Beacons), what is the highest mountain in South Wales?",
+    "answer": "Pen y Fan",
+    "detail": "Sculpted from Old Red Sandstone into a dramatic flat-topped peak above Cwm Llwch, Pen y Fan is the tallest summit in Britain south of Cadair Idris and a famed testing ground for British special forces selection.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-083",
+    "category": "geography",
+    "question": "Rising to 850 metres directly above the Irish Sea in County Down's Mourne Mountains, what is the highest peak in Northern Ireland?",
+    "answer": "Slieve Donard",
+    "detail": "The granite summit of Slieve Donard is crowned by a prehistoric cairn and traversed by the 35-kilometre Mourne Wall, built between 1904 and 1922 to enclose the Silent Valley water catchment.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-084",
+    "category": "geography",
+    "question": "Standing at 893 metres in the North Pennines and renowned for generating England's only named wind, the Helm Wind, what is the highest mountain in England outside the Lake District?",
+    "answer": "Cross Fell",
+    "detail": "Towering over the Eden Valley in Cumbria, Cross Fell sits on the Pennine Way and produces the ferocious northeasterly Helm Wind whenever cold air spills down its steep western escarpment.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-085",
+    "category": "geography",
+    "question": "Plunging to a depth of 310 metres in Lochaber in the Scottish Highlands, what is the deepest freshwater body in the United Kingdom?",
+    "answer": "Loch Morar",
+    "detail": "Often overlooked in favour of deeper-famed Loch Ness (230 metres), Loch Morar is roughly 80 metres deeper and even has its own traditional lake-monster legend, Morag.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-086",
+    "category": "geography",
+    "question": "Reaching a depth of 79 metres beneath the towering screes of Great Gable and Scafell Pike, which glacial lake is the deepest in England?",
+    "answer": "Wastwater",
+    "detail": "Located in remote Wasdale in the western Lake District, Wastwater's bed dips below sea level and its stark mountain vista forms the official logo of the Lake District National Park Authority.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-087",
+    "category": "geography",
+    "question": "Among all the major bodies of water in England's Lake District, which is the only one whose official name actually contains the word 'Lake'?",
+    "answer": "Bassenthwaite Lake",
+    "detail": "All the other major water bodies in the national park are named meres, waters, or tarns—such as Windermere, Ullswater, and Derwentwater—making Bassenthwaite near Keswick a beloved UK quiz classic.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-088",
+    "category": "geography",
+    "question": "Extending 18 miles along Dorset's Jurassic Coast, which graded shingle barrier beach connects the Isle of Portland to the mainland at Abbotsbury?",
+    "answer": "Chesil Beach",
+    "detail": "Remarkably sorted by wave action from pea-sized gravel at West Bay to fist-sized cobbles at Portland, Chesil Beach shelters the brackish Fleet Lagoon behind it.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-089",
+    "category": "geography",
+    "question": "While John o' Groats is the traditional milestone for Land's End journeys, which rocky peninsula in Caithness is the true northernmost point of mainland Great Britain?",
+    "answer": "Dunnet Head",
+    "detail": "Specifically at Easter Head (58°40'N), Dunnet Head lies about two miles further north than John o' Groats and is topped by an 1831 lighthouse engineered by Robert Stevenson.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-090",
+    "category": "geography",
+    "question": "Marked by a circular stainless-steel direction-finder known as the Euroscope, which Suffolk headland is the easternmost point of the United Kingdom?",
+    "answer": "Ness Point",
+    "detail": "Also called Lowestoft Ness, the headland sits at 1°45'E in Lowestoft—actually further east than Paris's western suburbs and nearly due north of Dunkirk.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-091",
+    "category": "geography",
+    "question": "Climbing to 372 metres above sea level at Windy Hill on Saddleworth Moor, which trans-Pennine motorway contains the highest stretch of motorway in the United Kingdom?",
+    "answer": "M62",
+    "detail": "Linking Liverpool to Hull across northern England, the M62 is equally famous along its summit section for splitting around Stott Hall Farm because of geological strata rather than—as myth claims—a stubborn farmer.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-092",
+    "category": "geography",
+    "question": "Opened in May 1972 in Birmingham where the M6 meets the A38(M) Aston Expressway, what is the official name of the multi-level junction universally nicknamed 'Spaghetti Junction'?",
+    "answer": "Gravelly Hill Interchange",
+    "detail": "Spanning 30 acres across roads, railway lines, two rivers, and three canals, Gravelly Hill Interchange (M6 Junction 6) earned its nickname from a Birmingham Evening Mail journalist inspecting the blueprints in 1965.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-093",
+    "category": "geography",
+    "question": "Lying 64 kilometres west-northwest of North Uist in the Outer Hebrides, which dramatic volcanic archipelago was evacuated of its last 36 native inhabitants in August 1930?",
+    "answer": "St Kilda",
+    "detail": "Centred on the main island of Hirta, St Kilda is the United Kingdom's only dual natural and cultural UNESCO World Heritage site, celebrated for its seabird cliffs and stone storage cleits.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-094",
+    "category": "geography",
+    "question": "Opened in July 1981 with a main span of 1,410 metres, which structure was the world's longest single-span suspension bridge for 17 years and remains the longest in the United Kingdom?",
+    "answer": "Humber Bridge",
+    "detail": "Connecting Hessle in East Yorkshire to Barton-upon-Humber in North Lincolnshire, its twin 155-metre towers stand 36 millimetres further apart at the top than at the bottom due to Earth's curvature.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-095",
+    "category": "geography",
+    "question": "Sitting roughly halfway between Orkney and Shetland in the North Atlantic, which isolated Scottish island is renowned both for its bird observatory and its traditional stranded-colourwork knitwear?",
+    "answer": "Fair Isle",
+    "detail": "Administratively part of Shetland and owned by the National Trust for Scotland since 1954, Fair Isle sits on a key avian migration route where over 380 bird species have been recorded.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-096",
+    "category": "geography",
+    "question": "Home to the archipelago's administrative centre of Hugh Town, which is the largest and most populous of the five inhabited Isles of Scilly?",
+    "answer": "St Mary's",
+    "detail": "Holding roughly three-quarters of the Isles of Scilly's population of around 2,200, St Mary's houses the islands' airport and connects by ferry to Penzance in Cornwall.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-097",
+    "category": "geography",
+    "question": "Shaped like an upside-down 'L' off the coast of County Antrim, which is Northern Ireland's only permanently inhabited offshore sea island?",
+    "answer": "Rathlin Island",
+    "detail": "Just six miles across the Sea of Moyle from Ballycastle and only 14 miles from Scotland's Mull of Kintyre, Rathlin Island is traditionally linked to Robert the Bruce's 1306 encounter with a persistent spider.",
+    "source": "BBC Mastermind",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-098",
+    "category": "geography",
+    "question": "Banning private motor cars in favour of tractors and horse-drawn carriages, which of the four main inhabited Channel Islands abolished Europe's last feudal parliamentary system in 2008?",
+    "answer": "Sark",
+    "detail": "Part of the Bailiwick of Guernsey, Sark held its first fully democratic elections for its Chief Pleas parliament in December 2008 and became the world's first International Dark Sky Island in 2011.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-099",
+    "category": "geography",
+    "question": "Flanked to its north by the Muckle Flugga lighthouse and Out Stack, which Shetland island is the northernmost inhabited island of the United Kingdom?",
+    "answer": "Unst",
+    "detail": "Boasting Britain's northernmost post office, brewery, and vertical orbital launchpad (SaxaVord Spaceport), Unst lies closer to the Arctic Circle than to London.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-100",
+    "category": "geography",
+    "question": "Lying in the Bristol Channel 19 kilometres off North Devon, which granite island became Britain's first statutory Marine Nature Reserve in 1986 and issues its own 'Puffin' local postage stamps?",
+    "answer": "Lundy",
+    "detail": "Its name derives from the Old Norse for 'puffin island', and since 1929 its private mail service has denominated local carriage stamps in Puffins to cover ferrying post to the mainland.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-101",
+    "category": "geography",
+    "question": "Rising to 1,038 metres in the MacGillycuddy's Reeks of County Kerry, what is the highest mountain on the island of Ireland?",
+    "answer": "Carrauntoohil",
+    "detail": "Topped by a five-metre metal cross, Carrauntoohil is Ireland's only peak surpassing 1,000 metres besides its two neighbouring MacGillycuddy's Reeks summits, Beenkeragh and Caher.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-102",
+    "category": "geography",
+    "question": "Although belonging to the Republic of Ireland rather than Northern Ireland, which Ulster county contains Malin Head, the northernmost point of mainland Ireland?",
+    "answer": "County Donegal",
+    "detail": "Sitting on the rugged Inishowen Peninsula, Malin Head lies further north than any point in Northern Ireland, leaving County Donegal almost completely separated from the rest of the Republic save for a narrow corridor in County Leitrim.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-103",
+    "category": "geography",
+    "question": "Situated in northwestern County Clare and dotted with megalithic tombs such as Poulnabrone dolmen, what is the name of the vast glaciokarst limestone pavement famed for hosting Arctic, Alpine, and Mediterranean flora side by side?",
+    "answer": "The Burren",
+    "detail": "From the Irish 'Boireann' meaning 'rocky place', The Burren's fissured limestone clints and grykes absorb heat all summer, allowing Mediterranean orchids to flourish beside spring gentians.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-104",
+    "category": "geography",
+    "question": "Bordered by five of Northern Ireland's six counties, which roughly 392-square-kilometre freshwater body is the largest lake by surface area in both Ireland and the United Kingdom?",
+    "answer": "Lough Neagh",
+    "detail": "Touching Antrim, Armagh, Down, Londonderry, and Tyrone—every Northern Irish county except Fermanagh—Lough Neagh supplies roughly 40 percent of Northern Ireland's drinking water and drains north via the Lower Bann.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-105",
+    "category": "geography",
+    "question": "Connected to the County Mayo mainland by the Michael Davitt Bridge at Achill Sound, what is the largest island off the coast of Ireland?",
+    "answer": "Achill Island",
+    "detail": "Covering 148 square kilometres along the Wild Atlantic Way, Achill is home to the dramatic Croaghaun sea cliffs—among the highest sea cliffs in Europe—and served as a primary filming location for 'The Banshees of Inisherin'.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "geeu-106",
+    "category": "geography",
+    "question": "Located in Leinster with Dundalk as its county town, which is the smallest of Ireland's 32 traditional counties by land area?",
+    "answer": "County Louth",
+    "detail": "Affectionately nicknamed 'The Wee County'—just like Scotland's Clackmannanshire—County Louth covers 826 square kilometres between the Boyne Valley and the Cooley Peninsula on the border with Northern Ireland.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-107",
+    "category": "geography",
+    "question": "In Irish geography, the Barrow and the Nore unite with which third river of 'The Three Sisters' before emptying together into Waterford Harbour?",
+    "answer": "River Suir",
+    "detail": "All three rivers rise within the same mountainous area of County Tipperary and County Laois before diverging across southeastern Ireland and reuniting at Cheekpoint near Waterford.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-108",
+    "category": "geography",
+    "question": "Comprising the five counties of Galway, Leitrim, Mayo, Roscommon, and Sligo, which of Ireland's four traditional provinces has the smallest population?",
+    "answer": "Connacht",
+    "detail": "Historically devastated by the Great Famine and emigration, western Connacht remains Ireland's least populous province, holding under 600,000 inhabitants compared with nearly three million in Leinster.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-109",
+    "category": "geography",
+    "question": "Bordered exclusively by five other landlocked counties—Offaly, Kildare, Carlow, Kilkenny, and Tipperary—which is the only doubly landlocked county in Ireland?",
+    "answer": "County Laois",
+    "detail": "Formerly called Queen's County until 1922, County Laois sits in the Irish Midlands with Portlaoise as its county town, requiring travellers to cross at least two county borders to reach the open sea.",
+    "source": "Only Connect",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "geeu-110",
+    "category": "geography",
+    "question": "Rising precipitously 12 kilometres off County Kerry's Iveragh Peninsula, which twin-peaked sandstone island houses a UNESCO-listed 6th-century Gaelic monastic settlement?",
+    "answer": "Skellig Michael",
+    "detail": "Known in Irish as Sceilg Mhichíl, the island's beehive stone huts sit 180 metres above the Atlantic up more than 600 hand-carved steps, earning UNESCO World Heritage status in 1996.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  }
+]

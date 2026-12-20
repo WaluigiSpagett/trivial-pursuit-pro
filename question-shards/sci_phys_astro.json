@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "scpa-001",
+    "category": "science",
+    "question": "Who shared the 1958 Nobel Prize in Physics with Pavel Cherenkov and Igor Tamm for explaining the eerie blue glow emitted by charged particles traveling faster than light in a dielectric medium?",
+    "answer": "Ilya Frank",
+    "detail": "In 1937, Ilya Frank and Igor Tamm derived the theoretical formula explaining the electromagnetic shockwave observed by Cherenkov in 1934. Because light slows down in water, high-energy electrons from nuclear reactors can exceed its local phase velocity without violating special relativity.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-002",
+    "category": "science",
+    "question": "Which physicist led the landmark 1956–57 cobalt-60 beta-decay experiment at the U.S. National Bureau of Standards that proved parity conservation is violated in the weak nuclear interaction?",
+    "answer": "Chien-Shiung Wu",
+    "detail": "By cooling cobalt-60 nuclei near absolute zero and aligning their spins in a magnetic field, Wu showed that emitted electrons strongly preferred one direction. Although her experiment confirmed Tsung-Dao Lee and Chen-Ning Yang's Nobel-winning theory, Wu herself was famously omitted from the 1957 prize.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-003",
+    "category": "science",
+    "question": "Predicted by Kobayashi and Maskawa in 1973 and discovered in 1995 by the CDF and DZero collaborations at Fermilab's Tevatron, which elementary particle is the most massive known in the Standard Model?",
+    "answer": "Top quark",
+    "detail": "Weighing roughly 173 GeV/c²—nearly as heavy as a tungsten atom—the top quark decays so rapidly via the weak force that it never has time to bind into hadrons. Its 1995 discovery completed the six-quark roster of the Standard Model.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-004",
+    "category": "science",
+    "question": "Proposed in 1937 by a brilliant Italian theoretical physicist who mysteriously vanished the following year, what class of spin-1/2 fermion is its own antiparticle?",
+    "answer": "Majorana fermion",
+    "detail": "Ettore Majorana formulated a real-valued solution to the Dirac equation shortly before disappearing on a 1938 ferry between Palermo and Naples. Physicists still seek to determine whether neutrinos are fundamental Majorana particles.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-005",
+    "category": "science",
+    "question": "Named after a Dutch physicist who predicted it in 1948, what quantum vacuum phenomenon produces a tiny attractive force between two uncharged, parallel conducting plates placed nanometers apart?",
+    "answer": "Casimir effect",
+    "detail": "Hendrik Casimir realized that closely spaced plates restrict the wavelengths of virtual electromagnetic modes allowed between them compared to the open vacuum outside. The resulting imbalance in zero-point energy pushes the plates together and becomes a practical sticking hazard in nanomachines.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-006",
+    "category": "science",
+    "question": "Named for two physicists who published it in 1959, what quantum mechanical phenomenon demonstrates that a charged particle experiences a phase shift from an electromagnetic potential even where the electric and magnetic fields are strictly zero?",
+    "answer": "Aharonov–Bohm effect",
+    "detail": "Yakir Aharonov and David Bohm showed that electrons passing on either side of a shielded solenoid produce a shifted interference pattern despite never touching the trapped magnetic field. The effect proved that electromagnetic potentials are physically fundamental in quantum mechanics, not mere mathematical conveniences.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-007",
+    "category": "science",
+    "question": "Which 1922 Frankfurt experiment fired a beam of neutral silver atoms through an inhomogeneous magnetic field onto a glass plate, splitting the beam into two discrete spots and demonstrating spatial quantization?",
+    "answer": "Stern–Gerlach experiment",
+    "detail": "Otto Stern and Walther Gerlach originally expected to test Bohr–Sommerfeld orbital quantization, only to discover what was later recognized as electron spin-1/2. Gerlach famously mailed a postcard of the two-lipped silver deposit directly to Niels Bohr.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-008",
+    "category": "science",
+    "question": "Who shared the 2013 Nobel Prize in Physics with Peter Higgs for the 1964 theoretical discovery of the symmetry-breaking mechanism that gives mass to elementary particles?",
+    "answer": "François Englert",
+    "detail": "Belgian physicist François Englert published the mechanism alongside Robert Brout just weeks before Peter Higgs's famous 1964 paper. Because Brout passed away in 2011 and Nobel Prizes are not awarded posthumously, Englert and Higgs shared the award following the 2012 CERN discovery.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-009",
+    "category": "science",
+    "question": "Observed directly for the first time in 2000 by the DONUT collaboration at Fermilab, which fundamental particle was the final lepton of the Standard Model to be experimentally detected?",
+    "answer": "Tau neutrino",
+    "detail": "Although the tau lepton was discovered in 1975, its elusive neutrino partner took another quarter-century to spot via characteristic kinked tracks left in nuclear emulsion plates. The DONUT acronym stood for Direct Observation of the Nu Tau.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-010",
+    "category": "science",
+    "question": "In June 1995, Eric Cornell and Carl Wieman created the first true gaseous Bose–Einstein condensate at JILA by laser-cooling atoms of which alkali metal to 170 nanokelvin?",
+    "answer": "Rubidium",
+    "detail": "Using roughly 2,000 rubidium-87 atoms held in a magnetic trap, the Colorado team forced the atoms to collapse into a single macroscopic quantum state. Wolfgang Ketterle achieved a larger condensate in sodium-23 four months later at MIT, and all three shared the 2001 Nobel Prize.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-011",
+    "category": "science",
+    "question": "Which Austrian physicist led the Innsbruck team that achieved the first experimental quantum teleportation of a photon's state in 1997 and later shared the 2022 Nobel Prize in Physics?",
+    "answer": "Anton Zeilinger",
+    "detail": "Zeilinger's group used entangled photon pairs to transfer an unknown polarization state to a distant photon without physically transmitting the original particle. He shared the 2022 Nobel Prize with Alain Aspect and John Clauser for foundational work on entanglement and Bell inequalities.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-012",
+    "category": "science",
+    "question": "What counterintuitive property of quantum chromodynamics—for which David Gross, David Politzer, and Frank Wilczek won the 2004 Nobel Prize in Physics—causes the strong force between quarks to grow weaker at shorter distances?",
+    "answer": "Asymptotic freedom",
+    "detail": "Discovered independently in 1973, asymptotic freedom explains why quarks behave almost like free particles in high-energy collisions yet remain permanently confined inside protons and neutrons at low energies. Unlike photons in electromagnetism, gluons carry color charge and interact with one another to produce an antiscreening effect.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-013",
+    "category": "science",
+    "question": "Predicted by Hideki Yukawa in 1935 as the mediator of the residual strong nuclear force and discovered in cosmic rays in 1947 by Cecil Powell's Bristol team, what lightest meson comes in positive, negative, and neutral varieties?",
+    "answer": "Pion",
+    "detail": "Also called the pi meson, the pion was initially confused with the muon discovered in 1936 until photographic emulsions exposed at high altitudes revealed pions decaying into muons. Yukawa won the 1949 Nobel Prize and Powell followed in 1950.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-014",
+    "category": "science",
+    "question": "The 2023 Nobel Prize in Physics honored Pierre Agostini, Ferenc Krausz, and Anne L'Huillier for generating light pulses on what timescale, equal to one quintillionth of a second, to track electron dynamics inside matter?",
+    "answer": "Attosecond",
+    "detail": "There are as many attoseconds (10⁻¹⁸ s) in a single second as there have been seconds since the Big Bang. By driving noble gases with intense infrared lasers to create high harmonics, the laureates built stroboscopes fast enough to freeze electron motion.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-015",
+    "category": "science",
+    "question": "Built a kilometer underground in Japan's Mozumi Mine, which 50,000-ton ultrapure water Cherenkov detector provided decisive evidence of atmospheric neutrino oscillations in 1998?",
+    "answer": "Super-Kamiokande",
+    "detail": "Lined with more than 11,000 golden photomultiplier tubes, Super-Kamiokande showed that muon neutrinos arriving from the opposite side of Earth had changed flavor during transit, proving neutrinos have mass. Its spokesperson Takaaki Kajita shared the 2015 Nobel Prize in Physics.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-016",
+    "category": "science",
+    "question": "Measured in 1947 by Willis Lamb and Robert Retherford using microwave spectroscopy, what tiny energy difference between the 2S₁/₂ and 2P₁/₂ orbitals of hydrogen sparked the birth of modern quantum electrodynamics?",
+    "answer": "Lamb shift",
+    "detail": "Paul Dirac's relativistic wave equation predicted that the two hydrogen states should have identical energies, yet Lamb measured a roughly 1,057-megahertz discrepancy. Explaining this vacuum-fluctuation shift drove Hans Bethe, Richard Feynman, Julian Schwinger, and Sin-Itiro Tomonaga to build renormalized QED.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-017",
+    "category": "science",
+    "question": "What was the official alphanumeric catalog designation of the first gravitational-wave signal ever directly detected, observed by LIGO on September 14, 2015, from two merging black holes?",
+    "answer": "GW150914",
+    "detail": "Encoding the event type and UTC date (2015-09-14), the 0.2-second 'chirp' came from black holes of roughly 36 and 29 solar masses colliding 1.3 billion light-years away. The merger converted about three solar masses directly into gravitational-wave energy.",
+    "source": "Reddit r/trivia",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-018",
+    "category": "science",
+    "question": "In 1963, nearly half a century after Karl Schwarzschild's non-rotating solution, which New Zealand mathematician derived an exact solution to Einstein's field equations for an uncharged rotating black hole?",
+    "answer": "Roy Kerr",
+    "detail": "The Kerr metric revealed that spinning black holes possess not only an event horizon but also a surrounding 'ergosphere' where spacetime is dragged faster than light relative to distant observers. Almost all astrophysical black holes are described by Kerr's geometry.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-019",
+    "category": "science",
+    "question": "Confirmed experimentally by NASA's Gravity Probe B spacecraft using ultra-precise superconducting gyroscopes, what general-relativistic effect—also known as the Lense–Thirring effect—causes a spinning massive body to twist surrounding spacetime?",
+    "answer": "Frame-dragging",
+    "detail": "Predicted by Josef Lense and Hans Thirring in 1918, Earth's rotation drags local inertial frames by a minuscule 39 milliarcseconds per year in polar orbit. Gravity Probe B launched in 2004 and reported confirmation in 2011 after years of painstaking noise analysis.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-020",
+    "category": "science",
+    "question": "Proposed in 1964 as a fourth classical test of general relativity and confirmed by bouncing radar pulses off Venus and Mercury near superior conjunction, what effect causes light passing near a massive body to take slightly longer to arrive?",
+    "answer": "Shapiro delay",
+    "detail": "Irwin I. Shapiro showed that radar echoes skimming past the Sun suffer a round-trip delay of roughly 200 microseconds due to gravitational time dilation and spacetime curvature. Modern pulsar timing uses the Shapiro delay to weigh neutron stars with extraordinary precision.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-021",
+    "category": "science",
+    "question": "To measure the gravitational deflection of starlight during the solar eclipse of May 29, 1919, Arthur Eddington led a British expedition to which West African island while a companion team observed from Sobral, Brazil?",
+    "answer": "Príncipe",
+    "detail": "Despite heavy morning rain on the Portuguese-administered island of Príncipe, the clouds thinned just enough during totality for Eddington to capture two usable plates of the Hyades star cluster. Combined with the sharper Sobral plates, the results made Albert Einstein an overnight global celebrity.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-022",
+    "category": "science",
+    "question": "Conducted in 1959 inside a 22.5-meter shaft at Harvard's Jefferson Laboratory using the Mössbauer effect on iron-57 gamma rays, which landmark test provided the first terrestrial laboratory proof of gravitational redshift?",
+    "answer": "Pound–Rebka experiment",
+    "detail": "Robert Pound and graduate student Glen Rebka mounted a vibrating gamma-ray source atop the tower to Doppler-cancel the tiny frequency shift caused by Earth's gravity—a fractional change of just 2.5 parts in 10¹⁵. Their result matched Einstein's equivalence principle to within 10 percent.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-023",
+    "category": "science",
+    "question": "Following the historic August 2017 gravitational-wave detection GW170817 from two colliding neutron stars in NGC 4993, telescopes captured the first confirmed optical signature of what heavy-element-forging radioactive explosion?",
+    "answer": "Kilonova",
+    "detail": "Named because its peak luminosity is roughly a thousand times brighter than a classical nova, the kilonova glowed from the radioactive decay of freshly synthesized r-process elements such as gold, platinum, and lanthanides. It marked the dawn of multi-messenger gravitational-wave astronomy.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-024",
+    "category": "science",
+    "question": "Denoted by the Greek letter gamma (γ) and equal to 1 / √(1 − v²/c²), what dimensionless quantity governs time dilation, length contraction, and relativistic momentum in special relativity?",
+    "answer": "Lorentz factor",
+    "detail": "Named after Dutch physicist Hendrik Lorentz, who introduced it in his electrodynamics equations before Einstein's 1905 paper, the factor remains near 1 at everyday speeds but diverges to infinity as velocity approaches the speed of light.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-025",
+    "category": "science",
+    "question": "To two decimal places, at what exact temperature in kelvins does the triple point of Vienna Standard Mean Ocean Water occur—a value that formally defined the kelvin scale from 1954 until the 2019 SI redefinition?",
+    "answer": "273.16 K",
+    "detail": "At 273.16 K (0.01 °C) and a pressure of 611.657 pascals, solid ice, liquid water, and water vapor coexist in thermodynamic equilibrium. In May 2019, metrology replaced this water-based standard by fixing the exact numerical value of the Boltzmann constant.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-026",
+    "category": "science",
+    "question": "In his 1824 treatise Reflections on the Motive Power of Fire, which French military engineer formulated the idealized reversible heat-engine cycle that sets the theoretical maximum efficiency of any heat engine?",
+    "answer": "Sadi Carnot",
+    "detail": "Remarkably, Sadi Carnot derived his efficiency limit while still assuming the outdated caloric theory of heat, years before the conservation of energy was established. He died of cholera at age 36, and his work remained obscure until Émile Clapeyron and Lord Kelvin revived it.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-027",
+    "category": "science",
+    "question": "Exploited industrially in the Linde process to liquefy air and nitrogen, what thermodynamic phenomenon describes the temperature change of a real gas forced through an insulated valve or porous plug at constant enthalpy?",
+    "answer": "Joule–Thomson effect",
+    "detail": "Discovered in 1852 by James Prescott Joule and William Thomson (Lord Kelvin), the effect cools most gases at room temperature upon expansion, though hydrogen and helium actually warm up unless pre-cooled below their inversion temperatures.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-028",
+    "category": "science",
+    "question": "Named after an 18th-century German physician, what thermal phenomenon causes water droplets to levitate and skitter across a skillet heated well above boiling point on an insulating cushion of their own vapor?",
+    "answer": "Leidenfrost effect",
+    "detail": "Johann Gottlob Leidenfrost described the effect in a 1756 tract after watching droplets survive for half a minute inside a glowing iron spoon. Because vapor conducts heat poorly, the droplet evaporates far more slowly above the Leidenfrost point than at slightly lower temperatures.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-029",
+    "category": "science",
+    "question": "Formulated in 1961 by an IBM physicist to resolve the Maxwell's demon paradox, what physical principle proves that erasing a single bit of information must dissipate a minimum heat of k_B T ln 2?",
+    "answer": "Landauer's principle",
+    "detail": "Rolf Landauer demonstrated that logically irreversible computation—such as resetting a demon's finite memory—incurs an unavoidable thermodynamic entropy cost. Experimentalists directly verified Landauer's bound in 2012 using a colloidal bead trapped by lasers.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-030",
+    "category": "science",
+    "question": "Which German physical chemist formulated the 1906 heat theorem that became the third law of thermodynamics, establishing that the entropy of a perfect crystal approaches zero at absolute zero?",
+    "answer": "Walther Nernst",
+    "detail": "Nernst's theorem implied the unattainability of absolute zero in any finite sequence of operations and earned him the 1920 Nobel Prize in Chemistry. Outside thermodynamics, he also helped organize the famed 1911 Solvay Conference and invented an early electric lamp.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-031",
+    "category": "science",
+    "question": "Which radiation law states that the total electromagnetic power radiated per unit surface area of an ideal black body is proportional to the fourth power of its absolute temperature?",
+    "answer": "Stefan–Boltzmann law",
+    "detail": "Slovenian physicist Jožef Stefan deduced the T⁴ scaling empirically in 1879 from measurements of heated platinum wire, and his former student Ludwig Boltzmann derived it rigorously from thermodynamics and Maxwell's equations in 1884.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-032",
+    "category": "science",
+    "question": "Three years after becoming the first person to liquefy helium in 1908, which Dutch physicist discovered superconductivity in 1911 by cooling solid mercury to 4.2 kelvins?",
+    "answer": "Heike Kamerlingh Onnes",
+    "detail": "When mercury's electrical resistance plummeted abruptly to zero at Leiden University, Kamerlingh Onnes jotted 'Kwik nagenoeg nul' ('Mercury practically zero') in his lab notebook. His mastery of ultra-low temperatures earned him the 1913 Nobel Prize in Physics.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-033",
+    "category": "science",
+    "question": "Named after a Scottish physicist who also invented the kaleidoscope, what angle of incidence causes p-polarized light to pass cleanly through a transparent dielectric interface with zero reflection?",
+    "answer": "Brewster's angle",
+    "detail": "Sir David Brewster discovered in 1815 that unpolarized light reflecting at this angle—whose tangent equals the ratio of the two refractive indices—becomes completely s-polarized. Polarized sunglasses exploit this geometry to block horizontal glare off water and wet roads.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-034",
+    "category": "science",
+    "question": "Which Indian physicist became the first Asian laureate in any Nobel science category in 1930 for discovering the inelastic scattering of light in which photons shift wavelength after interacting with molecular vibrations?",
+    "answer": "C. V. Raman",
+    "detail": "Inspired to study light scattering after marveling at the deep blue of the Mediterranean Sea on a 1921 voyage, Chandrasekhara Venkata Raman observed the effect in February 1928 with K. S. Krishnan using remarkably simple equipment. Today, Raman spectroscopy is a staple fingerprint tool across chemistry, forensics, and Mars rovers.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-035",
+    "category": "science",
+    "question": "Dramatically visible in Iceland spar calcite crystals, what optical property causes an incoming unpolarized light ray to split into an ordinary ray and an extraordinary ray traveling at different speeds?",
+    "answer": "Birefringence",
+    "detail": "First documented by Danish scientist Rasmus Bartholin in 1669, birefringence occurs in anisotropic crystals whose refractive index depends on polarization and propagation direction. Historians have speculated that Viking navigators used calcite 'sunstones' to locate the Sun on overcast days.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-036",
+    "category": "science",
+    "question": "Using a rapidly spinning 720-tooth cogwheel and a mirror set 8.6 kilometers away on Montmartre in 1849, which French physicist achieved the first terrestrial measurement of the speed of light?",
+    "answer": "Hippolyte Fizeau",
+    "detail": "By adjusting the wheel's rotation speed until returning light flashes were blocked by adjacent teeth, Fizeau calculated a speed of roughly 313,000 kilometers per second—within five percent of the modern value. Léon Foucault soon improved the accuracy using a rotating mirror.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-037",
+    "category": "science",
+    "question": "Developed in 1985 and earning Donna Strickland and Gérard Mourou half of the 2018 Nobel Prize in Physics, what laser technique stretches an ultrashort pulse in time, amplifies it, and recompresses it to reach petawatt peak powers?",
+    "answer": "Chirped pulse amplification",
+    "detail": "Before Strickland's doctoral breakthrough at the University of Rochester, amplifying ultrashort pulses directly shattered the laser's optical crystals. Chirped pulse amplification now underpins both LASIK eye surgery and extreme plasma-physics facilities.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-038",
+    "category": "science",
+    "question": "Earning 96-year-old Arthur Ashkin half of the 2018 Nobel Prize in Physics, what laser-based instrument invented at Bell Labs uses radiation pressure gradients to trap and manipulate viruses, bacteria, and single DNA strands?",
+    "answer": "Optical tweezers",
+    "detail": "Ashkin demonstrated the single-beam gradient force trap in 1986, realizing that tightly focused light pulls tiny dielectric particles toward the brightest waist of the beam. The technique allows biophysicists to measure piconewton forces exerted by molecular motors like kinesin.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-039",
+    "category": "science",
+    "question": "Shuji Nakamura's 1993 breakthrough—which earned him, Isamu Akasaki, and Hiroshi Amano the 2014 Nobel Prize in Physics—produced the first bright blue LED using crystals of which wide-bandgap semiconductor compound?",
+    "answer": "Gallium nitride",
+    "detail": "Red and green LEDs had existed since the 1960s, but unlocking efficient blue emission in gallium nitride finally enabled energy-saving white solid-state lighting and Blu-ray lasers. Working at Nichia Corporation, Nakamura solved the stubborn p-type doping problem that had stumped larger labs for decades.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-040",
+    "category": "science",
+    "question": "Studied intensively in single-bubble experiments since Felipe Gaitan and Lawrence Crum's 1989–90 breakthrough, what acoustic phenomenon produces picosecond flashes of light when tiny gas bubbles implode under intense ultrasonic waves?",
+    "answer": "Sonoluminescence",
+    "detail": "During the violent adiabatic collapse of a micron-sized bubble in water, core temperatures briefly soar above 10,000 kelvins, ionizing the trapped noble gas into a tiny glowing plasma. Multi-bubble sonoluminescence was first spotted accidentally in 1934 during sonar research.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-041",
+    "category": "science",
+    "question": "Formulated in 1884 by a British physicist, what cross product of the electric and magnetic field vectors specifies the directional energy flux density of an electromagnetic wave?",
+    "answer": "Poynting vector",
+    "detail": "John Henry Poynting showed that electromagnetic energy flows through the empty space around a wire rather than simply down the metal's core. His aptly named vector points perpendicular to both the electric and magnetic fields in the direction of wave propagation.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-042",
+    "category": "science",
+    "question": "Discovered in 1933 by two German physicists experimenting with cooled tin and lead, what defining property of superconductivity actively expels magnetic fields from a material's interior as it transitions below its critical temperature?",
+    "answer": "Meissner effect",
+    "detail": "Walther Meissner and Robert Ochsenfeld proved that superconductors are not merely 'perfect conductors'—which would trap existing magnetic flux—but true perfect diamagnets. This active flux expulsion is what makes a magnet levitate stably above a cooled superconducting disc.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-043",
+    "category": "science",
+    "question": "Predicted in 1962 by a 22-year-old Cambridge graduate student, what macroscopic quantum phenomenon enables a continuous supercurrent to tunnel with zero applied voltage across a thin insulating barrier between two superconductors?",
+    "answer": "Josephson effect",
+    "detail": "Brian Josephson's prediction initially drew skepticism from two-time Nobel laureate John Bardeen before Bell Labs experimentally confirmed it within months. Josephson junctions now power ultra-sensitive SQUID magnetometers and superconducting qubits in quantum computers.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-044",
+    "category": "science",
+    "question": "Discovered independently in 1988 by Albert Fert and Peter Grünberg, what spintronic effect in nanometer-thin magnetic multilayers enabled high-density modern hard disk drives and won the 2007 Nobel Prize in Physics?",
+    "answer": "Giant magnetoresistance",
+    "detail": "In alternating layers of iron and chromium, small external magnetic fields flip the layers' relative magnetization from antiparallel to parallel, causing electrical resistance to plunge dramatically. IBM introduced the first GMR read heads in 1997, triggering an explosion in digital storage capacity.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-045",
+    "category": "science",
+    "question": "Discovered in 1821 by a Baltic German physicist and harnessed in both thermocouples and spacecraft radioisotope generators, what thermoelectric effect produces a voltage when two dissimilar conductors meet at junctions held at different temperatures?",
+    "answer": "Seebeck effect",
+    "detail": "Thomas Johann Seebeck initially thought the compass needle deflection near his heated bismuth–copper loop was purely magnetic until Hans Christian Ørsted identified it as a thermally driven electric current. Deep-space probes like Voyager and Curiosity still rely on this effect to convert plutonium heat into electricity.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-046",
+    "category": "science",
+    "question": "Formulated in 1834 and represented by the minus sign in Faraday's law of induction, which electromagnetic rule states that the direction of an induced current always opposes the change in magnetic flux that produced it?",
+    "answer": "Lenz's law",
+    "detail": "Baltic German physicist Heinrich Lenz deduced the law as a direct consequence of energy conservation: if an induced current reinforced the flux change instead of resisting it, magnetic fields would grow exponentially out of nothing. It explains why a magnet falls in eerie slow motion through a copper pipe.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-047",
+    "category": "science",
+    "question": "Proved in 1918 by a German mathematician whom Albert Einstein hailed as a supreme creative genius, what foundational theorem links every differentiable symmetry of a physical system's action to a corresponding conservation law?",
+    "answer": "Noether's theorem",
+    "detail": "Emmy Noether proved that time-translation symmetry yields conservation of energy, spatial-translation symmetry yields conservation of momentum, and rotational symmetry yields conservation of angular momentum. Her insight became the bedrock of modern gauge theories and particle physics.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-048",
+    "category": "science",
+    "question": "Posed as a public challenge by Johann Bernoulli in 1696 and solved by Isaac Newton overnight, what curve—geometrically an inverted cycloid—gives the fastest descent path for a frictionless bead sliding under uniform gravity?",
+    "answer": "Brachistochrone",
+    "detail": "Derived from the Greek for 'shortest time,' the brachistochrone dips steeply at first to build speed faster than a straight ramp, beating every other path between two points. Remarkably, the same cycloid is also the tautochrone curve, along which beads reach the bottom in equal time regardless of starting height.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-049",
+    "category": "science",
+    "question": "Named after a Belfast-born engineer who popularized pipe-flow dye experiments in 1883, what dimensionless ratio of inertial forces to viscous forces predicts whether fluid flow is laminar or turbulent?",
+    "answer": "Reynolds number",
+    "detail": "Although George Gabriel Stokes introduced the concept in 1851, Osborne Reynolds demonstrated the abrupt transition from smooth streamlines to chaotic eddies in glass pipes at Manchester. Low Reynolds numbers govern microscopic bacteria swimming through water as if it were molasses.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-050",
+    "category": "science",
+    "question": "Proposed by Frank Wilczek in 2012 and first realized experimentally in 2016–17 using trapped ytterbium ions and diamond defects, what non-equilibrium phase of matter spontaneously breaks discrete time-translation symmetry?",
+    "answer": "Time crystal",
+    "detail": "Just as an ordinary crystal repeats its atomic pattern periodically in space, a discrete time crystal oscillates at a subharmonic period slower than the periodic laser drive nudging it, without absorbing net energy. Teams led by Chris Monroe and Mikhail Lukin published the landmark experimental realizations back-to-back in Nature in March 2017.",
+    "source": "Reddit r/trivia",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-051",
+    "category": "science",
+    "question": "In the historic May 2019 overhaul of the International System of Units, the platinum-iridium cylinder in Paris was retired and the kilogram was redefined by fixing the exact numerical value of which physical constant?",
+    "answer": "Planck constant",
+    "detail": "Fixing h to exactly 6.62607015 × 10⁻³⁴ joule-seconds allowed metrologists to realize the kilogram anywhere in the universe using a Kibble balance rather than relying on a drifting metal artifact. All seven SI base units are now anchored exclusively to constants of nature.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-052",
+    "category": "science",
+    "question": "Among the seven SI base units, which is the only one defined with reference to human sensory perception—specifically luminous intensity at a monochromatic green-yellow frequency of 540 × 10¹² hertz?",
+    "answer": "Candela",
+    "detail": "Named after the Latin word for candle, the candela weights radiated power by the photopic spectral sensitivity of the human eye, which peaks near 555 nanometers. A common wax candle emits roughly one candela of luminous intensity.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-053",
+    "category": "science",
+    "question": "Named after a 19th-century German physicist who co-built an early electromagnetic telegraph with Carl Friedrich Gauss, what is the SI derived unit of magnetic flux, equal to one tesla-square meter?",
+    "answer": "Weber",
+    "detail": "Wilhelm Eduard Weber collaborated with Gauss in Göttingen in 1833 to string a telegraph line across rooftops between the physics cabinet and the astronomical observatory. One weber also equals one volt-second, representing the flux change that induces a one-volt pulse in a single-turn loop over one second.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-054",
+    "category": "science",
+    "question": "Distinct from the gray—which measures raw absorbed radiation energy per kilogram—what SI derived unit measures equivalent and effective ionizing radiation dose weighted for biological damage to human tissue?",
+    "answer": "Sievert",
+    "detail": "Named after Swedish medical physicist Rolf Maximilian Sievert, the unit accounts for the fact that alpha particles inflict roughly twenty times more biological harm per joule than gamma rays. A routine chest X-ray delivers around 0.1 millisieverts, whereas 4 to 5 sieverts acutely is often fatal.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-055",
+    "category": "science",
+    "question": "Denoted by alpha (α) and famously approximately equal to 1/137, what dimensionless constant introduced by Arnold Sommerfeld in 1916 measures the coupling strength of the electromagnetic interaction?",
+    "answer": "Fine-structure constant",
+    "detail": "Defined as e²/(4πε₀ħc), the fine-structure constant originally appeared when Sommerfeld explained the relativistic splitting of hydrogen's spectral lines. Richard Feynman called it 'one of the greatest damn mysteries of physics' because no theory explains why it takes the value ≈ 1/137.036.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-056",
+    "category": "science",
+    "question": "Photographed at close range by Voyager 2 in January 1986, which innermost and smallest of Uranus's five major moons hosts Verona Rupes, the tallest known cliff in the Solar System at roughly 20 kilometers high?",
+    "answer": "Miranda",
+    "detail": "Miranda's bizarre patchwork of chevron-shaped coronae and towering ice scarps suggests it underwent violent tidal heating or was shattered and reassembled by a giant impact. Thanks to its weak gravity, an object dropped off Verona Rupes would take over ten minutes to hit the base.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-057",
+    "category": "science",
+    "question": "Discovered by the Cassini spacecraft in 2005 to be blasting plumes of water vapor, salts, and organic molecules from its south-polar 'tiger stripes,' which icy Saturnian moon directly feeds Saturn's tenuous E ring?",
+    "answer": "Enceladus",
+    "detail": "Cryovolcanic geysers erupting through warm fractures at Enceladus's south pole revealed a global subsurface liquid ocean heated by tidal flexing and hydrothermal vents. Because fresh ice constantly snows back onto its surface, Enceladus is the most reflective body in the Solar System.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-058",
+    "category": "science",
+    "question": "Nicknamed the 'yin-yang' moon for its stark contrast between a bright icy trailing side and a dark leading hemisphere called Cassini Regio, which Saturnian moon was found by Cassini in 2004 to possess a 20-kilometer-high equatorial ridge?",
+    "answer": "Iapetus",
+    "detail": "Running three-quarters of the way around Iapetus's equator, the towering mountain ridge gives the third-largest moon of Saturn the silhouette of a giant walnut. Its two-tone coloration arises from dark dust swept up from the outer retrograde moon Phoebe, amplified by thermal ice sublimation.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-059",
+    "category": "science",
+    "question": "Named after a 19th-century French astronomer who calculated it in 1848, what critical orbital radius around a massive celestial body marks the boundary inside which tidal forces tear apart a satellite held together only by its own gravity?",
+    "answer": "Roche limit",
+    "detail": "Édouard Roche showed why planetary ring systems like Saturn's sit close to their host planet while large intact moons orbit farther out. Small, rigid rocky bodies or spacecraft can survive inside the Roche limit because their chemical tensile strength resists tidal stretching.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-060",
+    "category": "science",
+    "question": "Carved out by mean-motion orbital resonances with Jupiter, what sparsely populated voids in the main asteroid belt are named after the American astronomer who first noticed them in 1866?",
+    "answer": "Kirkwood gaps",
+    "detail": "Daniel Kirkwood observed sharp dips in asteroid counts at orbital periods matching simple fractions—such as 1/3, 2/5, and 1/2—of Jupiter's 11.86-year orbit. Repeated gravitational tugs from Jupiter destabilize asteroids in these zones and can fling them into Earth-crossing trajectories.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-061",
+    "category": "science",
+    "question": "Formerly nicknamed Ultima Thule, what reddish, flattened contact binary in the Kuiper Belt became the most distant object ever explored up close when NASA's New Horizons flew past it on January 1, 2019?",
+    "answer": "Arrokoth",
+    "detail": "Named after the Powhatan word for 'sky,' 486958 Arrokoth orbits over six billion kilometers from the Sun and consists of two gently fused planetesimal lobes. Its pristine surface provided crucial evidence that primordial bodies accreted slowly from collapsing pebble clouds rather than violent collisions.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-062",
+    "category": "science",
+    "question": "Spotted by Hawaii's Pan-STARRS1 telescope in October 2017 on a strongly hyperbolic trajectory, what tumbling body became the first confirmed interstellar object ever detected passing through the Solar System?",
+    "answer": "'Oumuamua",
+    "detail": "Formally designated 1I/2017 U1, its Hawaiian name roughly means 'scout' or 'messenger from afar arriving first.' Unlike the second interstellar visitor 2I/Borisov, 'Oumuamua showed no visible cometary coma yet exhibited slight non-gravitational acceleration, likely driven by outgassing trapped hydrogen.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-063",
+    "category": "science",
+    "question": "Discovered in January 2005 by Mike Brown's team at Palomar Observatory and initially nicknamed 'Xena,' which massive scattered-disc dwarf planet prompted the International Astronomical Union's 2006 demotion of Pluto?",
+    "answer": "Eris",
+    "detail": "Roughly 27 percent more massive than Pluto (though slightly smaller in diameter), Eris forced astronomers to decide whether to expand the Solar System to dozens of planets or define the term formally. Its fitting name honors the Greek goddess of strife and discord, and its lone moon is named Dysnomia.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-064",
+    "category": "science",
+    "question": "Which U.S. Naval Observatory astronomer discovered Pluto's largest moon, Charon, in June 1978 after spotting a recurring periodic bulge on photographic plates of Pluto?",
+    "answer": "James Christy",
+    "detail": "Checking archival plates back to 1965 confirmed that the elongated bump rotated every 6.39 days, matching Pluto's own light-curve period. Christy chose the name Charon both for the mythological ferryman of the underworld and to honor his wife, Charlene.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-065",
+    "category": "science",
+    "question": "Rising roughly 11 kilometers above the mean planetary radius on Ishtar Terra, what mountain massif is the highest point on Venus and the only Venusian surface feature named after a man?",
+    "answer": "Maxwell Montes",
+    "detail": "Honoring Scottish physicist James Clerk Maxwell—whose equations laid the foundation for the radar used to map Venus through its opaque clouds—the massif was grandfathered in before the IAU decreed that Venusian features be named exclusively after women. Its peaks are coated in a mysterious radar-bright frost, possibly metallic sulfides.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-066",
+    "category": "science",
+    "question": "Spanning roughly 1,550 kilometers across and ringed by two-kilometer-high mountains, what giant impact basin on Mercury has a jumbled zone of 'weird terrain' directly at its antipode?",
+    "answer": "Caloris Basin",
+    "detail": "First partially photographed by Mariner 10 in 1974 and mapped in full by MESSENGER, Caloris Planitia takes its name from the Latin for 'heat' because the Sun stands nearly overhead there during every second perihelion. Seismic shockwaves from the colossal impact converged on the opposite side of Mercury to shatter the crust.",
+    "source": "Stockport Quiz League",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-067",
+    "category": "science",
+    "question": "Torn by Jupiter's tidal forces into a 'string of pearls' of more than 20 icy fragments, which comet slammed into Jupiter's southern hemisphere in July 1994 in the first directly observed collision of Solar System bodies?",
+    "answer": "Shoemaker–Levy 9",
+    "detail": "Discovered in 1993 by Carolyn and Eugene Shoemaker alongside David Levy, the fragments struck Jupiter at 60 kilometers per second, leaving Earth-sized dark scars visible even in backyard telescopes. The event dramatically heightened global awareness of planetary defense against asteroid and comet impacts.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-068",
+    "category": "science",
+    "question": "Popularized in the late 18th century, what empirical mathematical rule successfully predicted the orbital semi-major axes of Uranus and the dwarf planet Ceres before breaking down dramatically at Neptune?",
+    "answer": "Titius–Bode law",
+    "detail": "First noted by Johann Daniel Titius in 1766 and championed by Johann Elert Bode in 1772, the geometric progression spurred the 'celestial police' search that uncovered Ceres in 1801. Modern planetary dynamics views the spacing largely as a coincidence of orbital stability rather than a fundamental physical law.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-069",
+    "category": "science",
+    "question": "At which of the five Sun–Earth Lagrange points—an unstable equilibrium roughly 1.5 million kilometers beyond Earth's night side—do both the James Webb Space Telescope and Europe's Euclid telescope execute halo orbits?",
+    "answer": "L2",
+    "detail": "Stationing infrared observatories at L2 allows a single sunshield to block heat and light simultaneously from the Sun, Earth, and Moon while keeping the spacecraft at a constant distance for radio communication. Because L2 is saddle-shaped, probes must perform periodic thruster burns to avoid drifting away.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-070",
+    "category": "science",
+    "question": "Discovered in 1995 by Swiss astronomers Michel Mayor and Didier Queloz via the radial-velocity method, what 'hot Jupiter' became the first confirmed exoplanet orbiting a Sun-like main-sequence star?",
+    "answer": "51 Pegasi b",
+    "detail": "Officially named Dimidium, 51 Pegasi b whips around its star in just 4.23 Earth days at a scorching distance far closer than Mercury is to the Sun, shattering prevailing theories of giant-planet formation. Mayor and Queloz shared half of the 2019 Nobel Prize in Physics for the breakthrough.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-071",
+    "category": "science",
+    "question": "Calculated in 1930 by a 19-year-old Indian astrophysicist aboard a steamship bound for Cambridge, what theoretical upper mass limit for a stable white dwarf star equals roughly 1.4 solar masses?",
+    "answer": "Chandrasekhar limit",
+    "detail": "Subrahmanyan Chandrasekhar realized that beyond roughly 1.44 solar masses, electron degeneracy pressure cannot withstand gravity, forcing a stellar core to collapse into a neutron star or black hole. Arthur Eddington famously ridiculed the result in 1935, delaying its acceptance for decades before Chandrasekhar won the 1983 Nobel Prize.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-072",
+    "category": "science",
+    "question": "As a Cambridge postgraduate student in 1967, which Northern Irish astrophysicist discovered the first radio pulsar—playfully cataloged as 'LGM-1' for Little Green Men—only to be left off the 1974 Nobel Prize awarded to her supervisor Antony Hewish?",
+    "answer": "Jocelyn Bell Burnell",
+    "detail": "Spotting a quarter-inch 'scruff' repeating every 1.337 seconds on miles of chart-recorder paper, Bell Burnell proved the signal was extraterrestrial and soon found three more rapidly spinning neutron stars. In 2018, she donated her entire $3 million Special Breakthrough Prize winnings to fund scholarships for underrepresented physics students.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-073",
+    "category": "science",
+    "question": "Independently plotted around 1910–1913 by a Danish and an American astronomer, what foundational stellar scatter diagram maps stars by luminosity or absolute magnitude against their surface temperature or spectral class?",
+    "answer": "Hertzsprung–Russell diagram",
+    "detail": "Ejnar Hertzsprung and Henry Norris Russell revealed that stars are not scattered randomly but cluster into distinct evolutionary bands, including the diagonal main sequence, red giants, and white dwarfs. Astronomers still use the diagram to age-date star clusters by locating their main-sequence turnoff point.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-074",
+    "category": "science",
+    "question": "In her 1925 Harvard doctoral dissertation—later praised by Otto Struve as the most brilliant Ph.D. thesis ever written in astronomy—who first proved that stars are composed overwhelmingly of hydrogen and helium?",
+    "answer": "Cecilia Payne-Gaposchkin",
+    "detail": "Applying Meghnad Saha's ionization theory to Harvard's vast library of stellar spectra, Payne overturned the reigning belief that stars shared Earth's heavy-element composition. Henry Norris Russell initially dissuaded her from claiming the finding as real before reaching the exact same conclusion himself four years later.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-075",
+    "category": "science",
+    "question": "Announced in February 2017 and located roughly 40 light-years away in the constellation Aquarius, which ultra-cool red dwarf star is orbited by seven temperate, Earth-sized rocky exoplanets?",
+    "answer": "TRAPPIST-1",
+    "detail": "Barely larger than Jupiter, TRAPPIST-1 packs all seven planets (b through h) into a resonant chain well inside the equivalent of Mercury's orbit, with three lying in the habitable zone. It takes its name from the Belgian-led Transiting Planets and Planetesimals Small Telescope in Chile.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-076",
+    "category": "science",
+    "question": "Erupting in the Large Magellanic Cloud in February 1987, what closest observed supernova since Kepler's in 1604 was the first from which a burst of neutrinos was detected on Earth?",
+    "answer": "SN 1987A",
+    "detail": "Three hours before visible light reached telescopes, underground detectors in Japan, the United States, and Russia logged two dozen neutrinos from the collapsing blue supergiant Sanduleak −69 202. That burst confirmed core-collapse supernova theory and helped earn Masatoshi Koshiba the 2002 Nobel Prize.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-077",
+    "category": "science",
+    "question": "Situated roughly six light-years away in Ophiuchus, which faint red dwarf holds the record for the highest proper motion of any star relative to the Sun, creeping across Earth's sky by 10.3 arcseconds each year?",
+    "answer": "Barnard's Star",
+    "detail": "Identified by American astronomer Edward Emerson Barnard in 1916, the ancient star crosses the width of a full Moon in about 180 years. As the closest lone star to the Solar System (after the triple Alpha Centauri system), it has long been a favorite target for exoplanet hunters.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-078",
+    "category": "science",
+    "question": "Coined in 1992 by astrophysicists Robert Duncan and Christopher Thompson, what extreme subclass of neutron star possesses magnetic fields up to 10¹⁵ gauss and powers soft gamma repeaters?",
+    "answer": "Magnetar",
+    "detail": "A magnetar's magnetic field is a thousand times stronger than a typical pulsar's—powerful enough to distort atomic electron clouds into thin needles and erase credit cards from halfway to the Moon. Starquakes in their iron crusts can unleash giant gamma-ray flares detectable across intergalactic distances.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-079",
+    "category": "science",
+    "question": "Named after two Paris Observatory astronomers who noticed three peculiar examples in Cygnus in 1867, what class of massive, hot evolved stars has stripped off its outer hydrogen envelope via fierce stellar winds to expose broad emission lines of helium, carbon, or nitrogen?",
+    "answer": "Wolf–Rayet star",
+    "detail": "Charles Wolf and Georges Rayet spotted unusually broad, bright emission bands rather than normal dark absorption lines. Losing an Earth's mass of gas every year at thousands of kilometers per second, Wolf–Rayet stars are prime progenitors of stripped-envelope supernovae and long gamma-ray bursts.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-080",
+    "category": "science",
+    "question": "Three years before the discovery of 51 Pegasi b, in 1992, which Polish astronomer teamed with Dale Frail at Arecibo to confirm the very first exoplanets ever discovered, orbiting the millisecond pulsar PSR B1257+12?",
+    "answer": "Aleksander Wolszczan",
+    "detail": "By measuring microsecond anomalies in the pulsar's clockwork radio ticks, Wolszczan and Frail uncovered two super-Earth-mass worlds (later joined by a Moon-sized third planet). Because the pulsar's supernova should have destroyed any original planets, these worlds likely condensed from fallback debris.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-081",
+    "category": "science",
+    "question": "In 1974, Stephen Hawking bet Kip Thorne a subscription to Penthouse against Private Eye that which bright X-ray binary source—the first widely accepted black hole candidate—was NOT a black hole, finally conceding in 1990?",
+    "answer": "Cygnus X-1",
+    "detail": "Hawking joked that the wager was an 'insurance policy' in case black holes turned out not to exist and invalidated his life's work. Subsequent precision measurements showed Cygnus X-1 contains a roughly 21-solar-mass black hole siphoning stellar wind from a blue supergiant companion.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-082",
+    "category": "science",
+    "question": "Unveiled by the Event Horizon Telescope collaboration in April 2019, the first direct image of a black hole's shadow captured the 6.5-billion-solar-mass behemoth at the core of which giant elliptical galaxy in Virgo?",
+    "answer": "Messier 87",
+    "detail": "Linking radio dishes across the globe via very-long-baseline interferometry created an Earth-sized virtual telescope sharp enough to resolve M87*'s glowing plasma ring 55 million light-years away. M87 also launches a famous relativistic plasma jet stretching roughly 5,000 light-years across space.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-083",
+    "category": "science",
+    "question": "Measuring stubbornly flat outer rotation curves of spiral galaxies alongside Kent Ford in the 1970s, which American astronomer provided the most compelling observational evidence for dark matter?",
+    "answer": "Vera Rubin",
+    "detail": "Newtonian gravity predicted that stars near a galaxy's rim should orbit much more slowly than those near its bright core, yet Rubin's spectrograph measurements showed them racing at nearly constant speeds. Her findings revived Fritz Zwicky's 1933 dark-matter hypothesis and transformed cosmology.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-084",
+    "category": "science",
+    "question": "In 1998, rival research teams led by Saul Perlmutter, Brian Schmidt, and Adam Riess stunned cosmology by discovering the accelerating expansion of the universe using what class of 'standardizable candle' stellar explosions?",
+    "answer": "Type Ia supernovae",
+    "detail": "Triggered when a carbon-oxygen white dwarf detonates near the Chandrasekhar mass, Type Ia supernovae peak at a predictable intrinsic brightness, allowing astronomers to gauge cosmic distances. Distant explosions appeared dimmer than expected, pointing to a repulsive dark energy that won the trio the 2011 Nobel Prize.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-085",
+    "category": "science",
+    "question": "Launched by NASA in 1989 and earning John Mather and George Smoot the 2006 Nobel Prize in Physics, which space mission proved the cosmic microwave background is a near-perfect 2.725 K blackbody and detected its primordial temperature ripples?",
+    "answer": "COBE",
+    "detail": "Standing for Cosmic Background Explorer, COBE's FIRAS instrument measured a blackbody curve so exact that its error bars were smaller than the line thickness on the presentation slide, drawing a standing ovation in 1990. Its DMR instrument revealed 1-part-in-100,000 fluctuations that seeded all future galaxies.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-086",
+    "category": "science",
+    "question": "To resolve the horizon, flatness, and magnetic-monopole puzzles of standard Big Bang cosmology, which MIT physicist proposed the theory of cosmic inflation in 1980?",
+    "answer": "Alan Guth",
+    "detail": "Working late at night in December 1979, Guth wrote 'SPECTACULAR REALIZATION' boxed twice in his notebook after seeing how a brief burst of exponential expansion in the universe's first 10⁻³² seconds could explain its large-scale uniformity. Andrei Linde, Andreas Albrecht, and Paul Steinhardt soon refined the mechanism.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-087",
+    "category": "science",
+    "question": "Working as a Harvard Observatory 'computer' between 1908 and 1912, which astronomer discovered the period–luminosity relation of Cepheid variable stars, giving humanity its first reliable yardstick to other galaxies?",
+    "answer": "Henrietta Swan Leavitt",
+    "detail": "Cataloging nearly 1,800 variable stars in the Small Magellanic Cloud, Leavitt proved that brighter Cepheids pulse more slowly. Edwin Hubble later used Leavitt's Law to prove that Andromeda lay far outside the Milky Way and to discover the expanding universe.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-088",
+    "category": "science",
+    "question": "Before Stephen Hawking showed in 1974 that black holes radiate thermally, which Israeli-American physicist proposed in 1972–73 that a black hole's entropy is proportional to the surface area of its event horizon?",
+    "answer": "Jacob Bekenstein",
+    "detail": "Prompted by a famous teahouse question from his advisor John Archibald Wheeler about pouring hot tea into a black hole, Bekenstein argued that black holes must carry entropy to preserve the second law of thermodynamics. Hawking initially tried to disprove Bekenstein's idea, accidentally discovering Hawking radiation in the process.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-089",
+    "category": "science",
+    "question": "Mapped in 2014 by R. Brent Tully and colleagues using cosmic galaxy flows—and bearing a Hawaiian name meaning 'immense heaven'—what 520-million-light-year-wide supercluster contains the Milky Way and roughly 100,000 other galaxies?",
+    "answer": "Laniakea",
+    "detail": "Rather than drawing arbitrary boundaries on the sky, Tully's team defined Laniakea as a gravitational watershed where galaxies flow inward toward a common basin. The name honors Polynesian wayfinders who navigated the Pacific by the stars.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-090",
+    "category": "science",
+    "question": "Recognized by Dutch astronomer Maarten Schmidt in 1963 as having a startling cosmological redshift of 0.158—placing it over two billion light-years away—what catalog designation belongs to the first quasar ever identified?",
+    "answer": "3C 273",
+    "detail": "Listed in the Third Cambridge Catalogue of Radio Sources, 3C 273 baffled astronomers until Schmidt realized its bizarre optical emission lines were ordinary hydrogen Balmer lines massively redshifted. Its prodigious luminosity—trillions of times brighter than the Sun—revealed the presence of actively feeding supermassive black holes.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-091",
+    "category": "science",
+    "question": "Asking why the night sky is dark if the universe were infinite, static, eternal, and uniformly populated with stars, what cosmological puzzle is named after a 19th-century German astronomer?",
+    "answer": "Olbers' paradox",
+    "detail": "Although Thomas Digges, Johannes Kepler, and Edmond Halley raised similar objections earlier, Heinrich Wilhelm Olbers popularized the riddle in 1823. Modern cosmology resolves it through both the finite age of the universe (limiting how far light has traveled) and cosmic redshift stretching ancient light out of the visible spectrum.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-092",
+    "category": "science",
+    "question": "Discovered in the late 1980s in the direction of Hydra and Centaurus—largely obscured behind the Milky Way's dusty Zone of Avoidance—what massive gravitational anomaly pulls the Local Group at roughly 600 kilometers per second?",
+    "answer": "Great Attractor",
+    "detail": "Identified by the 'Seven Samurai' collaboration led by Alan Dressler and Sandra Faber, the anomaly sits near the Norma Cluster at the gravitational heart of Laniakea. Later X-ray and infrared surveys showed that the even more massive Shapley Supercluster behind it contributes significantly to our cosmic drift.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-093",
+    "category": "science",
+    "question": "Touching down on December 15, 1970, and surviving 90-bar pressure to transmit data for 23 minutes, which Soviet spacecraft became the first human-made probe to soft-land on another planet and return readings from its surface?",
+    "answer": "Venera 7",
+    "detail": "Built like a miniature titanium bathysphere rated to 180 atmospheres, Venera 7 actually rolled onto its side after its parachute ripped during descent, making its weak radio signal almost missed until engineers re-examined recorded tapes. It confirmed Venus's brutal surface temperature of about 475 °C.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-094",
+    "category": "science",
+    "question": "Launched in October 1959, which Soviet probe captured humanity's first photographs of the far side of the Moon, revealing a heavily cratered terrain almost devoid of dark maria?",
+    "answer": "Luna 3",
+    "detail": "Using heat- and radiation-resistant film secretly recovered from downed American Genetrix spy balloons, Luna 3 automatically developed, fixed, and radio-scanned 29 grainy frames back to Earth. The Soviet Academy of Sciences promptly named newly spotted features Mare Moscoviense and Tsiolkovskiy crater.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-095",
+    "category": "science",
+    "question": "Stepping outside Voskhod 2 on March 18, 1965, which Soviet cosmonaut performed history's first spacewalk—nearly failing to re-enter the inflatable airlock after his pressurized suit ballooned stiffly in vacuum?",
+    "answer": "Alexei Leonov",
+    "detail": "Floating tethered for 12 minutes and 9 seconds, Leonov had to risk decompression sickness by bleeding half the pressure out of his Berkut spacesuit just to bend his joints and squeeze head-first back inside. He later commanded the Soviet half of the 1975 Apollo–Soyuz mission.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-096",
+    "category": "science",
+    "question": "Flying as Lunar Module Pilot on Apollo 17 in December 1972, who became the only professional geologist—and the only trained scientist—ever to walk on the Moon?",
+    "answer": "Harrison Schmitt",
+    "detail": "Holding a Harvard Ph.D. in geology, Harrison 'Jack' Schmitt trained earlier Apollo crews before replacing Joe Engle on the final lunar landing. In the Taurus–Littrow valley, he famously discovered unusual orange volcanic glass beads at Shorty crater.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scpa-097",
+    "category": "science",
+    "question": "Delivered by NASA's Cassini orbiter and touching down on January 14, 2005, which European Space Agency lander achieved the first—and so far only—landing on a moon in the outer Solar System, resting on Saturn's moon Titan?",
+    "answer": "Huygens",
+    "detail": "Parachuting for nearly two and a half hours through Titan's thick orange nitrogen-methane haze, Huygens photographed dendritic drainage channels and landed gently on damp hydrocarbon-soaked 'soil' strewn with water-ice pebbles. It continued transmitting from the freezing −179 °C surface for 72 minutes.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-098",
+    "category": "science",
+    "question": "Deployed by ESA's Rosetta orbiter on November 12, 2014, which washing-machine-sized probe bounced twice across low-gravity terrain before wedging beneath a cliff on Comet 67P/Churyumov–Gerasimenko in history's first soft landing on a comet?",
+    "answer": "Philae",
+    "detail": "Named after the Nile island obelisk that helped decipher the Rosetta Stone, Philae failed to fire its anchoring harpoons and cold-gas thruster, rebounding nearly a kilometer into the shadowed Abydos site. Even so, it completed over 60 hours of surface science before its battery ran dry.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-099",
+    "category": "science",
+    "question": "Surviving crippled ion engines, fuel leaks, and a seven-week blackout, which Japanese JAXA spacecraft returned the first microscopic surface samples ever collected from an asteroid (Itokawa) to Earth in June 2010?",
+    "answer": "Hayabusa",
+    "detail": "Named for the peregrine falcon, Hayabusa suffered a malfunctioning projectile sampler at the rubble-pile asteroid 25143 Itokawa, yet electrostatic dust kicked up during touchdown yielded over 1,500 pristine extraterrestrial grains. JAXA followed up with the far smoother Hayabusa2 mission to Ryugu in 2018–2020.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-100",
+    "category": "science",
+    "question": "Delivering a capsule to the Utah desert on September 24, 2023, which NASA spacecraft returned 121.6 grams of pristine carbon- and water-rich regolith sampled from the near-Earth asteroid Bennu?",
+    "answer": "OSIRIS-REx",
+    "detail": "Collecting more than double its 60-gram target—so much that pebbles briefly wedged its sampling head ajar—OSIRIS-REx delivered the largest asteroid sample ever brought to Earth. After dropping off the capsule, the main probe was renamed OSIRIS-APEX and redirected toward asteroid Apophis for 2029.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-101",
+    "category": "science",
+    "question": "Making a record 6.1-million-kilometer close pass through the solar corona in December 2024 at roughly 690,000 kilometers per hour, which NASA spacecraft was the first ever named after a living person?",
+    "answer": "Parker Solar Probe",
+    "detail": "Launched in August 2018 with astrophysicist Eugene Parker watching from the Florida viewing stand at age 91, the probe honors the scientist who predicted the supersonic solar wind in 1958. Its 11.4-centimeter carbon-composite heat shield keeps instruments near room temperature while facing 1,400 °C sunlight.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-102",
+    "category": "science",
+    "question": "Operating aboard NASA's Perseverance rover in April 2021, what acronym-named toaster-sized instrument became the first device to manufacture breathable oxygen from another planet's atmosphere?",
+    "answer": "MOXIE",
+    "detail": "Standing for Mars Oxygen In-Situ Resource Utilization Experiment, MOXIE heated Martian carbon dioxide to 800 °C inside a solid-oxide electrolyzer to split off pure oxygen atoms. Across 16 runs through 2023, it generated 122 grams of oxygen, validating a vital technology for future crewed Mars return rockets.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-103",
+    "category": "science",
+    "question": "Touching down inside Von Kármán crater within the South Pole–Aitken Basin on January 3, 2019, which Chinese robotic mission achieved history's first soft landing on the far side of the Moon?",
+    "answer": "Chang'e 4",
+    "detail": "Because the Moon itself blocks direct radio contact from its far side, China first stationed the Queqiao relay satellite in a halo orbit around the Earth–Moon L2 point. Chang'e 4 deployed the Yutu-2 rover, which went on to set the longevity record for lunar surface rovers.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-104",
+    "category": "science",
+    "question": "On August 23, 2023, which Indian Space Research Organisation mission made India the fourth nation to soft-land on the Moon and the first to land near the lunar south pole?",
+    "answer": "Chandrayaan-3",
+    "detail": "Touching down at roughly 69° south latitude, the Vikram lander and Pragyan rover operated for a full lunar day and confirmed the presence of sulfur and steep subsurface temperature gradients in the southern regolith. India subsequently declared August 23 its annual National Space Day.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-105",
+    "category": "science",
+    "question": "On September 26, 2022, which NASA planetary-defense spacecraft deliberately slammed into the 160-meter asteroid moonlet Dimorphos at 6.6 kilometers per second, shortening its orbit around Didymos by 33 minutes?",
+    "answer": "DART",
+    "detail": "Short for Double Asteroid Redirection Test, DART's kinetic impact ejected over a million kilograms of rocky debris whose recoil amplified the orbital nudge far beyond the spacecraft's own momentum. It was humanity's first full-scale demonstration of deflecting a celestial body.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-106",
+    "category": "science",
+    "question": "Installed by Space Shuttle Endeavour astronauts during Servicing Mission 1 in December 1993, what acronym named the phone-booth-sized corrective-optics package that cured the Hubble Space Telescope's spherical aberration?",
+    "answer": "COSTAR",
+    "detail": "Corrective Optics Space Telescope Axial Replacement deployed ten tiny coin-sized mirrors on robotic arms to cancel the 2.2-micron grinding flaw in Hubble's primary mirror. By 2009, every Hubble instrument had built-in correction, allowing astronauts to bring COSTAR home to the Smithsonian.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-107",
+    "category": "science",
+    "question": "Operating from late 2013 until its retirement in early 2025, which European Space Agency astrometry mission compiled the most precise three-dimensional map of nearly two billion Milky Way stars?",
+    "answer": "Gaia",
+    "detail": "Spinning smoothly with twin optical telescopes feeding a billion-pixel camera, Gaia measured stellar parallaxes down to microarcsecond precision—equivalent to spotting a coin's width on the Moon. Its data releases uncovered ancient galactic mergers, dormant stellar-mass black holes, and starquakes.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-108",
+    "category": "science",
+    "question": "Completed in a natural karst depression in China's Guizhou province in 2016, what acronym designates the world's largest filled-aperture single-dish radio telescope at 500 meters wide?",
+    "answer": "FAST",
+    "detail": "Standing for Five-hundred-meter Aperture Spherical radio Telescope—and nicknamed 'Tianyan' ('Eye of Heaven')—FAST uses 4,450 movable triangular panels to deform its dish into a steerable parabola. It surpassed Puerto Rico's famed 305-meter Arecibo dish and has since discovered hundreds of new pulsars.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-109",
+    "category": "science",
+    "question": "Executing six planetary gravity-assist flybys over six and a half years after its 2004 launch, which NASA spacecraft became the first probe ever to enter orbit around Mercury in March 2011?",
+    "answer": "MESSENGER",
+    "detail": "Because falling inward toward the Sun accelerates spacecraft enormously, MESSENGER needed flybys of Earth, Venus, and Mercury itself to bleed off speed before orbital insertion. Over four years in orbit, it confirmed water ice hidden inside Mercury's permanently shadowed polar craters.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scpa-110",
+    "category": "science",
+    "question": "Completed in December 2010 using more than 5,000 optical sensors frozen inside a cubic kilometer of crystal-clear Antarctic ice at the South Pole, which observatory reported the first high-energy astrophysical neutrinos from beyond the Solar System in 2013?",
+    "answer": "IceCube",
+    "detail": "Using hot-water drills to sink 86 detector strings up to 2.5 kilometers deep, IceCube watches for faint Cherenkov light flashes produced when rare neutrinos smash into ice nuclei. In 2017, it traced a 290-TeV neutrino directly back to the flaring blazar TXS 0506+056.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "modern"
+  }
+]

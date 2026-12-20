@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "scbz-001",
+    "category": "science",
+    "question": "What enzyme, whose abbreviated name reflects its role in catalyzing carbon fixation during the Calvin cycle, is widely considered the most abundant protein on Earth?",
+    "answer": "RuBisCO",
+    "detail": "Short for ribulose-1,5-bisphosphate carboxylase/oxygenase, RuBisCO is notoriously slow and prone to binding oxygen instead of carbon dioxide, forcing plants and cyanobacteria to produce it in vast quantities.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-002",
+    "category": "science",
+    "question": "Originally isolated from the thermophilic bacterium Thermus aquaticus in Yellowstone hot springs, what heat-stable enzyme enabled automated polymerase chain reaction (PCR) cycling in the late 1980s?",
+    "answer": "Taq polymerase",
+    "detail": "Because Taq polymerase withstands the ~95 °C denaturation step of PCR without unfolding, technicians no longer had to add fresh E. coli polymerase by hand after every thermal cycle.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-003",
+    "category": "science",
+    "question": "Named after the Japanese husband-and-wife molecular biologists who discovered them in 1968, what short DNA segments are synthesized discontinuously on the lagging strand during replication?",
+    "answer": "Okazaki fragments",
+    "detail": "Because DNA polymerases only synthesize in the 5'-to-3' direction, the lagging strand must be built backwards in pieces that are later joined by DNA ligase—a mechanism revealed by Reiji and Tsuneko Okazaki.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-004",
+    "category": "science",
+    "question": "First identified in the ciliate Tetrahymena by Carol Greider and Elizabeth Blackburn in 1985, what ribonucleoprotein reverse transcriptase replenishes protective DNA repeats at chromosome ends?",
+    "answer": "Telomerase",
+    "detail": "Carrying its own built-in RNA template, telomerase adds tandem TTAGGG repeats in vertebrates to counter chromosome shortening; Greider, Blackburn, and Jack Szostak shared the 2009 Nobel Prize in Physiology or Medicine.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-005",
+    "category": "science",
+    "question": "Composed of five small nuclear ribonucleoproteins (snRNPs) and dozens of accessory proteins, what massive molecular machine excises non-coding introns from eukaryotic pre-mRNA?",
+    "answer": "Spliceosome",
+    "detail": "By cutting out introns and stitching exons together in alternative combinations, the spliceosome allows a single eukaryotic gene to encode multiple distinct protein isoforms.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-006",
+    "category": "science",
+    "question": "Which Spanish microbiologist characterized unusual DNA repeats in salt-marsh archaea in the 1990s, proposed the acronym CRISPR, and reported in 2005 that its spacers matched bacteriophage DNA?",
+    "answer": "Francisco Mojica",
+    "detail": "Working at the University of Alicante on Haloferax mediterranei, Mojica recognized that CRISPR sequences constituted a prokaryotic adaptive immune system years before the system was engineered for genome editing.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-007",
+    "category": "science",
+    "question": "What class of enzymes—which includes bacterial DNA gyrase—relieves torsional supercoiling ahead of the replication fork by transiently cutting and rejoining one or both DNA strands?",
+    "answer": "Topoisomerase",
+    "detail": "Type I topoisomerases nick a single strand while Type II enzymes pass one duplex through a double-stranded break; both are major targets of antibiotics and chemotherapy drugs.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-008",
+    "category": "science",
+    "question": "What 76-amino-acid regulatory protein acts as a molecular 'kiss of death' when chains of it are covalently attached to misfolded or unneeded proteins, tagging them for destruction by the proteasome?",
+    "answer": "Ubiquitin",
+    "detail": "Named for its ubiquitous presence across eukaryotic tissues, ubiquitin-mediated protein degradation won Aaron Ciechanover, Avram Hershko, and Irwin Rose the 2004 Nobel Prize in Chemistry.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-009",
+    "category": "science",
+    "question": "Independently discovered in the early 1980s by Thomas Cech and Sidney Altman, what term denotes RNA molecules capable of catalyzing biochemical reactions without protein enzymes?",
+    "answer": "Ribozymes",
+    "detail": "The discovery that RNA could both store genetic information and act as a catalyst won Cech and Altman the 1989 Nobel Prize in Chemistry and gave major support to the 'RNA world' hypothesis.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-010",
+    "category": "science",
+    "question": "Named by Christian de Duve in 1966, what single-membrane eukaryotic organelle breaks down very-long-chain fatty acids and uses the enzyme catalase to neutralize toxic hydrogen peroxide?",
+    "answer": "Peroxisome",
+    "detail": "Unlike mitochondria and chloroplasts, peroxisomes contain no DNA of their own and import all their matrix proteins post-translationally from the cytosol.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-011",
+    "category": "science",
+    "question": "What disc-shaped multiprotein complex assembles on the centromere of a replicated chromosome to serve as the attachment point for spindle microtubules during mitosis and meiosis?",
+    "answer": "Kinetochore",
+    "detail": "Kinetochores not only physically tether chromosomes to shrinking microtubule fibers, they also monitor tension via the spindle assembly checkpoint to prevent aneuploidy.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-012",
+    "category": "science",
+    "question": "Proposed by two Australian scientists in 1974, what purine-rich ribosomal binding site sits roughly eight nucleotides upstream of the start codon in bacterial and archaeal mRNA?",
+    "answer": "Shine-Dalgarno sequence",
+    "detail": "John Shine and Lynn Dalgarno showed that this consensus AGGAGG motif base-pairs directly with the 3' end of 16S ribosomal RNA to align the prokaryotic ribosome at the AUG initiation codon.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-013",
+    "category": "science",
+    "question": "First discovered in the nematode Caenorhabditis elegans by Victor Ambros and Gary Ruvkun in 1993, what class of tiny ~22-nucleotide non-coding molecules earned them the 2024 Nobel Prize in Physiology or Medicine?",
+    "answer": "MicroRNA",
+    "detail": "Ambros and Ruvkun found that the short RNA encoded by the lin-4 gene silenced lin-14 messenger RNA by binding its 3' untranslated region, unveiling a ubiquitous layer of post-transcriptional gene regulation.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-014",
+    "category": "science",
+    "question": "Originally isolated from the eyespot of the unicellular green alga Chlamydomonas reinhardtii, what light-gated ion channel protein became the foundational molecular switch of optogenetics in 2005?",
+    "answer": "Channelrhodopsin",
+    "detail": "When genetically expressed in mammalian neurons, channelrhodopsin-2 opens in response to pulses of blue light, allowing neuroscientists to trigger action potentials with millisecond precision.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-015",
+    "category": "science",
+    "question": "First spotted in the nuclei of female cat neurons in 1949, what condensed, transcriptionally silenced X chromosome is found in the somatic cells of female placental mammals?",
+    "answer": "Barr body",
+    "detail": "Named after Canadian cytologist Murray Barr, the structure reflects random X-chromosome inactivation—explained by Mary Lyon in 1961—which ensures equal X-linked gene dosage between males and females.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-016",
+    "category": "science",
+    "question": "Illustrated by how a recessive coat-color locus produces yellow Labrador retrievers regardless of their black or brown pigment genes, what genetic phenomenon occurs when one gene masks the phenotypic expression of another at a different locus?",
+    "answer": "Epistasis",
+    "detail": "Coined by William Bateson in 1909, epistasis explains why dihybrid crosses often depart from Mendel's classic 9:3:3:1 ratio—yielding ratios such as 9:3:4 in recessive epistasis.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-017",
+    "category": "science",
+    "question": "Proposed by Francis Crick in 1966, what hypothesis explains why organisms need far fewer than 61 distinct tRNAs by allowing non-standard base pairing at the third position of an mRNA codon?",
+    "answer": "Wobble hypothesis",
+    "detail": "Flexible pairing at the 3' codon position—especially involving the modified base inosine in the tRNA anticodon—lets a single tRNA species recognize up to three synonymous codons.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-018",
+    "category": "science",
+    "question": "Championed as a model organism by Sydney Brenner, what transparent free-living soil nematode was both the first animal to have its neural connectome mapped (1986) and the first multicellular organism to have its full genome sequenced (1998)?",
+    "answer": "Caenorhabditis elegans",
+    "detail": "Adult hermaphrodites of C. elegans possess an invariant developmental lineage of exactly 959 somatic cells—including 302 neurons—making the worm indispensable in genetics, apoptosis, and neurobiology.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-019",
+    "category": "science",
+    "question": "Using heavy nitrogen-15 isotopes and cesium chloride density-gradient centrifugation in 1958, which pair of molecular biologists proved that DNA replication is semiconservative?",
+    "answer": "Meselson and Stahl",
+    "detail": "Often hailed as 'the most beautiful experiment in biology,' Matthew Meselson and Franklin Stahl's E. coli banding patterns cleanly ruled out both conservative and dispersive replication models.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-020",
+    "category": "science",
+    "question": "In classic Sanger chain-termination DNA sequencing, what modified nucleotides—lacking a hydroxyl group on their 3' carbon—halt strand elongation as soon as DNA polymerase incorporates them?",
+    "answer": "Dideoxynucleotides",
+    "detail": "Without a free 3'-OH group to form the next phosphodiester bond, dideoxynucleoside triphosphates (ddNTPs) generate a nested ladder of fragments whose lengths reveal the exact nucleotide sequence.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-021",
+    "category": "science",
+    "question": "Demonstrated in nematodes by Andrew Fire and Craig Mello in 1998, what conserved cellular mechanism uses double-stranded RNA to trigger sequence-specific destruction of complementary messenger RNA?",
+    "answer": "RNA interference",
+    "detail": "Fire and Mello noticed that double-stranded RNA silenced target genes orders of magnitude more potently than single-stranded antisense RNA, earning them the 2006 Nobel Prize in Physiology or Medicine.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-022",
+    "category": "science",
+    "question": "Explaining why identical deletions on human chromosome 15 cause Prader-Willi syndrome if inherited paternally but Angelman syndrome if inherited maternally, what epigenetic phenomenon restricts a gene's expression to one parent's allele?",
+    "answer": "Genomic imprinting",
+    "detail": "First pinned down to specific mammalian genes such as Igf2 and Igf2r in 1991, genomic imprinting relies on parent-specific DNA methylation tags erased and reset during gamete formation.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-023",
+    "category": "science",
+    "question": "Also known as the Luria–Delbrück experiment, what two-word name is given to the 1943 bacterial assay proving that phage-resistant mutations arise randomly before selection rather than being induced by it?",
+    "answer": "Fluctuation test",
+    "detail": "Salvador Luria, inspired by watching slot-machine jackpots, realized that pre-existing spontaneous mutations would produce wild jackpot-like variance in resistant E. coli counts across parallel cultures.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-024",
+    "category": "science",
+    "question": "Famously illustrated by Antennapedia fruit flies that grow legs where their antennae belong, what collinearly arranged family of homeobox genes specifies head-to-tail body plan segmentation across animals?",
+    "answer": "Hox genes",
+    "detail": "The physical order of Hox genes along a chromosome mirrors the anterior-to-posterior order of the body regions they pattern; Edward B. Lewis, Christiane Nüsslein-Volhard, and Eric Wieschaus shared the 1995 Nobel Prize for uncovering early embryonic genetic control.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-025",
+    "category": "science",
+    "question": "Visible under an electron microscope as 'beads on a string,' what fundamental structural unit of eukaryotic chromatin consists of roughly 147 base pairs of DNA wound around an octamer of histone proteins?",
+    "answer": "Nucleosome",
+    "detail": "Each nucleosome core particle contains two copies each of histones H2A, H2B, H3, and H4, compacting nearly two meters of human DNA into a microscopic nucleus while regulating chromatin accessibility.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-026",
+    "category": "science",
+    "question": "What extinct archaic hominin group was first identified in 2010 not from a complete skull, but from ancient DNA sequenced by Svante Pääbo's team from a juvenile pinky bone found in an Altai Mountains cave?",
+    "answer": "Denisovans",
+    "detail": "Genomic comparisons later revealed that Denisovans interbred with ancestors of modern Melanesians and Indigenous Australians, and contributed the high-altitude EPAS1 gene variant to modern Tibetans.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-027",
+    "category": "science",
+    "question": "Coined by Leigh Van Valen in 1973 after a Lewis Carroll character, what evolutionary hypothesis proposes that species must continually adapt just to maintain relative fitness against co-evolving parasites and predators?",
+    "answer": "Red Queen hypothesis",
+    "detail": "Inspired by the Red Queen's remark in Through the Looking-Glass that 'it takes all the running you can do, to keep in the same place,' the hypothesis is also a leading explanation for why sexual reproduction persists.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-028",
+    "category": "science",
+    "question": "Proposed by paleontologists Niles Eldredge and Stephen Jay Gould in 1972, what evolutionary model argues that species experience long intervals of morphological stasis interrupted by geologically rapid speciation bursts?",
+    "answer": "Punctuated equilibrium",
+    "detail": "Contrasting with strict phyletic gradualism, Eldredge and Gould drew on Ernst Mayr's concept of peripatric speciation in small isolated populations to explain abrupt transitions in the fossil record.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-029",
+    "category": "science",
+    "question": "Which American evolutionary theorist published a landmark 1967 paper reviving endosymbiotic theory, demonstrating that mitochondria and chloroplasts evolved from engulfed free-living bacteria?",
+    "answer": "Lynn Margulis",
+    "detail": "Initially rejected by roughly fifteen journals, Margulis's paper 'On the Origin of Mitosing Cells' (published under her then-married name Lynn Sagan) became a cornerstone of modern cell biology once organellar DNA sequencing confirmed it.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-030",
+    "category": "science",
+    "question": "Expressed concisely as the inequality rB > C, what 1964 mathematical principle formalized kin selection by specifying when an altruistic trait can evolve through inclusive fitness?",
+    "answer": "Hamilton's rule",
+    "detail": "Formulated by W. D. Hamilton, the rule states that altruism spreads when the reproductive benefit to the recipient (B) weighted by genetic relatedness (r) exceeds the reproductive cost to the actor (C).",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-031",
+    "category": "science",
+    "question": "Encompassing deep-water Indonesian islands such as Sulawesi, Lombok, and Flores, what transitional biogeographical zone lies between the Wallace Line to the west and Lydekker's Line to the east?",
+    "answer": "Wallacea",
+    "detail": "Because Wallacean islands remained separated from both the Asian Sunda Shelf and the Australian Sahul Shelf even during Pleistocene ice-age low sea levels, they harbor extraordinary endemics like the Komodo dragon and babirusa.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-032",
+    "category": "science",
+    "question": "Formulated in 1877 and exemplified by comparing the compact ears of an arctic fox with the huge ears of a desert fennec fox, what ecogeographical rule states that endotherms in colder climates evolve shorter appendages?",
+    "answer": "Allen's rule",
+    "detail": "Named after American zoologist Joel Asaph Allen, the rule reflects thermoregulatory physics: shorter limbs and ears reduce surface-area-to-volume ratio to conserve heat in frigid habitats.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-033",
+    "category": "science",
+    "question": "Unlike Batesian mimicry, what form of biological mimicry—named after a German naturalist in 1878—occurs when two or more genuinely toxic or venomous species evolve identical warning coloration?",
+    "answer": "Müllerian mimicry",
+    "detail": "First mathematically modeled by Fritz Müller using unpalatable South American Heliconius butterflies, the mutual convergence shares the cost of educating naive predators across multiple defended species.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-034",
+    "category": "science",
+    "question": "Classic examples of which evolutionary phenomenon include Ensatina salamanders encircling California's Central Valley and greenish warblers encircling the Tibetan Plateau, where adjacent populations interbreed but the two terminal ends cannot?",
+    "answer": "Ring species",
+    "detail": "Ring species offer a living spatial snapshot of speciation in progress, showing how gradual divergence along a geographic loop can produce full reproductive isolation where the ends meet.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-035",
+    "category": "science",
+    "question": "Famously exhibited by the Mexican axolotl, which reaches sexual maturity while keeping its feathery larval gills and aquatic lifestyle, what biological term describes the retention of juvenile traits into adulthood through slowed somatic development?",
+    "answer": "Neoteny",
+    "detail": "A specific form of paedomorphosis, neoteny in axolotls results from a failure of the pituitary-thyroid axis to trigger normal amphibian metamorphosis, though iodine or thyroid hormone administration can still induce it.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-036",
+    "category": "science",
+    "question": "Which Michigan State University evolutionary biologist launched the Long-Term Evolution Experiment in 1988, tracking twelve initially identical populations of E. coli across more than 75,000 generations?",
+    "answer": "Richard Lenski",
+    "detail": "Because Lenski's team freezes living 'fossil' samples every 500 generations, they were able to replay history and pinpoint the potentiating mutations that let one lineage evolve aerobic citrate utilization around generation 31,500.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-037",
+    "category": "science",
+    "question": "Citing the mosaic-covered triangular spaces beneath the domes of St. Mark's Basilica in Venice, what architectural term did Stephen Jay Gould and Richard Lewontin borrow in 1979 for an evolutionary trait that arises as an incidental byproduct rather than a direct adaptation?",
+    "answer": "Spandrel",
+    "detail": "In their landmark critique of 'adaptationist storytelling,' Gould and Lewontin argued that just as spandrels are inevitable geometric consequences of placing a dome on arches, many biological features arise as structural byproducts before being co-opted.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-038",
+    "category": "science",
+    "question": "Using 16S ribosomal RNA sequences in 1977, which American microbiologist overturned the five-kingdom tree of life by identifying Archaea as a distinct primary domain?",
+    "answer": "Carl Woese",
+    "detail": "Working with George Fox at the University of Illinois, Woese initially called the group 'Archaebacteria' before proposing the three-domain system—Bacteria, Archaea, and Eukarya—in 1990.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-039",
+    "category": "science",
+    "question": "In biological taxonomy, what term denotes the single physical specimen explicitly designated by an author as the permanent name-bearing reference for a newly described species?",
+    "answer": "Holotype",
+    "detail": "If a species is later split or its identity is disputed, taxonomists examine the holotype—typically preserved in a museum collection—to verify which organism legally carries the original scientific name.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-040",
+    "category": "science",
+    "question": "Permitted under zoological nomenclature rules but strictly forbidden in botany, what term describes a scientific binomial such as Vulpes vulpes or Gorilla gorilla in which the genus and species names are identical?",
+    "answer": "Tautonym",
+    "detail": "Zoology even permits trinomial tautonyms such as the western lowland gorilla (Gorilla gorilla gorilla) and the American plains bison (Bison bison bison), whereas botanists must rename duplicates.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-041",
+    "category": "science",
+    "question": "Traditional 'Reptilia' when birds are excluded—or 'fishes' when land tetrapods are excluded—is an example of what cladistic term for a group containing a common ancestor and some, but not all, of its descendants?",
+    "answer": "Paraphyletic",
+    "detail": "Modern phylogenetic systematics favors strictly monophyletic clades (an ancestor plus all descendants), which is why birds are now formally nested inside Dinosauria and Reptilia.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-042",
+    "category": "science",
+    "question": "Which German entomologist founded modern cladistics with his 1950 treatise later translated into English as Phylogenetic Systematics (1966)?",
+    "answer": "Willi Hennig",
+    "detail": "A specialist in flies (Diptera), Hennig revolutionized taxonomy by insisting that classifications reflect strictly branching evolutionary genealogy based on shared derived traits rather than overall similarity.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-043",
+    "category": "science",
+    "question": "First detected in 2015 in deep-sea sediments near the Loki's Castle hydrothermal vent in the Arctic Ocean, what Norse-mythology-named superphylum of microbes represents the closest prokaryotic relatives of all eukaryotes?",
+    "answer": "Asgard archaea",
+    "detail": "Including subgroups dubbed Lokiarchaeota, Thorarchaeota, and Odinarchaeota, Asgard archaea possess eukaryote-like cytoskeleton and membrane-remodeling genes and were finally cultured in a laboratory in 2019–2020.",
+    "source": "Reddit r/trivia",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-044",
+    "category": "science",
+    "question": "In cladistics, what Greek-derived term refers to a shared derived character state—such as feathers in birds or mammary glands in mammals—that unites members of a monophyletic clade?",
+    "answer": "Synapomorphy",
+    "detail": "Coined by Willi Hennig, synapomorphies are distinguished from symplesiomorphies (shared ancestral traits like a backbone in lizards and frogs, which cannot by themselves define a smaller subgroup).",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-045",
+    "category": "science",
+    "question": "Long represented solely by Trichoplax adhaerens—first spotted crawling on an Austrian aquarium wall in 1883—what basal phylum of flat, millimeter-sized marine animals lacks organs, muscles, and a nervous system?",
+    "answer": "Placozoa",
+    "detail": "Meaning 'flat animals,' placozoans are among the simplest free-living multicellular animals on Earth, feeding by arching their bodies over algae biofilms and digesting them externally.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-046",
+    "category": "science",
+    "question": "Coined by Karl Flessa and David Jablonski in 1983, what biblical term describes a lineage—such as the coelacanth or the Laotian rock rat—that disappears from the fossil record for millions of years before reappearing?",
+    "answer": "Lazarus taxon",
+    "detail": "A Lazarus taxon reflects gaps in fossil preservation or sampling rather than actual re-evolution, and should not be confused with an 'Elvis taxon,' which is an unrelated look-alike that mimics an extinct group.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-047",
+    "category": "science",
+    "question": "Known commonly as comb jellies, what marine invertebrate phylum propels itself using eight rows of beating ciliary plates and captures prey with sticky colloblasts rather than stinging nematocysts?",
+    "answer": "Ctenophora",
+    "detail": "The iridescent rainbows shimmering along a comb jelly's rows are caused by light diffraction off its moving cilia rather than bioluminescence, though many species also bioluminesce when disturbed.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-048",
+    "category": "science",
+    "question": "What copper-based respiratory metalloprotein turns blue when bound to oxygen and serves as the oxygen-carrying pigment in the blood of cephalopods, horseshoe crabs, and many arachnids?",
+    "answer": "Hemocyanin",
+    "detail": "Unlike iron-based hemoglobin, which is packaged inside red blood cells in vertebrates, hemocyanin floats freely as huge multi-subunit complexes directly in the hemolymph.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-049",
+    "category": "science",
+    "question": "In paper nautiluses it detaches completely and was famously mistaken by Georges Cuvier in 1829 for a parasitic worm: what anatomical term describes the specialized arm male cephalopods use to transfer spermatophores?",
+    "answer": "Hectocotylus",
+    "detail": "Cuvier named the wriggling detached arm 'Hectocotylus' (meaning 'hundred suckers') thinking it was an independent parasite living inside the female argonaut's mantle cavity.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-050",
+    "category": "science",
+    "question": "Derived from the blue blood of the Atlantic horseshoe crab (Limulus polyphemus), the pharmaceutical LAL clotting assay is used worldwide to detect what heat-stable lipopolysaccharide toxins from Gram-negative bacteria?",
+    "answer": "Endotoxins",
+    "detail": "Limulus amebocyte lysate clots instantly upon encountering even trace picogram levels of bacterial endotoxins, making horseshoe crab hemolymph critical to ensuring the safety of vaccines and intravenous devices.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-051",
+    "category": "science",
+    "question": "The giant hydrothermal-vent tube worm Riftia pachyptila has neither a mouth nor a digestive tract; instead, what specialized internal organ houses billions of chemosynthetic sulfur-oxidizing bacteria that feed it?",
+    "answer": "Trophosome",
+    "detail": "Making up over half the worm's body mass, the trophosome receives hydrogen sulfide and oxygen delivered by the worm's bright red hemoglobin-rich plume, powering carbon fixation in total darkness.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-052",
+    "category": "science",
+    "question": "Named after the 17th-century Italian physician who first described them, what jelly-filled electroreceptive pores on the snouts of sharks, rays, and chimaeras detect tiny bioelectric fields from hidden prey?",
+    "answer": "Ampullae of Lorenzini",
+    "detail": "Stefano Lorenzini documented the pores in 1678, though their electroreceptive function—sensitive enough to detect voltage gradients below five nanovolts per centimeter—was only demonstrated in the 1960s.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-053",
+    "category": "science",
+    "question": "Because sharks lack a gas-filled swim bladder, they maintain hydrostatic buoyancy largely via an enormous liver rich in what low-density hydrocarbon compound named after the dogfish genus?",
+    "answer": "Squalene",
+    "detail": "Isolated from the spiny dogfish genus Squalus in 1916, squalene can account for up to a quarter of a deep-sea shark's body mass and is also a biochemical precursor to steroid synthesis in animals.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-054",
+    "category": "science",
+    "question": "In December 1938, which curator of the East London Museum in South Africa spotted a strange five-foot blue fish among a trawler's catch, initiating the scientific discovery of the living coelacanth?",
+    "answer": "Marjorie Courtenay-Latimer",
+    "detail": "Unable to preserve the entire fish in the summer heat, Courtenay-Latimer had it taxidermied and sketched it for ichthyologist J. L. B. Smith, who honored her in the species name Latimeria chalumnae.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-055",
+    "category": "science",
+    "question": "Confirmed in a landmark 2016 Science study using radiocarbon dating of eye-lens nuclei, what Arctic species is the longest-lived known vertebrate, with one female estimated to be roughly 400 years old?",
+    "answer": "Greenland shark",
+    "detail": "Growing less than a centimeter per year in near-freezing North Atlantic waters, females of Somniosus microcephalus are thought not to reach sexual maturity until around 150 years of age.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-056",
+    "category": "science",
+    "question": "Synthesized largely by symbiotic bacteria rather than its animal hosts, what potent sodium-channel-blocking neurotoxin is shared by pufferfish, blue-ringed octopuses, and rough-skinned newts?",
+    "answer": "Tetrodotoxin",
+    "detail": "Named after the pufferfish order Tetraodontiformes, tetrodotoxin binds extracellularly to voltage-gated sodium channels, paralyzing skeletal muscles while leaving its victims fully conscious.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-057",
+    "category": "science",
+    "question": "Rather than being true jellyfish, the Portuguese man o' war and the 40-meter deep-sea Praya dubia belong to what taxonomic order of colonial marine hydrozoans composed of specialized zooids?",
+    "answer": "Siphonophorae",
+    "detail": "Every siphonophore is a superorganism of genetically identical polyps and medusae—some forming the gas-filled float, others swimming bells, and still others venomous fishing tentacles—none of which can survive independently.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-058",
+    "category": "science",
+    "question": "First observed on the seafloor by the submersible Alvin off California in 1987, what two-word ecological term describes a sunken cetacean carcass that sustains abyssal scavengers and bone-eating Osedax worms for decades?",
+    "answer": "Whale fall",
+    "detail": "A single whale fall delivers as much organic carbon to a patch of deep ocean floor as thousands of years of normal marine snow, cycling through mobile-scavenger, enrichment-opportunist, and sulfophilic stages.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-059",
+    "category": "science",
+    "question": "Used by ichthyologists much like tree rings to determine the age and migratory history of bony fishes, what calcium carbonate 'ear stones' sit inside a teleost fish's inner ear?",
+    "answer": "Otoliths",
+    "detail": "Suspended in fluid-filled sacs that sense gravity, acceleration, and sound waves, otoliths accrete daily and annual mineral layers whose trace-element ratios even record the salinity of waters the fish swam through.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-060",
+    "category": "science",
+    "question": "Discovered in 2005 near hydrothermal vents on the Pacific-Antarctic Ridge, what crustacean (Kiwa hirsuta) earned its common name from the dense pale bristles on its claws, where it farms chemosynthetic bacteria for food?",
+    "answer": "Yeti crab",
+    "detail": "Yeti crabs rhythmically wave their fuzzy chelipeds through shimmering warm vent fluid to oxygenate and nourish the filamentous bacterial gardens they comb off and eat.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-061",
+    "category": "science",
+    "question": "Characteristic of ants, bees, and wasps in the order Hymenoptera, what sex-determination system produces males from unfertilized haploid eggs and females from fertilized diploid eggs?",
+    "answer": "Haplodiploidy",
+    "detail": "Because a male passes 100% of his genes to every daughter, full sisters in monogamous haplodiploid colonies share 75% of their genes on average—a genetic asymmetry once proposed to favor the evolution of sterile worker castes.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-062",
+    "category": "science",
+    "question": "Which Austrian ethologist decoded the directional 'waggle dance' of honeybees and proved they perceive ultraviolet light and polarized sky patterns, sharing the 1973 Nobel Prize in Physiology or Medicine?",
+    "answer": "Karl von Frisch",
+    "detail": "Von Frisch showed that bees dancing on a vertical honeycomb inside a dark hive translate the angle between a food source and the sun into an angle relative to straight up (gravity).",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-063",
+    "category": "science",
+    "question": "Evolved from the hindwings of true flies (order Diptera), what pair of tiny club-shaped vibrating organs function as biological gyroscopes to detect rotational pitch, roll, and yaw in flight?",
+    "answer": "Halteres",
+    "detail": "When a fly turns in midair, Coriolis forces deflect the beating halteres out of plane, stimulating strain sensors at their base that trigger reflexive wing-steering corrections within milliseconds.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-064",
+    "category": "science",
+    "question": "Giving the order Coleoptera ('sheath-winged') its name, what hardened, sclerotized forewings form the protective dorsal shell over a beetle's folded flight wings?",
+    "answer": "Elytra",
+    "detail": "While most beetles lift their elytra out of the way during flight, flower chafers keep them closed and slip their membranous hindwings out through specialized lateral notches.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-065",
+    "category": "science",
+    "question": "Secreted by the prothoracic glands of insects, what steroid prohormone triggers molting and—when juvenile hormone levels drop—drives metamorphosis into a pupa or adult?",
+    "answer": "Ecdysone",
+    "detail": "Named after ecdysis (the shedding of the arthropod cuticle), ecdysone also acts in crustaceans and is chemically mimicked by certain plant defense compounds called phytoecdysteroids that disrupt insect pests.",
+    "source": "Quizbowl Archive",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-066",
+    "category": "science",
+    "question": "Named after a 17th-century Italian anatomist, what slender branching excretory organs extract uric acid and salts from insect hemolymph and empty them into the hindgut?",
+    "answer": "Malpighian tubules",
+    "detail": "Working alongside the rectum, which reabsorbs almost all water before waste is expelled as dry uric acid pellets, Malpighian tubules enabled insects to conquer arid terrestrial habitats.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-067",
+    "category": "science",
+    "question": "Which Harvard myrmecologist elucidated fire-ant trail pheromones, co-authored The Theory of Island Biogeography (1967) with Robert MacArthur, and ignited a fierce scientific debate with Sociobiology (1975)?",
+    "answer": "E. O. Wilson",
+    "detail": "Also a two-time Pulitzer Prize winner (for On Human Nature and The Ants), Wilson popularized the term 'biodiversity' and the 'biophilia' hypothesis during a seven-decade career.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-068",
+    "category": "science",
+    "question": "Unlike almost all other insects, females of what African blood-feeding fly genus (Glossina) nourish a single larva internally with uterine 'milk' glands and give birth to a mature larva ready to pupate within hours?",
+    "answer": "Tsetse fly",
+    "detail": "This extreme form of reproduction, known as adenotrophic viviparity, means a female tsetse fly produces only around eight to ten offspring in her entire lifetime—a vulnerability exploited by sterile-insect control programs.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-069",
+    "category": "science",
+    "question": "What defensive group of ground beetles deters predators by mixing hydroquinone and hydrogen peroxide with catalase and peroxidase enzymes in a reinforced abdominal chamber, firing a boiling ~100 °C spray?",
+    "answer": "Bombardier beetle",
+    "detail": "Rather than discharging a continuous stream, African and American bombardier beetles release the scalding benzoquinone spray in rapid pulses of ~500 bursts per second, preventing the reaction chamber from overheating.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-070",
+    "category": "science",
+    "question": "Unlike crickets and grasshoppers, which stridulate by rubbing body parts together, male cicadas generate calls exceeding 100 decibels by rapidly buckling what ribbed, drum-like membranes on their abdomens?",
+    "answer": "Tymbals",
+    "detail": "Driven by powerful tymbal muscles contracting hundreds of times per second, the buckling ribs click like a flexed metal bottle cap and are amplified by a largely hollow, air-filled abdominal resonating chamber.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-071",
+    "category": "science",
+    "question": "Infecting roughly half of all insect species and manipulating host reproduction via male-killing and cytoplasmic incompatibility, what genus of intracellular bacteria is now introduced into Aedes aegypti mosquitoes to block dengue transmission?",
+    "answer": "Wolbachia",
+    "detail": "Passed strictly from mother to offspring inside egg cytoplasm, Wolbachia strains such as wMel rapidly spread through wild mosquito populations and dramatically impair the replication of dengue, Zika, and chikungunya viruses.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-072",
+    "category": "science",
+    "question": "Positioned at the base of the trachea where it forks into the bronchi, what vocal organ unique to birds allows many songbirds to sing two independent notes simultaneously?",
+    "answer": "Syrinx",
+    "detail": "Because the syrinx sits directly at the bronchial bifurcation with separate left and right sets of vibrating membranes and syringeal muscles, wood thrushes and brown thrashers can literally harmonize with themselves.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-073",
+    "category": "science",
+    "question": "Nicknamed the 'stinkbird' for fermenting leaves in its enlarged crop like a cow's rumen, what Amazonian species is unique among living birds in hatching chicks equipped with two functional claws on each wing?",
+    "answer": "Hoatzin",
+    "detail": "When threatened by predators, flightless hoatzin chicks (Opisthocomus hoazin) drop from riverside nests into the water below and later haul themselves back up branches using their wing claws, which disappear in adulthood.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-074",
+    "category": "science",
+    "question": "Endemic to New Zealand, what critically endangered, nocturnal, lek-breeding species is both the world's heaviest and only flightless parrot?",
+    "answer": "Kakapo",
+    "detail": "Weighing up to 4 kilograms, male kakapos (Strigops habroptilus) inflate thoracic air sacs to emit low-frequency 'booms' that carry for kilometers across predator-free offshore sanctuary islands.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-075",
+    "category": "science",
+    "question": "Reported in Science by Jack Dumbacher in 1992 after a captured specimen numbed his fingers and lips, what genus of New Guinean songbirds became the first scientifically documented poisonous birds?",
+    "answer": "Pitohui",
+    "detail": "The hooded pitohui does not synthesize its venom; instead, it sequesters homobatrachotoxin—the same steroidal alkaloid found in Colombian poison dart frogs—in its skin and feathers by eating Choresine beetles.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-076",
+    "category": "science",
+    "question": "Found in northern South America and Trinidad, what nocturnal, cave-roosting fruit-eater (Steatornis caripensis) is one of the very few bird species on Earth to navigate total darkness by echolocation?",
+    "answer": "Oilbird",
+    "detail": "Unlike bats' ultrasonic calls, oilbird echolocation clicks fall within human hearing range; the bird's common name comes from its fat-rich nestlings, once harvested to render lamp oil.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-077",
+    "category": "science",
+    "question": "First confirmed by satellite tracking in 2007—with a tagged juvenile later logging 13,560 kilometers to Tasmania in 2022—what migratory shorebird holds the record for the longest non-stop, non-feeding flight of any bird?",
+    "answer": "Bar-tailed godwit",
+    "detail": "Before launching across the open Pacific from Alaska to New Zealand without landing or drinking for up to 11 days, bar-tailed godwits double their body mass in fat while shrinking their digestive organs to save weight.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-078",
+    "category": "science",
+    "question": "Also known as the preen gland, what scientific name is given to the bilobed sebaceous gland at the base of a bird's tail that secretes waxy oils to waterproof and condition plumage?",
+    "answer": "Uropygial gland",
+    "detail": "Exceptionally well developed in waterfowl, the uropygial gland is absent in ostriches, emus, and many pigeons, which instead rely on disintegrating 'powder down' feathers to keep their plumage clean.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-079",
+    "category": "science",
+    "question": "Formally described in 2017 from an isolated highland forest in northern Sumatra, what critically endangered primate became the first new great ape species identified since the bonobo in 1929?",
+    "answer": "Tapanuli orangutan",
+    "detail": "Genomic and cranial studies showed that Pongo tapanuliensis diverged from Bornean and Sumatran orangutans more than three million years ago, though fewer than 800 individuals remain in the Batang Toru ecosystem.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-080",
+    "category": "science",
+    "question": "Famous for a rare wild mutualism with human honey-hunters in sub-Saharan Africa—such as Mozambique's Yao people—what bird responds to specialized human trills and leads gatherers to wild bees' nests to feast on leftover beeswax?",
+    "answer": "Greater honeyguide",
+    "detail": "One of the very few vertebrates capable of digesting beeswax, Indicator indicator is also a brood parasite whose newly hatched chicks use a needle-sharp beak hook to kill their host nestmates.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-081",
+    "category": "science",
+    "question": "Also known as the lammergeier, what Old World raptor subsists almost entirely on bone and marrow—shattering large bones by dropping them onto rocky slopes from midair—and stains its white chest feathers orange in iron-rich mud?",
+    "answer": "Bearded vulture",
+    "detail": "The stomach acid of Gypaetus barbatus has a pH around 1, allowing it to dissolve dense bone fragments within 24 hours; ancient legend claims the Greek playwright Aeschylus was killed by a tortoise dropped by one.",
+    "source": "Quiz League of London",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-082",
+    "category": "science",
+    "question": "Borrowed from a Swedish word for play, what three-letter biological term denotes a traditional communal display arena where males of species like greater sage-grouse and ruffs compete visually for visiting females?",
+    "answer": "Lek",
+    "detail": "In true lek mating systems, males defend tiny symbolic display courts offering neither food nor nesting resources, and a handful of top-ranking males typically sire the vast majority of offspring.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-083",
+    "category": "science",
+    "question": "Endemic to New Zealand, what lizard-like reptile is the sole surviving member of the ancient order Rhynchocephalia and possesses a photoreceptive parietal 'third eye' atop its head?",
+    "answer": "Tuatara",
+    "detail": "Despite superficially resembling an iguana, the tuatara (Sphenodon punctatus) diverged from true lizards and snakes around 250 million years ago, lacks external ear openings, and thrives at unusually cool temperatures.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-084",
+    "category": "science",
+    "question": "Named after the Danish anatomist who described it in 1813, what paired chemosensory organ in the roof of the mouth of snakes and many lizards analyzes odor molecules delivered by the forked tongue?",
+    "answer": "Jacobson's organ",
+    "detail": "Also called the vomeronasal organ, Jacobson's organ lets a snake compare chemical concentrations sampled simultaneously by the left and right tips of its forked tongue to follow a prey trail in stereo.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-085",
+    "category": "science",
+    "question": "Forming the obscure amphibian order Gymnophiona, what limbless, worm-like tropical burrowers include species whose hatchlings practice maternal dermatophagy—peeling and eating their mother's lipid-rich outer skin?",
+    "answer": "Caecilians",
+    "detail": "Equipped with retractable sensory tentacles between their tiny eyes and nostrils, caecilians were also shown in 2020 to possess venom-like oral glands connected to their teeth in at least one ringed species.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-086",
+    "category": "science",
+    "question": "Caused by the aquatic fungus Batrachochytrium dendrobatidis—first identified in 1998—what lethal infectious disease has triggered the steepest vertebrate biodiversity loss in modern history by disrupting frog skin ion transport?",
+    "answer": "Chytridiomycosis",
+    "detail": "By thickening amphibian skin and blocking sodium and potassium uptake, chytridiomycosis leads to fatal electrolyte imbalance and cardiac arrest, contributing to the decline of over 500 amphibian species worldwide.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-087",
+    "category": "science",
+    "question": "The sole reproductive strategy of the all-female New Mexico whiptail lizard—and occasionally documented in captive Komodo dragons and zebra sharks—what biological term describes embryonic development from an unfertilized egg?",
+    "answer": "Parthenogenesis",
+    "detail": "In New Mexico whiptails (Aspidoscelis neomexicanus), females still engage in pseudo-copulation with one another, which hormonally stimulates ovulation even though no sperm is ever exchanged.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-088",
+    "category": "science",
+    "question": "Also known locally as the 'human fish' for its pale pink skin, what three-letter name belongs to the blind, cave-dwelling aquatic salamander of the Dinaric Alps that can live over a century and fast for a decade?",
+    "answer": "Olm",
+    "detail": "Endemic to subterranean karst rivers in Slovenia, Croatia, and Bosnia, the olm (Proteus anguinus) has such an extreme energy-saving lifestyle that one tracked individual remained in virtually the same spot for over seven years.",
+    "source": "Only Connect",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-089",
+    "category": "science",
+    "question": "Distinguished by its extraordinarily long, needle-thin fish-catching snout and the bulbous pot-like nasal boss grown on mature males, what critically endangered crocodilian inhabits rivers of the northern Indian subcontinent?",
+    "answer": "Gharial",
+    "detail": "Named after the Hindi word ghara (earthen pot) for the male's hollow snout-tip appendage, Gavialis gangeticus uses that nasal boss to amplify acoustic buzzes and blow bubbles during courtship.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-090",
+    "category": "science",
+    "question": "Capable of surviving winters north of the Arctic Circle, what North American amphibian allows up to 65% of its body water to freeze solid—halting its heartbeat—while flooding its cells with glucose and urea as cryoprotectants?",
+    "answer": "Wood frog",
+    "detail": "As ice nucleating proteins trigger controlled extracellular freezing, the liver of Lithobates sylvaticus rapidly breaks down glycogen into massive surges of glucose that prevent intracellular ice crystals from rupturing cell membranes.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-091",
+    "category": "science",
+    "question": "During mating somersaults in South American waterways, fertilized eggs of what flattened, entirely aquatic frog (Pipa pipa) become embedded in honeycomb-like pockets across the mother's back until fully formed froglets burst straight through her skin?",
+    "answer": "Surinam toad",
+    "detail": "Skipping a free-swimming tadpole stage entirely, Surinam toad larvae complete metamorphosis inside their mother's swollen dorsal dermis over three to four months before emerging as miniature adults.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-092",
+    "category": "science",
+    "question": "Also called the fierce snake despite its shy temperament, what reclusive Australian elapid possesses the most toxic venom drop-for-drop of any terrestrial snake ever measured by murine LD50 tests?",
+    "answer": "Inland taipan",
+    "detail": "Restricted to arid cracked-clay floodplains in central-eastern Australia, Oxyuranus microlepidotus specializes in hunting native rats and changes its scale color from olive-brown in summer to dark brown in winter for thermoregulation.",
+    "source": "Stockport Quiz League",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-093",
+    "category": "science",
+    "question": "Defined by overlapping adult generations, cooperative brood care, and a reproductive division of labor with sterile castes, what term describes the social system shared by ants, termites, certain snapping shrimp, and naked mole-rats?",
+    "answer": "Eusociality",
+    "detail": "Coined by entomologist Suzanne Batra in 1966 to describe halictid bees, eusociality has evolved independently only a couple of dozen times across the entire animal kingdom, including twice in African Bathyergidae mole-rats.",
+    "source": "University Challenge",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-094",
+    "category": "science",
+    "question": "When facing extreme desiccation, radiation, or the vacuum of space, tardigrades expel over 95% of their body water and pull in their eight legs to enter a barrel-shaped cryptobiotic state known by what three-letter word?",
+    "answer": "Tun",
+    "detail": "Inside the tun state, tardigrades replace water with vitrifying disordered proteins and trehalose, halting detectable metabolism and allowing revival after decades of freezing or exposure to outer space.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-095",
+    "category": "science",
+    "question": "First isolated in 1956 from a tin of canned meat that spoiled despite heavy gamma sterilization, what polyextremophilic bacterium earned the nickname 'Conan the Bacterium' for surviving radiation doses thousands of times lethal to humans?",
+    "answer": "Deinococcus radiodurans",
+    "detail": "Rather than blocking radiation, D. radiodurans keeps four to ten redundant copies of its genome and uses a manganese-shielded repair toolkit to stitch hundreds of shattered chromosomal fragments back together within hours.",
+    "source": "World Quizzing Championship",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-096",
+    "category": "science",
+    "question": "Which Dutch-born ethologist formulated the classic 'four questions' framework of animal behavior (mechanism, development, function, and evolution) and popularized the concept of supernormal stimuli?",
+    "answer": "Nikolaas Tinbergen",
+    "detail": "Using painted plaster eggs and cardboard gull beaks, Tinbergen demonstrated that animals often respond more intensely to exaggerated artificial cues than to real ones; he shared the 1973 Nobel Prize with Lorenz and von Frisch.",
+    "source": "BBC Mastermind",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-097",
+    "category": "science",
+    "question": "Dubbed the 'Asian unicorn' and first made known to science in 1992 from trophy horns found in Vietnam's Annamite Mountains, what critically endangered forest-dwelling bovid (Pseudoryx nghetinhensis) has never been photographed in the wild by a scientist in person?",
+    "answer": "Saola",
+    "detail": "Closely related to wild cattle yet resembling an antelope with parallel straight horns up to 50 centimeters long, the saola was last confirmed alive on a Vietnamese camera trap in 2013.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-098",
+    "category": "science",
+    "question": "Meaning 'wonderful net' in Latin, what dense countercurrent mesh of tightly intertwined arteries and veins conserves metabolic heat in bluefin tuna and lamnid sharks and concentrates gas in fish swim bladders?",
+    "answer": "Rete mirabile",
+    "detail": "By running warm venous blood returning from swimming muscles right beside cold arterial blood coming from the gills, the rete mirabile allows tuna and great white sharks to maintain regional endothermy.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-099",
+    "category": "science",
+    "question": "Endemic to Cuba and Hispaniola, what nocturnal, shrew-like insectivore belongs to the tiny club of venomous mammals, injecting toxic saliva into prey through deeply grooved lower second incisors?",
+    "answer": "Solenodon",
+    "detail": "Its name literally means 'slotted tooth'; genetically, solenodons split off from all other living placental mammal families over 70 million years ago, before the non-avian dinosaurs went extinct.",
+    "source": "Quiz League of London",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-100",
+    "category": "science",
+    "question": "What nocturnal Southeast Asian strepsirrhines (genus Nycticebus) are the only known venomous primates, licking a toxic secretion from brachial glands on their inner elbows and mixing it with saliva before biting?",
+    "answer": "Slow loris",
+    "detail": "Slow loris venom contains a protein closely resembling the cat allergen Fel d 1 and is used primarily in fierce territorial fights with rival lorises, as well as rubbed onto infants' fur to deter predators.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-101",
+    "category": "science",
+    "question": "What nocturnal Madagascan lemur practices 'percussive foraging,' tapping hollow tree trunks up to eight times per second with a ball-and-socket elongated middle finger to locate wood-boring grubs by echo?",
+    "answer": "Aye-aye",
+    "detail": "The world's largest nocturnal primate, Daubentonia madagascariensis also possesses continuously growing rodent-like incisors to gnaw open bark before fishing out larvae with its skeletal third digit.",
+    "source": "J! Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-102",
+    "category": "science",
+    "question": "Also known as the bearcat, what arboreal Southeast Asian viverrid was shown in a 2016 study to secrete 2-acetyl-1-pyrroline in its urine, giving the animal the unmistakable aroma of hot buttered popcorn?",
+    "answer": "Binturong",
+    "detail": "One of only two carnivorans with a truly prehensile tail (alongside the kinkajou), Arctictis binturong drags its bushy tail through urine-soaked scent marks, broadcasting the Maillard-reaction compound across tree branches.",
+    "source": "Reddit r/trivia",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-103",
+    "category": "science",
+    "question": "Also termed delayed implantation, what two-word biological term describes the temporary pausing of blastocyst development before uterine attachment—used by kangaroos, roe deer, and giant pandas to time births for favorable seasons?",
+    "answer": "Embryonic diapause",
+    "detail": "Present in over 130 mammal species across seven orders, embryonic diapause allows a female red kangaroo to simultaneously nurse a joey at foot, carry another in her pouch, and hold a dormant blastocyst in reserve.",
+    "source": "LearnedLeague Style",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-104",
+    "category": "science",
+    "question": "Discovered inside an amoeba from a Bradford, England cooling tower and named in 2003, what genus of giant viruses—so large it was initially mistaken for a Gram-positive bacterium—overturned assumptions about the upper size limit of viruses?",
+    "answer": "Mimivirus",
+    "detail": "Short for 'mimicking microbe,' Acanthamoeba polyphaga mimivirus carries a ~1.2-megabase genome encoding over 900 proteins, including translation machinery previously thought to exist only in cellular life.",
+    "source": "University Challenge",
+    "difficulty": "fiendish",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-105",
+    "category": "science",
+    "question": "Coined by ecologist Robert Paine in 1969 after removing the predatory ochre sea star (Pisaster ochraceus) from Washington tide pools caused mussels to crowd out nearly every other organism, what term denotes a species whose ecological impact far outweighs its biomass?",
+    "answer": "Keystone species",
+    "detail": "Drawing an analogy to the central stone holding up a Roman arch, Paine's classic removal experiment transformed ecology by proving that top-down predation actively maintains community biodiversity.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-106",
+    "category": "science",
+    "question": "Famously documented following the 1995 reintroduction of grey wolves to Yellowstone National Park, what two-word ecological term describes indirect alternating shifts across multiple lower levels of a food web triggered by adding or removing an apex predator?",
+    "answer": "Trophic cascade",
+    "detail": "Originally formalized by Robert Paine in 1980, trophic cascades occur in marine and freshwater systems too—such as sea otters suppressing sea urchins so giant kelp forests can flourish.",
+    "source": "Reddit r/pubquiz",
+    "difficulty": "tough",
+    "era": "modern"
+  },
+  {
+    "id": "scbz-107",
+    "category": "science",
+    "question": "Also known as Gause's law after its 1934 demonstration using competing Paramecium cultures, what three-word ecological principle states that two species competing for the exact same limiting resource cannot stably coexist?",
+    "answer": "Competitive exclusion principle",
+    "detail": "When Russian biologist Georgy Gause grew Paramecium aurelia and P. caudatum together in a fixed bacterial medium, P. aurelia invariably drove P. caudatum to extinction—highlighting how resource partitioning maintains biodiversity in nature.",
+    "source": "Quizbowl Archive",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-108",
+    "category": "science",
+    "question": "Named after an American zoologist in 1931, what ecological phenomenon describes a decline in individual fitness or per-capita growth rate at very low population densities, pushing sparse species into an extinction vortex?",
+    "answer": "Allee effect",
+    "detail": "Warder Clyde Allee showed that cooperative behaviors like group defense, mate finding, and pollination break down below a critical threshold density, a dynamic thought to have accelerated the passenger pigeon's collapse.",
+    "source": "LearnedLeague Style",
+    "difficulty": "fiendish",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-109",
+    "category": "science",
+    "question": "Coined by British evolutionary biologist Edward Bagnall Poulton in 1890, what term describes conspicuous warning signals—such as the bright colors of poison dart frogs or the bold stripes of a skunk—that advertise an organism's defenses to predators?",
+    "answer": "Aposematism",
+    "detail": "Derived from Greek roots meaning 'away' and 'sign,' aposematism works alongside predator avoidance learning and includes acoustic warnings such as the ultrasonic clicks emitted by distasteful tiger moths to deter bats.",
+    "source": "UK Quiz Leagues",
+    "difficulty": "tough",
+    "era": "classic"
+  },
+  {
+    "id": "scbz-110",
+    "category": "science",
+    "question": "Named in 1994 and classically studied in bioluminescent Aliivibrio fischeri bacteria living inside the Hawaiian bobtail squid's light organ, what density-dependent chemical signaling system lets bacteria coordinate group gene expression?",
+    "answer": "Quorum sensing",
+    "detail": "Individual bacteria continuously secrete small autoinducer molecules; only when the colony grows dense enough for the signal to cross a threshold do the cells simultaneously switch on genes for luminescence, biofilms, or virulence.",
+    "source": "World Quizzing Championship",
+    "difficulty": "tough",
+    "era": "modern"
+  }
+]
